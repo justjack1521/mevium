@@ -87,4 +87,6 @@ message ProtoRankingEventRewardGroup {
   int64 rank_start = 2;
   int64 rank_stop = 3;
   repeated string item_drop_tables = 4;
+  // Ability-card drop tables the bracket pays out, each rolled once at claim.
+  repeated string card_drop_tables = 5;
 }

@@ -65,12 +65,12 @@ namespace Mobius.Proto.Rank {
             "ASgJIqsBChlQcm90b1JhbmtpbmdFdmVudFNjaGVkdWxlEhAKCGV2ZW50X2lk",
             "GAEgASgJEhIKCnN0YXJ0X2RhdGUYAiABKAMSDAoEY29kZRgDIAEoCRIOCgZs",
             "ZW5ndGgYBCABKAUSDwoHcmVwZWF0cxgFIAEoCBI5Cg1yZXdhcmRfZ3JvdXBz",
-            "GAYgAygLMiIucmFuay5Qcm90b1JhbmtpbmdFdmVudFJld2FyZEdyb3VwImsK",
-            "HFByb3RvUmFua2luZ0V2ZW50UmV3YXJkR3JvdXASCgoCaWQYASABKAkSEgoK",
-            "cmFua19zdGFydBgCIAEoAxIRCglyYW5rX3N0b3AYAyABKAMSGAoQaXRlbV9k",
-            "cm9wX3RhYmxlcxgEIAMoCUJLWjVnaXRodWIuY29tL2p1c3RqYWNrMTUyMS9t",
-            "ZXZpdW0vcGtnL2dlbnByb3RvL3Byb3RvcmFua6oCEU1vYml1cy5Qcm90by5S",
-            "YW5rYgZwcm90bzM="));
+            "GAYgAygLMiIucmFuay5Qcm90b1JhbmtpbmdFdmVudFJld2FyZEdyb3VwIoUB",
+            "ChxQcm90b1JhbmtpbmdFdmVudFJld2FyZEdyb3VwEgoKAmlkGAEgASgJEhIK",
+            "CnJhbmtfc3RhcnQYAiABKAMSEQoJcmFua19zdG9wGAMgASgDEhgKEGl0ZW1f",
+            "ZHJvcF90YWJsZXMYBCADKAkSGAoQY2FyZF9kcm9wX3RhYmxlcxgFIAMoCUJL",
+            "WjVnaXRodWIuY29tL2p1c3RqYWNrMTUyMS9tZXZpdW0vcGtnL2dlbnByb3Rv",
+            "L3Byb3RvcmFua6oCEU1vYml1cy5Qcm90by5SYW5rYgZwcm90bzM="));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { global::Mobius.Proto.Identity.PlayerReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(null, null, new pbr::GeneratedClrTypeInfo[] {
@@ -84,7 +84,7 @@ namespace Mobius.Proto.Rank {
             new pbr::GeneratedClrTypeInfo(typeof(global::Mobius.Proto.Rank.ProtoRankingEventStatPopularRegion), global::Mobius.Proto.Rank.ProtoRankingEventStatPopularRegion.Parser, new[]{ "RegionMapId", "NodeIndex" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Mobius.Proto.Rank.ProtoRankingEventStatPopularAbilityCard), global::Mobius.Proto.Rank.ProtoRankingEventStatPopularAbilityCard.Parser, new[]{ "AbilityCardId" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Mobius.Proto.Rank.ProtoRankingEventSchedule), global::Mobius.Proto.Rank.ProtoRankingEventSchedule.Parser, new[]{ "EventId", "StartDate", "Code", "Length", "Repeats", "RewardGroups" }, null, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::Mobius.Proto.Rank.ProtoRankingEventRewardGroup), global::Mobius.Proto.Rank.ProtoRankingEventRewardGroup.Parser, new[]{ "Id", "RankStart", "RankStop", "ItemDropTables" }, null, null, null, null)
+            new pbr::GeneratedClrTypeInfo(typeof(global::Mobius.Proto.Rank.ProtoRankingEventRewardGroup), global::Mobius.Proto.Rank.ProtoRankingEventRewardGroup.Parser, new[]{ "Id", "RankStart", "RankStop", "ItemDropTables", "CardDropTables" }, null, null, null, null)
           }));
     }
     #endregion
@@ -3040,6 +3040,7 @@ namespace Mobius.Proto.Rank {
       rankStart_ = other.rankStart_;
       rankStop_ = other.rankStop_;
       itemDropTables_ = other.itemDropTables_.Clone();
+      cardDropTables_ = other.cardDropTables_.Clone();
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
     }
 
@@ -3091,6 +3092,19 @@ namespace Mobius.Proto.Rank {
       get { return itemDropTables_; }
     }
 
+    /// <summary>Field number for the "card_drop_tables" field.</summary>
+    public const int CardDropTablesFieldNumber = 5;
+    private static readonly pb::FieldCodec<string> _repeated_cardDropTables_codec
+        = pb::FieldCodec.ForString(42);
+    private readonly pbc::RepeatedField<string> cardDropTables_ = new pbc::RepeatedField<string>();
+    /// <summary>
+    /// Ability-card drop tables the bracket pays out, each rolled once at claim.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public pbc::RepeatedField<string> CardDropTables {
+      get { return cardDropTables_; }
+    }
+
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public override bool Equals(object other) {
       return Equals(other as ProtoRankingEventRewardGroup);
@@ -3108,6 +3122,7 @@ namespace Mobius.Proto.Rank {
       if (RankStart != other.RankStart) return false;
       if (RankStop != other.RankStop) return false;
       if(!itemDropTables_.Equals(other.itemDropTables_)) return false;
+      if(!cardDropTables_.Equals(other.cardDropTables_)) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
 
@@ -3118,6 +3133,7 @@ namespace Mobius.Proto.Rank {
       if (RankStart != 0L) hash ^= RankStart.GetHashCode();
       if (RankStop != 0L) hash ^= RankStop.GetHashCode();
       hash ^= itemDropTables_.GetHashCode();
+      hash ^= cardDropTables_.GetHashCode();
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
       }
@@ -3147,6 +3163,7 @@ namespace Mobius.Proto.Rank {
         output.WriteInt64(RankStop);
       }
       itemDropTables_.WriteTo(output, _repeated_itemDropTables_codec);
+      cardDropTables_.WriteTo(output, _repeated_cardDropTables_codec);
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
@@ -3169,6 +3186,7 @@ namespace Mobius.Proto.Rank {
         output.WriteInt64(RankStop);
       }
       itemDropTables_.WriteTo(ref output, _repeated_itemDropTables_codec);
+      cardDropTables_.WriteTo(ref output, _repeated_cardDropTables_codec);
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
       }
@@ -3188,6 +3206,7 @@ namespace Mobius.Proto.Rank {
         size += 1 + pb::CodedOutputStream.ComputeInt64Size(RankStop);
       }
       size += itemDropTables_.CalculateSize(_repeated_itemDropTables_codec);
+      size += cardDropTables_.CalculateSize(_repeated_cardDropTables_codec);
       if (_unknownFields != null) {
         size += _unknownFields.CalculateSize();
       }
@@ -3209,6 +3228,7 @@ namespace Mobius.Proto.Rank {
         RankStop = other.RankStop;
       }
       itemDropTables_.Add(other.itemDropTables_);
+      cardDropTables_.Add(other.cardDropTables_);
       _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
     }
 
@@ -3239,6 +3259,10 @@ namespace Mobius.Proto.Rank {
             itemDropTables_.AddEntriesFrom(input, _repeated_itemDropTables_codec);
             break;
           }
+          case 42: {
+            cardDropTables_.AddEntriesFrom(input, _repeated_cardDropTables_codec);
+            break;
+          }
         }
       }
     #endif
@@ -3267,6 +3291,10 @@ namespace Mobius.Proto.Rank {
           }
           case 34: {
             itemDropTables_.AddEntriesFrom(ref input, _repeated_itemDropTables_codec);
+            break;
+          }
+          case 42: {
+            cardDropTables_.AddEntriesFrom(ref input, _repeated_cardDropTables_codec);
             break;
           }
         }

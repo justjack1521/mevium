@@ -762,6 +762,8 @@ type ProtoRankingEventRewardGroup struct {
 	RankStart      int64                  `protobuf:"varint,2,opt,name=rank_start,json=rankStart,proto3" json:"rank_start,omitempty"`
 	RankStop       int64                  `protobuf:"varint,3,opt,name=rank_stop,json=rankStop,proto3" json:"rank_stop,omitempty"`
 	ItemDropTables []string               `protobuf:"bytes,4,rep,name=item_drop_tables,json=itemDropTables,proto3" json:"item_drop_tables,omitempty"`
+	// Ability-card drop tables the bracket pays out, each rolled once at claim.
+	CardDropTables []string `protobuf:"bytes,5,rep,name=card_drop_tables,json=cardDropTables,proto3" json:"card_drop_tables,omitempty"`
 	unknownFields  protoimpl.UnknownFields
 	sizeCache      protoimpl.SizeCache
 }
@@ -820,6 +822,13 @@ func (x *ProtoRankingEventRewardGroup) GetRankStop() int64 {
 func (x *ProtoRankingEventRewardGroup) GetItemDropTables() []string {
 	if x != nil {
 		return x.ItemDropTables
+	}
+	return nil
+}
+
+func (x *ProtoRankingEventRewardGroup) GetCardDropTables() []string {
+	if x != nil {
+		return x.CardDropTables
 	}
 	return nil
 }
@@ -899,13 +908,14 @@ const file_protorank_rank_proto_rawDesc = "" +
 	"\x04code\x18\x03 \x01(\tR\x04code\x12\x16\n" +
 	"\x06length\x18\x04 \x01(\x05R\x06length\x12\x18\n" +
 	"\arepeats\x18\x05 \x01(\bR\arepeats\x12G\n" +
-	"\rreward_groups\x18\x06 \x03(\v2\".rank.ProtoRankingEventRewardGroupR\frewardGroups\"\x94\x01\n" +
+	"\rreward_groups\x18\x06 \x03(\v2\".rank.ProtoRankingEventRewardGroupR\frewardGroups\"\xbe\x01\n" +
 	"\x1cProtoRankingEventRewardGroup\x12\x0e\n" +
 	"\x02id\x18\x01 \x01(\tR\x02id\x12\x1d\n" +
 	"\n" +
 	"rank_start\x18\x02 \x01(\x03R\trankStart\x12\x1b\n" +
 	"\trank_stop\x18\x03 \x01(\x03R\brankStop\x12(\n" +
-	"\x10item_drop_tables\x18\x04 \x03(\tR\x0eitemDropTablesBKZ5github.com/justjack1521/mevium/pkg/genproto/protorank\xaa\x02\x11Mobius.Proto.Rankb\x06proto3"
+	"\x10item_drop_tables\x18\x04 \x03(\tR\x0eitemDropTables\x12(\n" +
+	"\x10card_drop_tables\x18\x05 \x03(\tR\x0ecardDropTablesBKZ5github.com/justjack1521/mevium/pkg/genproto/protorank\xaa\x02\x11Mobius.Proto.Rankb\x06proto3"
 
 var (
 	file_protorank_rank_proto_rawDescOnce sync.Once
