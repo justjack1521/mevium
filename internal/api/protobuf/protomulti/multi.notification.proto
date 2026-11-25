@@ -147,6 +147,7 @@ message GameLockActionNotification {
 
 message GameActionQueueConfirmNotification {
   repeated ProtoGamePartyActionQueue party_action_queues = 1;
+  string game_id = 2;
 }
 
 message GamePlayerRemoveNotification {

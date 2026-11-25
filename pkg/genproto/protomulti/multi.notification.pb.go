@@ -1221,6 +1221,7 @@ func (x *GameLockActionNotification) GetActionLockIndex() int32 {
 type GameActionQueueConfirmNotification struct {
 	state             protoimpl.MessageState       `protogen:"open.v1"`
 	PartyActionQueues []*ProtoGamePartyActionQueue `protobuf:"bytes,1,rep,name=party_action_queues,json=partyActionQueues,proto3" json:"party_action_queues,omitempty"`
+	GameId            string                       `protobuf:"bytes,2,opt,name=game_id,json=gameId,proto3" json:"game_id,omitempty"`
 	unknownFields     protoimpl.UnknownFields
 	sizeCache         protoimpl.SizeCache
 }
@@ -1260,6 +1261,13 @@ func (x *GameActionQueueConfirmNotification) GetPartyActionQueues() []*ProtoGame
 		return x.PartyActionQueues
 	}
 	return nil
+}
+
+func (x *GameActionQueueConfirmNotification) GetGameId() string {
+	if x != nil {
+		return x.GameId
+	}
+	return ""
 }
 
 type GamePlayerRemoveNotification struct {
@@ -2010,9 +2018,10 @@ const file_protomulti_multi_notification_proto_rawDesc = "" +
 	"\vparty_index\x18\x02 \x01(\x05R\n" +
 	"partyIndex\x12!\n" +
 	"\fplayer_index\x18\x03 \x01(\x05R\vplayerIndex\x12*\n" +
-	"\x11action_lock_index\x18\x04 \x01(\x05R\x0factionLockIndex\"v\n" +
+	"\x11action_lock_index\x18\x04 \x01(\x05R\x0factionLockIndex\"\x8f\x01\n" +
 	"\"GameActionQueueConfirmNotification\x12P\n" +
-	"\x13party_action_queues\x18\x01 \x03(\v2 .multi.ProtoGamePartyActionQueueR\x11partyActionQueues\"{\n" +
+	"\x13party_action_queues\x18\x01 \x03(\v2 .multi.ProtoGamePartyActionQueueR\x11partyActionQueues\x12\x17\n" +
+	"\agame_id\x18\x02 \x01(\tR\x06gameId\"{\n" +
 	"\x1cGamePlayerRemoveNotification\x12\x17\n" +
 	"\agame_id\x18\x01 \x01(\tR\x06gameId\x12\x1f\n" +
 	"\vparty_index\x18\x02 \x01(\x05R\n" +

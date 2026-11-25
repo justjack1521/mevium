@@ -59,59 +59,60 @@ namespace Mobius.Proto.Multi {
             "GAIgASgFEhQKDHBsYXllcl9pbmRleBgDIAEoBSJzChpHYW1lTG9ja0FjdGlv",
             "bk5vdGlmaWNhdGlvbhIPCgdnYW1lX2lkGAEgASgJEhMKC3BhcnR5X2luZGV4",
             "GAIgASgFEhQKDHBsYXllcl9pbmRleBgDIAEoBRIZChFhY3Rpb25fbG9ja19p",
-            "bmRleBgEIAEoBSJjCiJHYW1lQWN0aW9uUXVldWVDb25maXJtTm90aWZpY2F0",
+            "bmRleBgEIAEoBSJ0CiJHYW1lQWN0aW9uUXVldWVDb25maXJtTm90aWZpY2F0",
             "aW9uEj0KE3BhcnR5X2FjdGlvbl9xdWV1ZXMYASADKAsyIC5tdWx0aS5Qcm90",
-            "b0dhbWVQYXJ0eUFjdGlvblF1ZXVlIloKHEdhbWVQbGF5ZXJSZW1vdmVOb3Rp",
-            "ZmljYXRpb24SDwoHZ2FtZV9pZBgBIAEoCRITCgtwYXJ0eV9pbmRleBgCIAEo",
-            "BRIUCgxwbGF5ZXJfaW5kZXgYAyABKAUiXgogR2FtZVBsYXllckRpc2Nvbm5l",
-            "Y3ROb3RpZmljYXRpb24SDwoHZ2FtZV9pZBgBIAEoCRITCgtwYXJ0eV9pbmRl",
-            "eBgCIAEoBRIUCgxwbGF5ZXJfaW5kZXgYAyABKAUiXQofR2FtZVBsYXllclJl",
-            "Y29ubmVjdE5vdGlmaWNhdGlvbhIPCgdnYW1lX2lkGAEgASgJEhMKC3BhcnR5",
-            "X2luZGV4GAIgASgFEhQKDHBsYXllcl9pbmRleBgDIAEoBSJZChtHYW1lUGxh",
-            "eWVyRGVhdGhOb3RpZmljYXRpb24SDwoHZ2FtZV9pZBgBIAEoCRITCgtwYXJ0",
-            "eV9pbmRleBgCIAEoBRIUCgxwbGF5ZXJfaW5kZXgYAyABKAUidAocR2FtZVBs",
-            "YXllclJldml2ZU5vdGlmaWNhdGlvbhIPCgdnYW1lX2lkGAEgASgJEhMKC3Bh",
-            "cnR5X2luZGV4GAIgASgFEhQKDHBsYXllcl9pbmRleBgDIAEoBRIYChBzb3Vy",
-            "Y2VfcGxheWVyX2lkGAQgASgJIo8BCiFHYW1lUGxheWVyUmV2aXZlQ2xhaW1O",
-            "b3RpZmljYXRpb24SDwoHZ2FtZV9pZBgBIAEoCRITCgtwYXJ0eV9pbmRleBgC",
-            "IAEoBRIUCgxwbGF5ZXJfaW5kZXgYAyABKAUSGAoQc291cmNlX3BsYXllcl9p",
-            "ZBgEIAEoCRIUCgxyZW1haW5pbmdfbXMYBSABKAMifwonR2FtZVBsYXllclJl",
-            "dml2ZUNsYWltRXhwaXJlTm90aWZpY2F0aW9uEg8KB2dhbWVfaWQYASABKAkS",
-            "EwoLcGFydHlfaW5kZXgYAiABKAUSFAoMcGxheWVyX2luZGV4GAMgASgFEhgK",
-            "EHNvdXJjZV9wbGF5ZXJfaWQYBCABKAkiYwoUR2FtZUNoYXROb3RpZmljYXRp",
-            "b24SDwoHZ2FtZV9pZBgBIAEoCRITCgtwYXJ0eV9pbmRleBgCIAEoBRIUCgxw",
-            "bGF5ZXJfaW5kZXgYAyABKAUSDwoHbWVzc2FnZRgEIAEoCSJlChVHYW1lU3Rh",
-            "bXBOb3RpZmljYXRpb24SDwoHZ2FtZV9pZBgBIAEoCRITCgtwYXJ0eV9pbmRl",
-            "eBgCIAEoBRIUCgxwbGF5ZXJfaW5kZXgYAyABKAUSEAoIc3RhbXBfaWQYBCAB",
-            "KAkivQEKFEdhbWVTeW5jTm90aWZpY2F0aW9uEg8KB2dhbWVfaWQYASABKAkS",
-            "KgoHcGFydGllcxgCIAMoCzIZLm11bHRpLlByb3RvR2FtZVN5bmNQYXJ0eRIj",
-            "CgVwaGFzZRgDIAEoDjIULm11bHRpLkdhbWVTeW5jUGhhc2USGQoRdHVybl9y",
-            "ZW1haW5pbmdfbXMYBCABKAMSKAoHZW5lbWllcxgFIAMoCzIXLm11bHRpLlBy",
-            "b3RvR2FtZUVuZW15SFAq9AIKGk11bHRpTG9iYnlOb3RpZmljYXRpb25UeXBl",
-            "EhUKEUxPQkJZX05PVElGWV9OT05FEAASIQodTE9CQllfTk9USUZZX1BBUlRJ",
-            "Q0lQQU5UX0pPSU4QZBIjCh5MT0JCWV9OT1RJRllfUEFSVElDSVBBTlRfTEVB",
-            "VkUQyAESIwoeTE9CQllfTk9USUZZX1BBUlRJQ0lQQU5UX1JFQURZEKwCEiUK",
-            "IExPQkJZX05PVElGWV9QQVJUSUNJUEFOVF9VTlJFQURZEJADEhwKF0xPQkJZ",
-            "X05PVElGWV9TVEFNUF9TRU5EEPQDEikKJExPQkJZX05PVElGWV9QQVJUSUNJ",
-            "UEFOVF9ERUNLX0NIQU5HRRDYBBIYChNMT0JCWV9OT1RJRllfQ0FOQ0VMELwF",
-            "EhcKEkxPQkJZX05PVElGWV9TVEFSVBCgBhIXChJMT0JCWV9OT1RJRllfUkVB",
-            "RFkQhAcSFgoRTE9CQllfTk9USUZZX0NIQVQQ6Acq+AQKGU11bHRpR2FtZU5v",
-            "dGlmaWNhdGlvblR5cGUSFAoQR0FNRV9OT1RJRllfTk9ORRAAEhUKEUdBTUVf",
-            "Tk9USUZZX1NUQVJUEGQSFgoRR0FNRV9OT1RJRllfUkVBRFkQyAESHQoYR0FN",
-            "RV9OT1RJRllfUExBWUVSX1JFQURZEPoBEh4KGUdBTUVfTk9USUZZX1BMQVlF",
-            "Ul9SRU1PVkUQkwISHwoaR0FNRV9OT1RJRllfRU5RVUVVRV9BQ1RJT04Q3AsS",
-            "HwoaR0FNRV9OT1RJRllfREVRVUVVRV9BQ1RJT04QwAwSHAoXR0FNRV9OT1RJ",
-            "RllfTE9DS19BQ1RJT04QpA0SHgoZR0FNRV9OT1RJRllfUVVFVUVfQ09ORklS",
-            "TRCIDhIdChhHQU1FX05PVElGWV9IUF9DT05TRU5TVVMQ0A8SIgodR0FNRV9O",
-            "T1RJRllfUExBWUVSX0RJU0NPTk5FQ1QQtBASIQocR0FNRV9OT1RJRllfUExB",
-            "WUVSX1JFQ09OTkVDVBCYERIaChVHQU1FX05PVElGWV9HQU1FX1NZTkMQ/BES",
-            "HQoYR0FNRV9OT1RJRllfUExBWUVSX0RFQVRIEOASEh4KGUdBTUVfTk9USUZZ",
-            "X1BMQVlFUl9SRVZJVkUQxBMSJAofR0FNRV9OT1RJRllfUExBWUVSX1JFVklW",
-            "RV9DTEFJTRCoFBIrCiZHQU1FX05PVElGWV9QTEFZRVJfUkVWSVZFX0NMQUlN",
-            "X0VYUElSRRCMFRIVChBHQU1FX05PVElGWV9DSEFUEPAVEhYKEUdBTUVfTk9U",
-            "SUZZX1NUQU1QENQWEhQKD0dBTUVfTk9USUZZX0VORBC4RUJNWjZnaXRodWIu",
-            "Y29tL2p1c3RqYWNrMTUyMS9tZXZpdW0vcGtnL2dlbnByb3RvL3Byb3RvbXVs",
-            "dGmqAhJNb2JpdXMuUHJvdG8uTXVsdGliBnByb3RvMw=="));
+            "b0dhbWVQYXJ0eUFjdGlvblF1ZXVlEg8KB2dhbWVfaWQYAiABKAkiWgocR2Ft",
+            "ZVBsYXllclJlbW92ZU5vdGlmaWNhdGlvbhIPCgdnYW1lX2lkGAEgASgJEhMK",
+            "C3BhcnR5X2luZGV4GAIgASgFEhQKDHBsYXllcl9pbmRleBgDIAEoBSJeCiBH",
+            "YW1lUGxheWVyRGlzY29ubmVjdE5vdGlmaWNhdGlvbhIPCgdnYW1lX2lkGAEg",
+            "ASgJEhMKC3BhcnR5X2luZGV4GAIgASgFEhQKDHBsYXllcl9pbmRleBgDIAEo",
+            "BSJdCh9HYW1lUGxheWVyUmVjb25uZWN0Tm90aWZpY2F0aW9uEg8KB2dhbWVf",
+            "aWQYASABKAkSEwoLcGFydHlfaW5kZXgYAiABKAUSFAoMcGxheWVyX2luZGV4",
+            "GAMgASgFIlkKG0dhbWVQbGF5ZXJEZWF0aE5vdGlmaWNhdGlvbhIPCgdnYW1l",
+            "X2lkGAEgASgJEhMKC3BhcnR5X2luZGV4GAIgASgFEhQKDHBsYXllcl9pbmRl",
+            "eBgDIAEoBSJ0ChxHYW1lUGxheWVyUmV2aXZlTm90aWZpY2F0aW9uEg8KB2dh",
+            "bWVfaWQYASABKAkSEwoLcGFydHlfaW5kZXgYAiABKAUSFAoMcGxheWVyX2lu",
+            "ZGV4GAMgASgFEhgKEHNvdXJjZV9wbGF5ZXJfaWQYBCABKAkijwEKIUdhbWVQ",
+            "bGF5ZXJSZXZpdmVDbGFpbU5vdGlmaWNhdGlvbhIPCgdnYW1lX2lkGAEgASgJ",
+            "EhMKC3BhcnR5X2luZGV4GAIgASgFEhQKDHBsYXllcl9pbmRleBgDIAEoBRIY",
+            "ChBzb3VyY2VfcGxheWVyX2lkGAQgASgJEhQKDHJlbWFpbmluZ19tcxgFIAEo",
+            "AyJ/CidHYW1lUGxheWVyUmV2aXZlQ2xhaW1FeHBpcmVOb3RpZmljYXRpb24S",
+            "DwoHZ2FtZV9pZBgBIAEoCRITCgtwYXJ0eV9pbmRleBgCIAEoBRIUCgxwbGF5",
+            "ZXJfaW5kZXgYAyABKAUSGAoQc291cmNlX3BsYXllcl9pZBgEIAEoCSJjChRH",
+            "YW1lQ2hhdE5vdGlmaWNhdGlvbhIPCgdnYW1lX2lkGAEgASgJEhMKC3BhcnR5",
+            "X2luZGV4GAIgASgFEhQKDHBsYXllcl9pbmRleBgDIAEoBRIPCgdtZXNzYWdl",
+            "GAQgASgJImUKFUdhbWVTdGFtcE5vdGlmaWNhdGlvbhIPCgdnYW1lX2lkGAEg",
+            "ASgJEhMKC3BhcnR5X2luZGV4GAIgASgFEhQKDHBsYXllcl9pbmRleBgDIAEo",
+            "BRIQCghzdGFtcF9pZBgEIAEoCSK9AQoUR2FtZVN5bmNOb3RpZmljYXRpb24S",
+            "DwoHZ2FtZV9pZBgBIAEoCRIqCgdwYXJ0aWVzGAIgAygLMhkubXVsdGkuUHJv",
+            "dG9HYW1lU3luY1BhcnR5EiMKBXBoYXNlGAMgASgOMhQubXVsdGkuR2FtZVN5",
+            "bmNQaGFzZRIZChF0dXJuX3JlbWFpbmluZ19tcxgEIAEoAxIoCgdlbmVtaWVz",
+            "GAUgAygLMhcubXVsdGkuUHJvdG9HYW1lRW5lbXlIUCr0AgoaTXVsdGlMb2Ji",
+            "eU5vdGlmaWNhdGlvblR5cGUSFQoRTE9CQllfTk9USUZZX05PTkUQABIhCh1M",
+            "T0JCWV9OT1RJRllfUEFSVElDSVBBTlRfSk9JThBkEiMKHkxPQkJZX05PVElG",
+            "WV9QQVJUSUNJUEFOVF9MRUFWRRDIARIjCh5MT0JCWV9OT1RJRllfUEFSVElD",
+            "SVBBTlRfUkVBRFkQrAISJQogTE9CQllfTk9USUZZX1BBUlRJQ0lQQU5UX1VO",
+            "UkVBRFkQkAMSHAoXTE9CQllfTk9USUZZX1NUQU1QX1NFTkQQ9AMSKQokTE9C",
+            "QllfTk9USUZZX1BBUlRJQ0lQQU5UX0RFQ0tfQ0hBTkdFENgEEhgKE0xPQkJZ",
+            "X05PVElGWV9DQU5DRUwQvAUSFwoSTE9CQllfTk9USUZZX1NUQVJUEKAGEhcK",
+            "EkxPQkJZX05PVElGWV9SRUFEWRCEBxIWChFMT0JCWV9OT1RJRllfQ0hBVBDo",
+            "Byr4BAoZTXVsdGlHYW1lTm90aWZpY2F0aW9uVHlwZRIUChBHQU1FX05PVElG",
+            "WV9OT05FEAASFQoRR0FNRV9OT1RJRllfU1RBUlQQZBIWChFHQU1FX05PVElG",
+            "WV9SRUFEWRDIARIdChhHQU1FX05PVElGWV9QTEFZRVJfUkVBRFkQ+gESHgoZ",
+            "R0FNRV9OT1RJRllfUExBWUVSX1JFTU9WRRCTAhIfChpHQU1FX05PVElGWV9F",
+            "TlFVRVVFX0FDVElPThDcCxIfChpHQU1FX05PVElGWV9ERVFVRVVFX0FDVElP",
+            "ThDADBIcChdHQU1FX05PVElGWV9MT0NLX0FDVElPThCkDRIeChlHQU1FX05P",
+            "VElGWV9RVUVVRV9DT05GSVJNEIgOEh0KGEdBTUVfTk9USUZZX0hQX0NPTlNF",
+            "TlNVUxDQDxIiCh1HQU1FX05PVElGWV9QTEFZRVJfRElTQ09OTkVDVBC0EBIh",
+            "ChxHQU1FX05PVElGWV9QTEFZRVJfUkVDT05ORUNUEJgREhoKFUdBTUVfTk9U",
+            "SUZZX0dBTUVfU1lOQxD8ERIdChhHQU1FX05PVElGWV9QTEFZRVJfREVBVEgQ",
+            "4BISHgoZR0FNRV9OT1RJRllfUExBWUVSX1JFVklWRRDEExIkCh9HQU1FX05P",
+            "VElGWV9QTEFZRVJfUkVWSVZFX0NMQUlNEKgUEisKJkdBTUVfTk9USUZZX1BM",
+            "QVlFUl9SRVZJVkVfQ0xBSU1fRVhQSVJFEIwVEhUKEEdBTUVfTk9USUZZX0NI",
+            "QVQQ8BUSFgoRR0FNRV9OT1RJRllfU1RBTVAQ1BYSFAoPR0FNRV9OT1RJRllf",
+            "RU5EELhFQk1aNmdpdGh1Yi5jb20vanVzdGphY2sxNTIxL21ldml1bS9wa2cv",
+            "Z2VucHJvdG8vcHJvdG9tdWx0aaoCEk1vYml1cy5Qcm90by5NdWx0aWIGcHJv",
+            "dG8z"));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { global::Mobius.Proto.Multi.MultiReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(new[] {typeof(global::Mobius.Proto.Multi.MultiLobbyNotificationType), typeof(global::Mobius.Proto.Multi.MultiGameNotificationType), }, null, new pbr::GeneratedClrTypeInfo[] {
@@ -133,7 +134,7 @@ namespace Mobius.Proto.Multi {
             new pbr::GeneratedClrTypeInfo(typeof(global::Mobius.Proto.Multi.GameEnqueueActionNotification), global::Mobius.Proto.Multi.GameEnqueueActionNotification.Parser, new[]{ "GameId", "PartyIndex", "PlayerIndex", "Action", "SlotIndex", "Target", "ElementId" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Mobius.Proto.Multi.GameDequeueActionNotification), global::Mobius.Proto.Multi.GameDequeueActionNotification.Parser, new[]{ "GameId", "PartyIndex", "PlayerIndex" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Mobius.Proto.Multi.GameLockActionNotification), global::Mobius.Proto.Multi.GameLockActionNotification.Parser, new[]{ "GameId", "PartyIndex", "PlayerIndex", "ActionLockIndex" }, null, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::Mobius.Proto.Multi.GameActionQueueConfirmNotification), global::Mobius.Proto.Multi.GameActionQueueConfirmNotification.Parser, new[]{ "PartyActionQueues" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Mobius.Proto.Multi.GameActionQueueConfirmNotification), global::Mobius.Proto.Multi.GameActionQueueConfirmNotification.Parser, new[]{ "PartyActionQueues", "GameId" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Mobius.Proto.Multi.GamePlayerRemoveNotification), global::Mobius.Proto.Multi.GamePlayerRemoveNotification.Parser, new[]{ "GameId", "PartyIndex", "PlayerIndex" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Mobius.Proto.Multi.GamePlayerDisconnectNotification), global::Mobius.Proto.Multi.GamePlayerDisconnectNotification.Parser, new[]{ "GameId", "PartyIndex", "PlayerIndex" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Mobius.Proto.Multi.GamePlayerReconnectNotification), global::Mobius.Proto.Multi.GamePlayerReconnectNotification.Parser, new[]{ "GameId", "PartyIndex", "PlayerIndex" }, null, null, null, null),
@@ -4367,6 +4368,7 @@ namespace Mobius.Proto.Multi {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public GameActionQueueConfirmNotification(GameActionQueueConfirmNotification other) : this() {
       partyActionQueues_ = other.partyActionQueues_.Clone();
+      gameId_ = other.gameId_;
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
     }
 
@@ -4385,6 +4387,17 @@ namespace Mobius.Proto.Multi {
       get { return partyActionQueues_; }
     }
 
+    /// <summary>Field number for the "game_id" field.</summary>
+    public const int GameIdFieldNumber = 2;
+    private string gameId_ = "";
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public string GameId {
+      get { return gameId_; }
+      set {
+        gameId_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public override bool Equals(object other) {
       return Equals(other as GameActionQueueConfirmNotification);
@@ -4399,6 +4412,7 @@ namespace Mobius.Proto.Multi {
         return true;
       }
       if(!partyActionQueues_.Equals(other.partyActionQueues_)) return false;
+      if (GameId != other.GameId) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
 
@@ -4406,6 +4420,7 @@ namespace Mobius.Proto.Multi {
     public override int GetHashCode() {
       int hash = 1;
       hash ^= partyActionQueues_.GetHashCode();
+      if (GameId.Length != 0) hash ^= GameId.GetHashCode();
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
       }
@@ -4423,6 +4438,10 @@ namespace Mobius.Proto.Multi {
       output.WriteRawMessage(this);
     #else
       partyActionQueues_.WriteTo(output, _repeated_partyActionQueues_codec);
+      if (GameId.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(GameId);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
@@ -4433,6 +4452,10 @@ namespace Mobius.Proto.Multi {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
       partyActionQueues_.WriteTo(ref output, _repeated_partyActionQueues_codec);
+      if (GameId.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(GameId);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
       }
@@ -4443,6 +4466,9 @@ namespace Mobius.Proto.Multi {
     public int CalculateSize() {
       int size = 0;
       size += partyActionQueues_.CalculateSize(_repeated_partyActionQueues_codec);
+      if (GameId.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(GameId);
+      }
       if (_unknownFields != null) {
         size += _unknownFields.CalculateSize();
       }
@@ -4455,6 +4481,9 @@ namespace Mobius.Proto.Multi {
         return;
       }
       partyActionQueues_.Add(other.partyActionQueues_);
+      if (other.GameId.Length != 0) {
+        GameId = other.GameId;
+      }
       _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
     }
 
@@ -4473,6 +4502,10 @@ namespace Mobius.Proto.Multi {
             partyActionQueues_.AddEntriesFrom(input, _repeated_partyActionQueues_codec);
             break;
           }
+          case 18: {
+            GameId = input.ReadString();
+            break;
+          }
         }
       }
     #endif
@@ -4489,6 +4522,10 @@ namespace Mobius.Proto.Multi {
             break;
           case 10: {
             partyActionQueues_.AddEntriesFrom(ref input, _repeated_partyActionQueues_codec);
+            break;
+          }
+          case 18: {
+            GameId = input.ReadString();
             break;
           }
         }
