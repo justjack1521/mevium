@@ -12,6 +12,10 @@ message BattleCompleteMessage {
   bool revive = 7;
   int32 deck_index = 8;
   string battle_id = 9;
+  // Set when the battle was won on a tower node with a set level: the win count it
+  // sets, as if the player had climbed to that node. Ranking events that count wins
+  // take this as the score instead of adding one. 0 = an ordinary win.
+  int32 tower_set_level = 10;
 }
 
 message PlayerProfileCreatedMessage {

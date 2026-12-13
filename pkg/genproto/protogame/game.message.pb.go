@@ -22,14 +22,18 @@ const (
 )
 
 type BattleCompleteMessage struct {
-	state         protoimpl.MessageState `protogen:"open.v1"`
-	PlayerId      string                 `protobuf:"bytes,1,opt,name=player_id,json=playerId,proto3" json:"player_id,omitempty"`
-	Score         uint64                 `protobuf:"varint,4,opt,name=score,proto3" json:"score,omitempty"`
-	RegionId      string                 `protobuf:"bytes,5,opt,name=region_id,json=regionId,proto3" json:"region_id,omitempty"`
-	NodeIndex     int32                  `protobuf:"varint,6,opt,name=node_index,json=nodeIndex,proto3" json:"node_index,omitempty"`
-	Revive        bool                   `protobuf:"varint,7,opt,name=revive,proto3" json:"revive,omitempty"`
-	DeckIndex     int32                  `protobuf:"varint,8,opt,name=deck_index,json=deckIndex,proto3" json:"deck_index,omitempty"`
-	BattleId      string                 `protobuf:"bytes,9,opt,name=battle_id,json=battleId,proto3" json:"battle_id,omitempty"`
+	state     protoimpl.MessageState `protogen:"open.v1"`
+	PlayerId  string                 `protobuf:"bytes,1,opt,name=player_id,json=playerId,proto3" json:"player_id,omitempty"`
+	Score     uint64                 `protobuf:"varint,4,opt,name=score,proto3" json:"score,omitempty"`
+	RegionId  string                 `protobuf:"bytes,5,opt,name=region_id,json=regionId,proto3" json:"region_id,omitempty"`
+	NodeIndex int32                  `protobuf:"varint,6,opt,name=node_index,json=nodeIndex,proto3" json:"node_index,omitempty"`
+	Revive    bool                   `protobuf:"varint,7,opt,name=revive,proto3" json:"revive,omitempty"`
+	DeckIndex int32                  `protobuf:"varint,8,opt,name=deck_index,json=deckIndex,proto3" json:"deck_index,omitempty"`
+	BattleId  string                 `protobuf:"bytes,9,opt,name=battle_id,json=battleId,proto3" json:"battle_id,omitempty"`
+	// Set when the battle was won on a tower node with a set level: the win count it
+	// sets, as if the player had climbed to that node. Ranking events that count wins
+	// take this as the score instead of adding one. 0 = an ordinary win.
+	TowerSetLevel int32 `protobuf:"varint,10,opt,name=tower_set_level,json=towerSetLevel,proto3" json:"tower_set_level,omitempty"`
 	unknownFields protoimpl.UnknownFields
 	sizeCache     protoimpl.SizeCache
 }
@@ -111,6 +115,13 @@ func (x *BattleCompleteMessage) GetBattleId() string {
 		return x.BattleId
 	}
 	return ""
+}
+
+func (x *BattleCompleteMessage) GetTowerSetLevel() int32 {
+	if x != nil {
+		return x.TowerSetLevel
+	}
+	return 0
 }
 
 type PlayerProfileCreatedMessage struct {
@@ -425,7 +436,7 @@ var File_protogame_game_message_proto protoreflect.FileDescriptor
 
 const file_protogame_game_message_proto_rawDesc = "" +
 	"\n" +
-	"\x1cprotogame/game.message.proto\x12\x04game\"\xda\x01\n" +
+	"\x1cprotogame/game.message.proto\x12\x04game\"\x82\x02\n" +
 	"\x15BattleCompleteMessage\x12\x1b\n" +
 	"\tplayer_id\x18\x01 \x01(\tR\bplayerId\x12\x14\n" +
 	"\x05score\x18\x04 \x01(\x04R\x05score\x12\x1b\n" +
@@ -435,7 +446,9 @@ const file_protogame_game_message_proto_rawDesc = "" +
 	"\x06revive\x18\a \x01(\bR\x06revive\x12\x1d\n" +
 	"\n" +
 	"deck_index\x18\b \x01(\x05R\tdeckIndex\x12\x1b\n" +
-	"\tbattle_id\x18\t \x01(\tR\bbattleId\"\xc8\x01\n" +
+	"\tbattle_id\x18\t \x01(\tR\bbattleId\x12&\n" +
+	"\x0ftower_set_level\x18\n" +
+	" \x01(\x05R\rtowerSetLevel\"\xc8\x01\n" +
 	"\x1bPlayerProfileCreatedMessage\x12\x1b\n" +
 	"\tplayer_id\x18\x01 \x01(\tR\bplayerId\x12\x1f\n" +
 	"\vplayer_name\x18\x02 \x01(\tR\n" +
