@@ -1212,18 +1212,20 @@ func (x *FetchPlayerDataResponse) GetData() *ProtoGameData {
 }
 
 type FirstDailyLoginResponse struct {
-	state              protoimpl.MessageState      `protogen:"open.v1"`
-	LoginBonusReceived int64                       `protobuf:"varint,1,opt,name=login_bonus_received,json=loginBonusReceived,proto3" json:"login_bonus_received,omitempty"`
-	DailyMission       *ProtoDailyMissionInstance  `protobuf:"bytes,2,opt,name=daily_mission,json=dailyMission,proto3" json:"daily_mission,omitempty"`
-	StandardLoginBonus *ProtoLoginCampaignInstance `protobuf:"bytes,3,opt,name=standard_login_bonus,json=standardLoginBonus,proto3" json:"standard_login_bonus,omitempty"`
-	SpecialLoginBonus  *ProtoLoginCampaignInstance `protobuf:"bytes,4,opt,name=special_login_bonus,json=specialLoginBonus,proto3" json:"special_login_bonus,omitempty"`
-	LoginRewards       []*ProtoMailBoxItem         `protobuf:"bytes,5,rep,name=login_rewards,json=loginRewards,proto3" json:"login_rewards,omitempty"`
-	RentalCount        int32                       `protobuf:"varint,6,opt,name=rental_count,json=rentalCount,proto3" json:"rental_count,omitempty"`
-	RentalClaim        bool                        `protobuf:"varint,7,opt,name=rental_claim,json=rentalClaim,proto3" json:"rental_claim,omitempty"`
-	BonusDay           bool                        `protobuf:"varint,8,opt,name=bonus_day,json=bonusDay,proto3" json:"bonus_day,omitempty"`
-	ReceivedGiftBoxes  []string                    `protobuf:"bytes,9,rep,name=received_gift_boxes,json=receivedGiftBoxes,proto3" json:"received_gift_boxes,omitempty"`
-	ExpiredGiftBoxes   []string                    `protobuf:"bytes,10,rep,name=expired_gift_boxes,json=expiredGiftBoxes,proto3" json:"expired_gift_boxes,omitempty"`
-	ItemShops          []*protomodel.ProtoItemShop `protobuf:"bytes,11,rep,name=item_shops,json=itemShops,proto3" json:"item_shops,omitempty"`
+	state              protoimpl.MessageState             `protogen:"open.v1"`
+	LoginBonusReceived int64                              `protobuf:"varint,1,opt,name=login_bonus_received,json=loginBonusReceived,proto3" json:"login_bonus_received,omitempty"`
+	DailyMission       *ProtoDailyMissionInstance         `protobuf:"bytes,2,opt,name=daily_mission,json=dailyMission,proto3" json:"daily_mission,omitempty"`
+	StandardLoginBonus *ProtoLoginCampaignInstance        `protobuf:"bytes,3,opt,name=standard_login_bonus,json=standardLoginBonus,proto3" json:"standard_login_bonus,omitempty"`
+	SpecialLoginBonus  *ProtoLoginCampaignInstance        `protobuf:"bytes,4,opt,name=special_login_bonus,json=specialLoginBonus,proto3" json:"special_login_bonus,omitempty"`
+	LoginRewards       []*ProtoMailBoxItem                `protobuf:"bytes,5,rep,name=login_rewards,json=loginRewards,proto3" json:"login_rewards,omitempty"`
+	RentalCount        int32                              `protobuf:"varint,6,opt,name=rental_count,json=rentalCount,proto3" json:"rental_count,omitempty"`
+	RentalClaim        bool                               `protobuf:"varint,7,opt,name=rental_claim,json=rentalClaim,proto3" json:"rental_claim,omitempty"`
+	BonusDay           bool                               `protobuf:"varint,8,opt,name=bonus_day,json=bonusDay,proto3" json:"bonus_day,omitempty"`
+	ReceivedGiftBoxes  []string                           `protobuf:"bytes,9,rep,name=received_gift_boxes,json=receivedGiftBoxes,proto3" json:"received_gift_boxes,omitempty"`
+	ExpiredGiftBoxes   []string                           `protobuf:"bytes,10,rep,name=expired_gift_boxes,json=expiredGiftBoxes,proto3" json:"expired_gift_boxes,omitempty"`
+	ItemShops          []*protomodel.ProtoItemShop        `protobuf:"bytes,11,rep,name=item_shops,json=itemShops,proto3" json:"item_shops,omitempty"`
+	AbilityShopCards   []*protomodel.ProtoAbilityShopCard `protobuf:"bytes,12,rep,name=ability_shop_cards,json=abilityShopCards,proto3" json:"ability_shop_cards,omitempty"`
+	JobSummonJobs      []*protomodel.ProtoJobSummonJob    `protobuf:"bytes,13,rep,name=job_summon_jobs,json=jobSummonJobs,proto3" json:"job_summon_jobs,omitempty"`
 	unknownFields      protoimpl.UnknownFields
 	sizeCache          protoimpl.SizeCache
 }
@@ -1331,6 +1333,20 @@ func (x *FirstDailyLoginResponse) GetExpiredGiftBoxes() []string {
 func (x *FirstDailyLoginResponse) GetItemShops() []*protomodel.ProtoItemShop {
 	if x != nil {
 		return x.ItemShops
+	}
+	return nil
+}
+
+func (x *FirstDailyLoginResponse) GetAbilityShopCards() []*protomodel.ProtoAbilityShopCard {
+	if x != nil {
+		return x.AbilityShopCards
+	}
+	return nil
+}
+
+func (x *FirstDailyLoginResponse) GetJobSummonJobs() []*protomodel.ProtoJobSummonJob {
+	if x != nil {
+		return x.JobSummonJobs
 	}
 	return nil
 }
@@ -3257,7 +3273,7 @@ const file_protogame_game_response_proto_rawDesc = "" +
 	"Collection\x12 \n" +
 	"\vMultiPlayer\x18\x02 \x01(\bR\vMultiPlayer\"B\n" +
 	"\x17FetchPlayerDataResponse\x12'\n" +
-	"\x04data\x18\x01 \x01(\v2\x13.game.ProtoGameDataR\x04data\"\xea\x04\n" +
+	"\x04data\x18\x01 \x01(\v2\x13.game.ProtoGameDataR\x04data\"\xf7\x05\n" +
 	"\x17FirstDailyLoginResponse\x120\n" +
 	"\x14login_bonus_received\x18\x01 \x01(\x03R\x12loginBonusReceived\x12D\n" +
 	"\rdaily_mission\x18\x02 \x01(\v2\x1f.game.ProtoDailyMissionInstanceR\fdailyMission\x12R\n" +
@@ -3271,7 +3287,9 @@ const file_protogame_game_response_proto_rawDesc = "" +
 	"\x12expired_gift_boxes\x18\n" +
 	" \x03(\tR\x10expiredGiftBoxes\x123\n" +
 	"\n" +
-	"item_shops\x18\v \x03(\v2\x14.model.ProtoItemShopR\titemShops\"y\n" +
+	"item_shops\x18\v \x03(\v2\x14.model.ProtoItemShopR\titemShops\x12I\n" +
+	"\x12ability_shop_cards\x18\f \x03(\v2\x1b.model.ProtoAbilityShopCardR\x10abilityShopCards\x12@\n" +
+	"\x0fjob_summon_jobs\x18\r \x03(\v2\x18.model.ProtoJobSummonJobR\rjobSummonJobs\"y\n" +
 	"\x12FilterSortResponse\x12\x12\n" +
 	"\x04View\x18\x01 \x01(\x05R\x04View\x12\x14\n" +
 	"\x05Index\x18\x02 \x01(\x05R\x05Index\x129\n" +
@@ -3518,17 +3536,19 @@ var file_protogame_game_response_proto_goTypes = []any{
 	(*ProtoDailyMissionInstance)(nil),        // 68: game.ProtoDailyMissionInstance
 	(*ProtoLoginCampaignInstance)(nil),       // 69: game.ProtoLoginCampaignInstance
 	(*protomodel.ProtoItemShop)(nil),         // 70: model.ProtoItemShop
-	(*ProtoCardFilterSort)(nil),              // 71: game.ProtoCardFilterSort
-	(*ProtoStampLayoutCollection)(nil),       // 72: game.ProtoStampLayoutCollection
-	(*ProtoRegionEvent)(nil),                 // 73: game.ProtoRegionEvent
-	(*ProtoRegionNodeEvent)(nil),             // 74: game.ProtoRegionNodeEvent
-	(*ProtoRegionMapInstance)(nil),           // 75: game.ProtoRegionMapInstance
-	(*ProtoAbilityCardSummonDrawResult)(nil), // 76: game.ProtoAbilityCardSummonDrawResult
-	(*ProtoJobCardSummonDrawResult)(nil),     // 77: game.ProtoJobCardSummonDrawResult
-	(*ProtoGiftBoxInstance)(nil),             // 78: game.ProtoGiftBoxInstance
-	(*ProtoRegionArenaEntryData)(nil),        // 79: game.ProtoRegionArenaEntryData
-	(*ProtoStampInstance)(nil),               // 80: game.ProtoStampInstance
-	(*ProtoMultiQuestSchedule)(nil),          // 81: game.ProtoMultiQuestSchedule
+	(*protomodel.ProtoAbilityShopCard)(nil),  // 71: model.ProtoAbilityShopCard
+	(*protomodel.ProtoJobSummonJob)(nil),     // 72: model.ProtoJobSummonJob
+	(*ProtoCardFilterSort)(nil),              // 73: game.ProtoCardFilterSort
+	(*ProtoStampLayoutCollection)(nil),       // 74: game.ProtoStampLayoutCollection
+	(*ProtoRegionEvent)(nil),                 // 75: game.ProtoRegionEvent
+	(*ProtoRegionNodeEvent)(nil),             // 76: game.ProtoRegionNodeEvent
+	(*ProtoRegionMapInstance)(nil),           // 77: game.ProtoRegionMapInstance
+	(*ProtoAbilityCardSummonDrawResult)(nil), // 78: game.ProtoAbilityCardSummonDrawResult
+	(*ProtoJobCardSummonDrawResult)(nil),     // 79: game.ProtoJobCardSummonDrawResult
+	(*ProtoGiftBoxInstance)(nil),             // 80: game.ProtoGiftBoxInstance
+	(*ProtoRegionArenaEntryData)(nil),        // 81: game.ProtoRegionArenaEntryData
+	(*ProtoStampInstance)(nil),               // 82: game.ProtoStampInstance
+	(*ProtoMultiQuestSchedule)(nil),          // 83: game.ProtoMultiQuestSchedule
 }
 var file_protogame_game_response_proto_depIdxs = []int32{
 	59, // 0: game.BattleCompleteResponse.Results:type_name -> game.ProtoLastBattleResults
@@ -3557,50 +3577,52 @@ var file_protogame_game_response_proto_depIdxs = []int32{
 	69, // 23: game.FirstDailyLoginResponse.special_login_bonus:type_name -> game.ProtoLoginCampaignInstance
 	64, // 24: game.FirstDailyLoginResponse.login_rewards:type_name -> game.ProtoMailBoxItem
 	70, // 25: game.FirstDailyLoginResponse.item_shops:type_name -> model.ProtoItemShop
-	71, // 26: game.FilterSortResponse.FilterSort:type_name -> game.ProtoCardFilterSort
-	72, // 27: game.StampLayoutEditAllResponse.Collection:type_name -> game.ProtoStampLayoutCollection
-	60, // 28: game.SkillPanelUnlockResponse.items_removed:type_name -> game.ProtoItemValuePair
-	53, // 29: game.SkillPanelUnlockResponse.weapon_unlock:type_name -> game.SkillPanelUnlockResponse.WeaponUnlockEntry
-	54, // 30: game.SkillPanelUnlockResponse.auto_abilities_added:type_name -> game.SkillPanelUnlockResponse.AutoAbilitiesAddedEntry
-	60, // 31: game.SkillPanelMultiUnlockResponse.items_removed:type_name -> game.ProtoItemValuePair
-	55, // 32: game.SkillPanelMultiUnlockResponse.weapon_unlock:type_name -> game.SkillPanelMultiUnlockResponse.WeaponUnlockEntry
-	56, // 33: game.SkillPanelMultiUnlockResponse.auto_abilities_added:type_name -> game.SkillPanelMultiUnlockResponse.AutoAbilitiesAddedEntry
-	73, // 34: game.TeleportResponse.region_events:type_name -> game.ProtoRegionEvent
-	74, // 35: game.TeleportResponse.node_events:type_name -> game.ProtoRegionNodeEvent
-	75, // 36: game.TeleportResponse.current_map_data:type_name -> game.ProtoRegionMapInstance
-	60, // 37: game.ExpandAbilityCardSlotResponse.cost_item:type_name -> game.ProtoItemValuePair
-	61, // 38: game.ItemShopCardPurchaseResponse.ability_cards:type_name -> game.ProtoAbilityCardInstance
-	61, // 39: game.AbilityShopPurchaseResponse.ability_card_instance:type_name -> game.ProtoAbilityCardInstance
-	60, // 40: game.AbilityShopPurchaseResponse.cost_item:type_name -> game.ProtoItemValuePair
-	73, // 41: game.ClaimRegionMapResponse.region_events:type_name -> game.ProtoRegionEvent
-	57, // 42: game.ClaimRegionMapResponse.augment_level_rewards:type_name -> game.ClaimRegionMapResponse.AugmentLevelRewardsEntry
-	76, // 43: game.AbilityCardSummonResponse.ability_card_results:type_name -> game.ProtoAbilityCardSummonDrawResult
-	77, // 44: game.AbilityCardSummonResponse.job_card_results:type_name -> game.ProtoJobCardSummonDrawResult
-	60, // 45: game.AbilityCardSummonResponse.cost_items:type_name -> game.ProtoItemValuePair
-	64, // 46: game.AbilityCardSummonResponse.inbox_claims:type_name -> game.ProtoMailBoxItem
-	74, // 47: game.ExecuteDialogueResponse.node_events:type_name -> game.ProtoRegionNodeEvent
-	60, // 48: game.RegionMapUnlockResponse.cost_items:type_name -> game.ProtoItemValuePair
-	60, // 49: game.ClaimDungeonResponse.reward_items:type_name -> game.ProtoItemValuePair
-	60, // 50: game.RegionMapNodeUnlockResponse.items_removed:type_name -> game.ProtoItemValuePair
-	60, // 51: game.PurchaseCompanionResponse.cost_item:type_name -> game.ProtoItemValuePair
-	78, // 52: game.PurchaseGiftBoxResponse.instance:type_name -> game.ProtoGiftBoxInstance
-	60, // 53: game.PurchaseGiftBoxResponse.cost_item:type_name -> game.ProtoItemValuePair
-	64, // 54: game.PurchaseGiftBoxResponse.inbox_claims:type_name -> game.ProtoMailBoxItem
-	79, // 55: game.ArenaStartResponse.arena_entry_data:type_name -> game.ProtoRegionArenaEntryData
-	74, // 56: game.ArenaStartResponse.events:type_name -> game.ProtoRegionNodeEvent
-	60, // 57: game.ArenaClaimResponse.reward_items:type_name -> game.ProtoItemValuePair
-	64, // 58: game.ClaimAchievementResponse.inbox_claims:type_name -> game.ProtoMailBoxItem
-	61, // 59: game.PurchaseShopEntryResponse.received_ability_cards:type_name -> game.ProtoAbilityCardInstance
-	60, // 60: game.PurchaseShopEntryResponse.received_items:type_name -> game.ProtoItemValuePair
-	60, // 61: game.PurchaseShopEntryResponse.cost_items:type_name -> game.ProtoItemValuePair
-	80, // 62: game.PurchaseShopEntryResponse.received_stamps:type_name -> game.ProtoStampInstance
-	81, // 63: game.GetMultiQuestScheduleResponse.schedules:type_name -> game.ProtoMultiQuestSchedule
-	58, // 64: game.GetMultiQuestScheduleResponse.clear_counts:type_name -> game.GetMultiQuestScheduleResponse.ClearCountsEntry
-	65, // [65:65] is the sub-list for method output_type
-	65, // [65:65] is the sub-list for method input_type
-	65, // [65:65] is the sub-list for extension type_name
-	65, // [65:65] is the sub-list for extension extendee
-	0,  // [0:65] is the sub-list for field type_name
+	71, // 26: game.FirstDailyLoginResponse.ability_shop_cards:type_name -> model.ProtoAbilityShopCard
+	72, // 27: game.FirstDailyLoginResponse.job_summon_jobs:type_name -> model.ProtoJobSummonJob
+	73, // 28: game.FilterSortResponse.FilterSort:type_name -> game.ProtoCardFilterSort
+	74, // 29: game.StampLayoutEditAllResponse.Collection:type_name -> game.ProtoStampLayoutCollection
+	60, // 30: game.SkillPanelUnlockResponse.items_removed:type_name -> game.ProtoItemValuePair
+	53, // 31: game.SkillPanelUnlockResponse.weapon_unlock:type_name -> game.SkillPanelUnlockResponse.WeaponUnlockEntry
+	54, // 32: game.SkillPanelUnlockResponse.auto_abilities_added:type_name -> game.SkillPanelUnlockResponse.AutoAbilitiesAddedEntry
+	60, // 33: game.SkillPanelMultiUnlockResponse.items_removed:type_name -> game.ProtoItemValuePair
+	55, // 34: game.SkillPanelMultiUnlockResponse.weapon_unlock:type_name -> game.SkillPanelMultiUnlockResponse.WeaponUnlockEntry
+	56, // 35: game.SkillPanelMultiUnlockResponse.auto_abilities_added:type_name -> game.SkillPanelMultiUnlockResponse.AutoAbilitiesAddedEntry
+	75, // 36: game.TeleportResponse.region_events:type_name -> game.ProtoRegionEvent
+	76, // 37: game.TeleportResponse.node_events:type_name -> game.ProtoRegionNodeEvent
+	77, // 38: game.TeleportResponse.current_map_data:type_name -> game.ProtoRegionMapInstance
+	60, // 39: game.ExpandAbilityCardSlotResponse.cost_item:type_name -> game.ProtoItemValuePair
+	61, // 40: game.ItemShopCardPurchaseResponse.ability_cards:type_name -> game.ProtoAbilityCardInstance
+	61, // 41: game.AbilityShopPurchaseResponse.ability_card_instance:type_name -> game.ProtoAbilityCardInstance
+	60, // 42: game.AbilityShopPurchaseResponse.cost_item:type_name -> game.ProtoItemValuePair
+	75, // 43: game.ClaimRegionMapResponse.region_events:type_name -> game.ProtoRegionEvent
+	57, // 44: game.ClaimRegionMapResponse.augment_level_rewards:type_name -> game.ClaimRegionMapResponse.AugmentLevelRewardsEntry
+	78, // 45: game.AbilityCardSummonResponse.ability_card_results:type_name -> game.ProtoAbilityCardSummonDrawResult
+	79, // 46: game.AbilityCardSummonResponse.job_card_results:type_name -> game.ProtoJobCardSummonDrawResult
+	60, // 47: game.AbilityCardSummonResponse.cost_items:type_name -> game.ProtoItemValuePair
+	64, // 48: game.AbilityCardSummonResponse.inbox_claims:type_name -> game.ProtoMailBoxItem
+	76, // 49: game.ExecuteDialogueResponse.node_events:type_name -> game.ProtoRegionNodeEvent
+	60, // 50: game.RegionMapUnlockResponse.cost_items:type_name -> game.ProtoItemValuePair
+	60, // 51: game.ClaimDungeonResponse.reward_items:type_name -> game.ProtoItemValuePair
+	60, // 52: game.RegionMapNodeUnlockResponse.items_removed:type_name -> game.ProtoItemValuePair
+	60, // 53: game.PurchaseCompanionResponse.cost_item:type_name -> game.ProtoItemValuePair
+	80, // 54: game.PurchaseGiftBoxResponse.instance:type_name -> game.ProtoGiftBoxInstance
+	60, // 55: game.PurchaseGiftBoxResponse.cost_item:type_name -> game.ProtoItemValuePair
+	64, // 56: game.PurchaseGiftBoxResponse.inbox_claims:type_name -> game.ProtoMailBoxItem
+	81, // 57: game.ArenaStartResponse.arena_entry_data:type_name -> game.ProtoRegionArenaEntryData
+	76, // 58: game.ArenaStartResponse.events:type_name -> game.ProtoRegionNodeEvent
+	60, // 59: game.ArenaClaimResponse.reward_items:type_name -> game.ProtoItemValuePair
+	64, // 60: game.ClaimAchievementResponse.inbox_claims:type_name -> game.ProtoMailBoxItem
+	61, // 61: game.PurchaseShopEntryResponse.received_ability_cards:type_name -> game.ProtoAbilityCardInstance
+	60, // 62: game.PurchaseShopEntryResponse.received_items:type_name -> game.ProtoItemValuePair
+	60, // 63: game.PurchaseShopEntryResponse.cost_items:type_name -> game.ProtoItemValuePair
+	82, // 64: game.PurchaseShopEntryResponse.received_stamps:type_name -> game.ProtoStampInstance
+	83, // 65: game.GetMultiQuestScheduleResponse.schedules:type_name -> game.ProtoMultiQuestSchedule
+	58, // 66: game.GetMultiQuestScheduleResponse.clear_counts:type_name -> game.GetMultiQuestScheduleResponse.ClearCountsEntry
+	67, // [67:67] is the sub-list for method output_type
+	67, // [67:67] is the sub-list for method input_type
+	67, // [67:67] is the sub-list for extension type_name
+	67, // [67:67] is the sub-list for extension extendee
+	0,  // [0:67] is the sub-list for field type_name
 }
 
 func init() { file_protogame_game_response_proto_init() }

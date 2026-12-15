@@ -52,3 +52,20 @@ message ProtoItemShopEntryPurchaseOptionCost {
   string item_id = 2;
   int32 quantity = 3;
 }
+// A card the ability shop sells to players who have never owned it. Owned
+// cards, and cards whose star the player has reached on the base card, are
+// listed anyway. Dates are UTC unix seconds; 0 means no start or no end. The
+// price is the card's augment config ability shop price, not stored here.
+message ProtoAbilityShopCard {
+  string ability_card_id = 1;
+  int64 start_date = 2;
+  int64 end_date = 3;
+}
+
+// A job in the job summon banner's pool. There is one job banner, so this is
+// just the job and when it joins: UTC unix seconds, 0 for in the pool now.
+// There is no end; a job leaves the pool when its row is removed.
+message ProtoJobSummonJob {
+  string base_job_id = 1;
+  int64 start_date = 2;
+}

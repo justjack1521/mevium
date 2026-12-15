@@ -471,6 +471,125 @@ func (x *ProtoItemShopEntryPurchaseOptionCost) GetQuantity() int32 {
 	return 0
 }
 
+// A card the ability shop sells to players who have never owned it. Owned
+// cards, and cards whose star the player has reached on the base card, are
+// listed anyway. Dates are UTC unix seconds; 0 means no start or no end. The
+// price is the card's augment config ability shop price, not stored here.
+type ProtoAbilityShopCard struct {
+	state         protoimpl.MessageState `protogen:"open.v1"`
+	AbilityCardId string                 `protobuf:"bytes,1,opt,name=ability_card_id,json=abilityCardId,proto3" json:"ability_card_id,omitempty"`
+	StartDate     int64                  `protobuf:"varint,2,opt,name=start_date,json=startDate,proto3" json:"start_date,omitempty"`
+	EndDate       int64                  `protobuf:"varint,3,opt,name=end_date,json=endDate,proto3" json:"end_date,omitempty"`
+	unknownFields protoimpl.UnknownFields
+	sizeCache     protoimpl.SizeCache
+}
+
+func (x *ProtoAbilityShopCard) Reset() {
+	*x = ProtoAbilityShopCard{}
+	mi := &file_protomodel_item_proto_msgTypes[6]
+	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+	ms.StoreMessageInfo(mi)
+}
+
+func (x *ProtoAbilityShopCard) String() string {
+	return protoimpl.X.MessageStringOf(x)
+}
+
+func (*ProtoAbilityShopCard) ProtoMessage() {}
+
+func (x *ProtoAbilityShopCard) ProtoReflect() protoreflect.Message {
+	mi := &file_protomodel_item_proto_msgTypes[6]
+	if x != nil {
+		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+		if ms.LoadMessageInfo() == nil {
+			ms.StoreMessageInfo(mi)
+		}
+		return ms
+	}
+	return mi.MessageOf(x)
+}
+
+// Deprecated: Use ProtoAbilityShopCard.ProtoReflect.Descriptor instead.
+func (*ProtoAbilityShopCard) Descriptor() ([]byte, []int) {
+	return file_protomodel_item_proto_rawDescGZIP(), []int{6}
+}
+
+func (x *ProtoAbilityShopCard) GetAbilityCardId() string {
+	if x != nil {
+		return x.AbilityCardId
+	}
+	return ""
+}
+
+func (x *ProtoAbilityShopCard) GetStartDate() int64 {
+	if x != nil {
+		return x.StartDate
+	}
+	return 0
+}
+
+func (x *ProtoAbilityShopCard) GetEndDate() int64 {
+	if x != nil {
+		return x.EndDate
+	}
+	return 0
+}
+
+// A job in the job summon banner's pool. There is one job banner, so this is
+// just the job and when it joins: UTC unix seconds, 0 for in the pool now.
+// There is no end; a job leaves the pool when its row is removed.
+type ProtoJobSummonJob struct {
+	state         protoimpl.MessageState `protogen:"open.v1"`
+	BaseJobId     string                 `protobuf:"bytes,1,opt,name=base_job_id,json=baseJobId,proto3" json:"base_job_id,omitempty"`
+	StartDate     int64                  `protobuf:"varint,2,opt,name=start_date,json=startDate,proto3" json:"start_date,omitempty"`
+	unknownFields protoimpl.UnknownFields
+	sizeCache     protoimpl.SizeCache
+}
+
+func (x *ProtoJobSummonJob) Reset() {
+	*x = ProtoJobSummonJob{}
+	mi := &file_protomodel_item_proto_msgTypes[7]
+	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+	ms.StoreMessageInfo(mi)
+}
+
+func (x *ProtoJobSummonJob) String() string {
+	return protoimpl.X.MessageStringOf(x)
+}
+
+func (*ProtoJobSummonJob) ProtoMessage() {}
+
+func (x *ProtoJobSummonJob) ProtoReflect() protoreflect.Message {
+	mi := &file_protomodel_item_proto_msgTypes[7]
+	if x != nil {
+		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+		if ms.LoadMessageInfo() == nil {
+			ms.StoreMessageInfo(mi)
+		}
+		return ms
+	}
+	return mi.MessageOf(x)
+}
+
+// Deprecated: Use ProtoJobSummonJob.ProtoReflect.Descriptor instead.
+func (*ProtoJobSummonJob) Descriptor() ([]byte, []int) {
+	return file_protomodel_item_proto_rawDescGZIP(), []int{7}
+}
+
+func (x *ProtoJobSummonJob) GetBaseJobId() string {
+	if x != nil {
+		return x.BaseJobId
+	}
+	return ""
+}
+
+func (x *ProtoJobSummonJob) GetStartDate() int64 {
+	if x != nil {
+		return x.StartDate
+	}
+	return 0
+}
+
 var File_protomodel_item_proto protoreflect.FileDescriptor
 
 const file_protomodel_item_proto_rawDesc = "" +
@@ -514,7 +633,16 @@ const file_protomodel_item_proto_rawDesc = "" +
 	"\x04cost\x18\a \x03(\v2+.model.ProtoItemShopEntryPurchaseOptionCostR\x04cost\"[\n" +
 	"$ProtoItemShopEntryPurchaseOptionCost\x12\x17\n" +
 	"\aitem_id\x18\x02 \x01(\tR\x06itemId\x12\x1a\n" +
-	"\bquantity\x18\x03 \x01(\x05R\bquantityB8Z6github.com/justjack1521/mevium/pkg/genproto/protomodelb\x06proto3"
+	"\bquantity\x18\x03 \x01(\x05R\bquantity\"x\n" +
+	"\x14ProtoAbilityShopCard\x12&\n" +
+	"\x0fability_card_id\x18\x01 \x01(\tR\rabilityCardId\x12\x1d\n" +
+	"\n" +
+	"start_date\x18\x02 \x01(\x03R\tstartDate\x12\x19\n" +
+	"\bend_date\x18\x03 \x01(\x03R\aendDate\"R\n" +
+	"\x11ProtoJobSummonJob\x12\x1e\n" +
+	"\vbase_job_id\x18\x01 \x01(\tR\tbaseJobId\x12\x1d\n" +
+	"\n" +
+	"start_date\x18\x02 \x01(\x03R\tstartDateB8Z6github.com/justjack1521/mevium/pkg/genproto/protomodelb\x06proto3"
 
 var (
 	file_protomodel_item_proto_rawDescOnce sync.Once
@@ -528,7 +656,7 @@ func file_protomodel_item_proto_rawDescGZIP() []byte {
 	return file_protomodel_item_proto_rawDescData
 }
 
-var file_protomodel_item_proto_msgTypes = make([]protoimpl.MessageInfo, 6)
+var file_protomodel_item_proto_msgTypes = make([]protoimpl.MessageInfo, 8)
 var file_protomodel_item_proto_goTypes = []any{
 	(*BaseItem)(nil),                             // 0: model.BaseItem
 	(*ProtoItemShop)(nil),                        // 1: model.ProtoItemShop
@@ -536,6 +664,8 @@ var file_protomodel_item_proto_goTypes = []any{
 	(*ProtoItemShopEntry)(nil),                   // 3: model.ProtoItemShopEntry
 	(*ProtoItemShopEntryPurchaseOption)(nil),     // 4: model.ProtoItemShopEntryPurchaseOption
 	(*ProtoItemShopEntryPurchaseOptionCost)(nil), // 5: model.ProtoItemShopEntryPurchaseOptionCost
+	(*ProtoAbilityShopCard)(nil),                 // 6: model.ProtoAbilityShopCard
+	(*ProtoJobSummonJob)(nil),                    // 7: model.ProtoJobSummonJob
 }
 var file_protomodel_item_proto_depIdxs = []int32{
 	3, // 0: model.ProtoItemShop.entries:type_name -> model.ProtoItemShopEntry
@@ -560,7 +690,7 @@ func file_protomodel_item_proto_init() {
 			GoPackagePath: reflect.TypeOf(x{}).PkgPath(),
 			RawDescriptor: unsafe.Slice(unsafe.StringData(file_protomodel_item_proto_rawDesc), len(file_protomodel_item_proto_rawDesc)),
 			NumEnums:      0,
-			NumMessages:   6,
+			NumMessages:   8,
 			NumExtensions: 0,
 			NumServices:   0,
 		},

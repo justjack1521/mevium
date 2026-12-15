@@ -145,6 +145,8 @@ message FirstDailyLoginResponse {
   repeated string received_gift_boxes = 9;
   repeated string expired_gift_boxes = 10;
   repeated model.ProtoItemShop item_shops = 11;
+  repeated model.ProtoAbilityShopCard ability_shop_cards = 12;
+  repeated model.ProtoJobSummonJob job_summon_jobs = 13;
 }
 
 message FilterSortResponse {

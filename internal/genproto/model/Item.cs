@@ -42,9 +42,12 @@ namespace Model {
             "bXVtX3B1cmNoYXNlGAUgASgFEhkKEXJlcXVpcmVzX3B1cmNoYXNlGAYgASgJ",
             "EjkKBGNvc3QYByADKAsyKy5tb2RlbC5Qcm90b0l0ZW1TaG9wRW50cnlQdXJj",
             "aGFzZU9wdGlvbkNvc3QiSQokUHJvdG9JdGVtU2hvcEVudHJ5UHVyY2hhc2VP",
-            "cHRpb25Db3N0Eg8KB2l0ZW1faWQYAiABKAkSEAoIcXVhbnRpdHkYAyABKAVC",
-            "OFo2Z2l0aHViLmNvbS9qdXN0amFjazE1MjEvbWV2aXVtL3BrZy9nZW5wcm90",
-            "by9wcm90b21vZGVsYgZwcm90bzM="));
+            "cHRpb25Db3N0Eg8KB2l0ZW1faWQYAiABKAkSEAoIcXVhbnRpdHkYAyABKAUi",
+            "VQoUUHJvdG9BYmlsaXR5U2hvcENhcmQSFwoPYWJpbGl0eV9jYXJkX2lkGAEg",
+            "ASgJEhIKCnN0YXJ0X2RhdGUYAiABKAMSEAoIZW5kX2RhdGUYAyABKAMiPAoR",
+            "UHJvdG9Kb2JTdW1tb25Kb2ISEwoLYmFzZV9qb2JfaWQYASABKAkSEgoKc3Rh",
+            "cnRfZGF0ZRgCIAEoA0I4WjZnaXRodWIuY29tL2p1c3RqYWNrMTUyMS9tZXZp",
+            "dW0vcGtnL2dlbnByb3RvL3Byb3RvbW9kZWxiBnByb3RvMw=="));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { },
           new pbr::GeneratedClrTypeInfo(null, null, new pbr::GeneratedClrTypeInfo[] {
@@ -53,7 +56,9 @@ namespace Model {
             new pbr::GeneratedClrTypeInfo(typeof(global::Model.ProtoItemShopCategory), global::Model.ProtoItemShopCategory.Parser, new[]{ "Id", "Name", "Index" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Model.ProtoItemShopEntry), global::Model.ProtoItemShopEntry.Parser, new[]{ "Id", "CategoryId", "ReferenceId", "Source", "Quantity", "MaximumPurchase", "RequiresPurchase", "Options", "AbilityLevel" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Model.ProtoItemShopEntryPurchaseOption), global::Model.ProtoItemShopEntryPurchaseOption.Parser, new[]{ "Id", "StartDate", "EndDate", "MaximumPurchase", "RequiresPurchase", "Cost" }, null, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::Model.ProtoItemShopEntryPurchaseOptionCost), global::Model.ProtoItemShopEntryPurchaseOptionCost.Parser, new[]{ "ItemId", "Quantity" }, null, null, null, null)
+            new pbr::GeneratedClrTypeInfo(typeof(global::Model.ProtoItemShopEntryPurchaseOptionCost), global::Model.ProtoItemShopEntryPurchaseOptionCost.Parser, new[]{ "ItemId", "Quantity" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Model.ProtoAbilityShopCard), global::Model.ProtoAbilityShopCard.Parser, new[]{ "AbilityCardId", "StartDate", "EndDate" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Model.ProtoJobSummonJob), global::Model.ProtoJobSummonJob.Parser, new[]{ "BaseJobId", "StartDate" }, null, null, null, null)
           }));
     }
     #endregion
@@ -1871,6 +1876,469 @@ namespace Model {
           }
           case 24: {
             Quantity = input.ReadInt32();
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
+  /// A card the ability shop sells to players who have never owned it. Owned
+  /// cards, and cards whose star the player has reached on the base card, are
+  /// listed anyway. Dates are UTC unix seconds; 0 means no start or no end. The
+  /// price is the card's augment config ability shop price, not stored here.
+  /// </summary>
+  public sealed partial class ProtoAbilityShopCard : pb::IMessage<ProtoAbilityShopCard>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<ProtoAbilityShopCard> _parser = new pb::MessageParser<ProtoAbilityShopCard>(() => new ProtoAbilityShopCard());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public static pb::MessageParser<ProtoAbilityShopCard> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Model.ItemReflection.Descriptor.MessageTypes[6]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public ProtoAbilityShopCard() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public ProtoAbilityShopCard(ProtoAbilityShopCard other) : this() {
+      abilityCardId_ = other.abilityCardId_;
+      startDate_ = other.startDate_;
+      endDate_ = other.endDate_;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public ProtoAbilityShopCard Clone() {
+      return new ProtoAbilityShopCard(this);
+    }
+
+    /// <summary>Field number for the "ability_card_id" field.</summary>
+    public const int AbilityCardIdFieldNumber = 1;
+    private string abilityCardId_ = "";
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public string AbilityCardId {
+      get { return abilityCardId_; }
+      set {
+        abilityCardId_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "start_date" field.</summary>
+    public const int StartDateFieldNumber = 2;
+    private long startDate_;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public long StartDate {
+      get { return startDate_; }
+      set {
+        startDate_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "end_date" field.</summary>
+    public const int EndDateFieldNumber = 3;
+    private long endDate_;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public long EndDate {
+      get { return endDate_; }
+      set {
+        endDate_ = value;
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public override bool Equals(object other) {
+      return Equals(other as ProtoAbilityShopCard);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public bool Equals(ProtoAbilityShopCard other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (AbilityCardId != other.AbilityCardId) return false;
+      if (StartDate != other.StartDate) return false;
+      if (EndDate != other.EndDate) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (AbilityCardId.Length != 0) hash ^= AbilityCardId.GetHashCode();
+      if (StartDate != 0L) hash ^= StartDate.GetHashCode();
+      if (EndDate != 0L) hash ^= EndDate.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (AbilityCardId.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(AbilityCardId);
+      }
+      if (StartDate != 0L) {
+        output.WriteRawTag(16);
+        output.WriteInt64(StartDate);
+      }
+      if (EndDate != 0L) {
+        output.WriteRawTag(24);
+        output.WriteInt64(EndDate);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (AbilityCardId.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(AbilityCardId);
+      }
+      if (StartDate != 0L) {
+        output.WriteRawTag(16);
+        output.WriteInt64(StartDate);
+      }
+      if (EndDate != 0L) {
+        output.WriteRawTag(24);
+        output.WriteInt64(EndDate);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public int CalculateSize() {
+      int size = 0;
+      if (AbilityCardId.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(AbilityCardId);
+      }
+      if (StartDate != 0L) {
+        size += 1 + pb::CodedOutputStream.ComputeInt64Size(StartDate);
+      }
+      if (EndDate != 0L) {
+        size += 1 + pb::CodedOutputStream.ComputeInt64Size(EndDate);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public void MergeFrom(ProtoAbilityShopCard other) {
+      if (other == null) {
+        return;
+      }
+      if (other.AbilityCardId.Length != 0) {
+        AbilityCardId = other.AbilityCardId;
+      }
+      if (other.StartDate != 0L) {
+        StartDate = other.StartDate;
+      }
+      if (other.EndDate != 0L) {
+        EndDate = other.EndDate;
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+        switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            AbilityCardId = input.ReadString();
+            break;
+          }
+          case 16: {
+            StartDate = input.ReadInt64();
+            break;
+          }
+          case 24: {
+            EndDate = input.ReadInt64();
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+        switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            AbilityCardId = input.ReadString();
+            break;
+          }
+          case 16: {
+            StartDate = input.ReadInt64();
+            break;
+          }
+          case 24: {
+            EndDate = input.ReadInt64();
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
+  /// A job in the job summon banner's pool. There is one job banner, so this is
+  /// just the job and when it joins: UTC unix seconds, 0 for in the pool now.
+  /// There is no end; a job leaves the pool when its row is removed.
+  /// </summary>
+  public sealed partial class ProtoJobSummonJob : pb::IMessage<ProtoJobSummonJob>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<ProtoJobSummonJob> _parser = new pb::MessageParser<ProtoJobSummonJob>(() => new ProtoJobSummonJob());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public static pb::MessageParser<ProtoJobSummonJob> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Model.ItemReflection.Descriptor.MessageTypes[7]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public ProtoJobSummonJob() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public ProtoJobSummonJob(ProtoJobSummonJob other) : this() {
+      baseJobId_ = other.baseJobId_;
+      startDate_ = other.startDate_;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public ProtoJobSummonJob Clone() {
+      return new ProtoJobSummonJob(this);
+    }
+
+    /// <summary>Field number for the "base_job_id" field.</summary>
+    public const int BaseJobIdFieldNumber = 1;
+    private string baseJobId_ = "";
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public string BaseJobId {
+      get { return baseJobId_; }
+      set {
+        baseJobId_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "start_date" field.</summary>
+    public const int StartDateFieldNumber = 2;
+    private long startDate_;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public long StartDate {
+      get { return startDate_; }
+      set {
+        startDate_ = value;
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public override bool Equals(object other) {
+      return Equals(other as ProtoJobSummonJob);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public bool Equals(ProtoJobSummonJob other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (BaseJobId != other.BaseJobId) return false;
+      if (StartDate != other.StartDate) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (BaseJobId.Length != 0) hash ^= BaseJobId.GetHashCode();
+      if (StartDate != 0L) hash ^= StartDate.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (BaseJobId.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(BaseJobId);
+      }
+      if (StartDate != 0L) {
+        output.WriteRawTag(16);
+        output.WriteInt64(StartDate);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (BaseJobId.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(BaseJobId);
+      }
+      if (StartDate != 0L) {
+        output.WriteRawTag(16);
+        output.WriteInt64(StartDate);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public int CalculateSize() {
+      int size = 0;
+      if (BaseJobId.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(BaseJobId);
+      }
+      if (StartDate != 0L) {
+        size += 1 + pb::CodedOutputStream.ComputeInt64Size(StartDate);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public void MergeFrom(ProtoJobSummonJob other) {
+      if (other == null) {
+        return;
+      }
+      if (other.BaseJobId.Length != 0) {
+        BaseJobId = other.BaseJobId;
+      }
+      if (other.StartDate != 0L) {
+        StartDate = other.StartDate;
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+        switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            BaseJobId = input.ReadString();
+            break;
+          }
+          case 16: {
+            StartDate = input.ReadInt64();
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+        switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            BaseJobId = input.ReadString();
+            break;
+          }
+          case 16: {
+            StartDate = input.ReadInt64();
             break;
           }
         }
