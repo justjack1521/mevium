@@ -391,31 +391,31 @@ namespace Mobius.Proto.Game {
             "Eg0KBWxldmVsGAIgASgFEhUKDWhpZ2hlc3RfbGV2ZWwYAyABKAUSDQoFc2Nv",
             "cmUYBCABKAQSFQoNaGlnaGVzdF9zY29yZRgFIAEoBBINCgVzY2FsZRgGIAEo",
             "BRIPCgd1cGRhdGVkGGMgASgDIj8KD1Byb3RvU3VtbW9uRGF0YRIsCgdiYW5u",
-            "ZXJzGAEgAygLMhsuZ2FtZS5Qcm90b1N1bW1vbkJhbm5lckRhdGEiuAEKFVBy",
+            "ZXJzGAEgAygLMhsuZ2FtZS5Qcm90b1N1bW1vbkJhbm5lckRhdGEiywEKFVBy",
             "b3RvU3VtbW9uQmFubmVyRGF0YRIKCgJpZBgBIAEoCRIxCghzY2hlZHVsZRgC",
             "IAEoCzIfLmdhbWUuUHJvdG9TdW1tb25CYW5uZXJTY2hlZHVsZRIQCgh1cGNv",
             "bWluZxgDIAEoCBIPCgdiYXRjaGVzGAQgAygJEhQKDHBpdHlfY291bnRlchgF",
             "IAEoBRIUCgxkcmF3X2NvdW50ZXIYBiABKAUSEQoJbWF4X2RyYXdzGAcgASgF",
-            "Ik0KGVByb3RvU3VtbW9uQmFubmVyU2NoZWR1bGUSCgoCaWQYASABKAkSEgoK",
-            "c3RhcnRfZGF0ZRgCIAEoAxIQCghlbmRfZGF0ZRgDIAEoAyJ8ChdQcm90b011",
-            "bHRpUXVlc3RTY2hlZHVsZRIQCghxdWVzdF9pZBgBIAEoCRISCgpzdGFydF9k",
-            "YXRlGAIgASgDEhAKCGVuZF9kYXRlGAMgASgDEhQKDHN0YW1pbmFfY29zdBgE",
-            "IAEoBRITCgtjbGVhcl9jb3VudBgFIAEoBSJxCg5Qcm90b1N0YW1wRGF0YRIs",
-            "CglpbnZlbnRvcnkYASABKAsyGS5nYW1lLlByb3RvU3RhbXBJbnZlbnRvcnkS",
-            "MQoHbGF5b3V0cxgCIAEoCzIgLmdhbWUuUHJvdG9TdGFtcExheW91dENvbGxl",
-            "Y3Rpb24iQwoTUHJvdG9TdGFtcEludmVudG9yeRIsCgpzdGFtcF9saXN0GAEg",
-            "AygLMhguZ2FtZS5Qcm90b1N0YW1wSW5zdGFuY2UiPwoSUHJvdG9TdGFtcElu",
-            "c3RhbmNlEhUKDWJhc2Vfc3RhbXBfaWQYASABKAkSEgoKY3JlYXRlZF9hdBgC",
-            "IAEoAyJFChpQcm90b1N0YW1wTGF5b3V0Q29sbGVjdGlvbhInCgdsYXlvdXRz",
-            "GAEgAygLMhYuZ2FtZS5Qcm90b1N0YW1wTGF5b3V0IlMKEFByb3RvU3RhbXBM",
-            "YXlvdXQSFAoMbGF5b3V0X2luZGV4GAEgASgFEikKBXNsb3RzGAIgAygLMhou",
-            "Z2FtZS5Qcm90b1N0YW1wTGF5b3V0U2xvdCI8ChRQcm90b1N0YW1wTGF5b3V0",
-            "U2xvdBIQCghzdGFtcF9pZBgBIAEoCRISCgpzbG90X2luZGV4GAIgASgFKnQK",
-            "D1JlZmVyZW5jZVNvdXJjZRIICgROT05FEAASEAoMQUJJTElUWV9DQVJEEAES",
-            "DAoISk9CX0NBUkQQAhIICgRJVEVNEAMSCgoGV0VBUE9OEAQSEwoPRkFJUllf",
-            "Q09NUEFOSU9OEAUSDAoITVBfU1RBTVAQBkJLWjVnaXRodWIuY29tL2p1c3Rq",
-            "YWNrMTUyMS9tZXZpdW0vcGtnL2dlbnByb3RvL3Byb3RvZ2FtZaoCEU1vYml1",
-            "cy5Qcm90by5HYW1lYgZwcm90bzM="));
+            "EhEKCWltYWdlX2tleRgIIAEoCSJNChlQcm90b1N1bW1vbkJhbm5lclNjaGVk",
+            "dWxlEgoKAmlkGAEgASgJEhIKCnN0YXJ0X2RhdGUYAiABKAMSEAoIZW5kX2Rh",
+            "dGUYAyABKAMifAoXUHJvdG9NdWx0aVF1ZXN0U2NoZWR1bGUSEAoIcXVlc3Rf",
+            "aWQYASABKAkSEgoKc3RhcnRfZGF0ZRgCIAEoAxIQCghlbmRfZGF0ZRgDIAEo",
+            "AxIUCgxzdGFtaW5hX2Nvc3QYBCABKAUSEwoLY2xlYXJfY291bnQYBSABKAUi",
+            "cQoOUHJvdG9TdGFtcERhdGESLAoJaW52ZW50b3J5GAEgASgLMhkuZ2FtZS5Q",
+            "cm90b1N0YW1wSW52ZW50b3J5EjEKB2xheW91dHMYAiABKAsyIC5nYW1lLlBy",
+            "b3RvU3RhbXBMYXlvdXRDb2xsZWN0aW9uIkMKE1Byb3RvU3RhbXBJbnZlbnRv",
+            "cnkSLAoKc3RhbXBfbGlzdBgBIAMoCzIYLmdhbWUuUHJvdG9TdGFtcEluc3Rh",
+            "bmNlIj8KElByb3RvU3RhbXBJbnN0YW5jZRIVCg1iYXNlX3N0YW1wX2lkGAEg",
+            "ASgJEhIKCmNyZWF0ZWRfYXQYAiABKAMiRQoaUHJvdG9TdGFtcExheW91dENv",
+            "bGxlY3Rpb24SJwoHbGF5b3V0cxgBIAMoCzIWLmdhbWUuUHJvdG9TdGFtcExh",
+            "eW91dCJTChBQcm90b1N0YW1wTGF5b3V0EhQKDGxheW91dF9pbmRleBgBIAEo",
+            "BRIpCgVzbG90cxgCIAMoCzIaLmdhbWUuUHJvdG9TdGFtcExheW91dFNsb3Qi",
+            "PAoUUHJvdG9TdGFtcExheW91dFNsb3QSEAoIc3RhbXBfaWQYASABKAkSEgoK",
+            "c2xvdF9pbmRleBgCIAEoBSp0Cg9SZWZlcmVuY2VTb3VyY2USCAoETk9ORRAA",
+            "EhAKDEFCSUxJVFlfQ0FSRBABEgwKCEpPQl9DQVJEEAISCAoESVRFTRADEgoK",
+            "BldFQVBPThAEEhMKD0ZBSVJZX0NPTVBBTklPThAFEgwKCE1QX1NUQU1QEAZC",
+            "S1o1Z2l0aHViLmNvbS9qdXN0amFjazE1MjEvbWV2aXVtL3BrZy9nZW5wcm90",
+            "by9wcm90b2dhbWWqAhFNb2JpdXMuUHJvdG8uR2FtZWIGcHJvdG8z"));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { global::Mobius.Proto.Identity.PlayerReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(new[] {typeof(global::Mobius.Proto.Game.ReferenceSource), }, null, new pbr::GeneratedClrTypeInfo[] {
@@ -512,7 +512,7 @@ namespace Mobius.Proto.Game {
             new pbr::GeneratedClrTypeInfo(typeof(global::Mobius.Proto.Game.ProtoTowerData), global::Mobius.Proto.Game.ProtoTowerData.Parser, new[]{ "Towers" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Mobius.Proto.Game.ProtoTowerInstance), global::Mobius.Proto.Game.ProtoTowerInstance.Parser, new[]{ "TowerId", "Level", "HighestLevel", "Score", "HighestScore", "Scale", "Updated" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Mobius.Proto.Game.ProtoSummonData), global::Mobius.Proto.Game.ProtoSummonData.Parser, new[]{ "Banners" }, null, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::Mobius.Proto.Game.ProtoSummonBannerData), global::Mobius.Proto.Game.ProtoSummonBannerData.Parser, new[]{ "Id", "Schedule", "Upcoming", "Batches", "PityCounter", "DrawCounter", "MaxDraws" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Mobius.Proto.Game.ProtoSummonBannerData), global::Mobius.Proto.Game.ProtoSummonBannerData.Parser, new[]{ "Id", "Schedule", "Upcoming", "Batches", "PityCounter", "DrawCounter", "MaxDraws", "ImageKey" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Mobius.Proto.Game.ProtoSummonBannerSchedule), global::Mobius.Proto.Game.ProtoSummonBannerSchedule.Parser, new[]{ "Id", "StartDate", "EndDate" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Mobius.Proto.Game.ProtoMultiQuestSchedule), global::Mobius.Proto.Game.ProtoMultiQuestSchedule.Parser, new[]{ "QuestId", "StartDate", "EndDate", "StaminaCost", "ClearCount" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Mobius.Proto.Game.ProtoStampData), global::Mobius.Proto.Game.ProtoStampData.Parser, new[]{ "Inventory", "Layouts" }, null, null, null, null),
@@ -29364,6 +29364,7 @@ namespace Mobius.Proto.Game {
       pityCounter_ = other.pityCounter_;
       drawCounter_ = other.drawCounter_;
       maxDraws_ = other.maxDraws_;
+      imageKey_ = other.imageKey_;
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
     }
 
@@ -29451,6 +29452,20 @@ namespace Mobius.Proto.Game {
       }
     }
 
+    /// <summary>Field number for the "image_key" field.</summary>
+    public const int ImageKeyFieldNumber = 8;
+    private string imageKey_ = "";
+    /// <summary>
+    /// Which of the banner's image variants the client shows; empty is its default image.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public string ImageKey {
+      get { return imageKey_; }
+      set {
+        imageKey_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public override bool Equals(object other) {
       return Equals(other as ProtoSummonBannerData);
@@ -29471,6 +29486,7 @@ namespace Mobius.Proto.Game {
       if (PityCounter != other.PityCounter) return false;
       if (DrawCounter != other.DrawCounter) return false;
       if (MaxDraws != other.MaxDraws) return false;
+      if (ImageKey != other.ImageKey) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
 
@@ -29484,6 +29500,7 @@ namespace Mobius.Proto.Game {
       if (PityCounter != 0) hash ^= PityCounter.GetHashCode();
       if (DrawCounter != 0) hash ^= DrawCounter.GetHashCode();
       if (MaxDraws != 0) hash ^= MaxDraws.GetHashCode();
+      if (ImageKey.Length != 0) hash ^= ImageKey.GetHashCode();
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
       }
@@ -29525,6 +29542,10 @@ namespace Mobius.Proto.Game {
         output.WriteRawTag(56);
         output.WriteInt32(MaxDraws);
       }
+      if (ImageKey.Length != 0) {
+        output.WriteRawTag(66);
+        output.WriteString(ImageKey);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
@@ -29559,6 +29580,10 @@ namespace Mobius.Proto.Game {
         output.WriteRawTag(56);
         output.WriteInt32(MaxDraws);
       }
+      if (ImageKey.Length != 0) {
+        output.WriteRawTag(66);
+        output.WriteString(ImageKey);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
       }
@@ -29586,6 +29611,9 @@ namespace Mobius.Proto.Game {
       }
       if (MaxDraws != 0) {
         size += 1 + pb::CodedOutputStream.ComputeInt32Size(MaxDraws);
+      }
+      if (ImageKey.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(ImageKey);
       }
       if (_unknownFields != null) {
         size += _unknownFields.CalculateSize();
@@ -29619,6 +29647,9 @@ namespace Mobius.Proto.Game {
       }
       if (other.MaxDraws != 0) {
         MaxDraws = other.MaxDraws;
+      }
+      if (other.ImageKey.Length != 0) {
+        ImageKey = other.ImageKey;
       }
       _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
     }
@@ -29665,6 +29696,10 @@ namespace Mobius.Proto.Game {
             MaxDraws = input.ReadInt32();
             break;
           }
+          case 66: {
+            ImageKey = input.ReadString();
+            break;
+          }
         }
       }
     #endif
@@ -29708,6 +29743,10 @@ namespace Mobius.Proto.Game {
           }
           case 56: {
             MaxDraws = input.ReadInt32();
+            break;
+          }
+          case 66: {
+            ImageKey = input.ReadString();
             break;
           }
         }

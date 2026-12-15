@@ -7096,7 +7096,9 @@ type ProtoSummonBannerData struct {
 	PityCounter int32                      `protobuf:"varint,5,opt,name=pity_counter,json=pityCounter,proto3" json:"pity_counter,omitempty"`
 	DrawCounter int32                      `protobuf:"varint,6,opt,name=draw_counter,json=drawCounter,proto3" json:"draw_counter,omitempty"`
 	// The most draws the banner allows each player; 0 is unlimited.
-	MaxDraws      int32 `protobuf:"varint,7,opt,name=max_draws,json=maxDraws,proto3" json:"max_draws,omitempty"`
+	MaxDraws int32 `protobuf:"varint,7,opt,name=max_draws,json=maxDraws,proto3" json:"max_draws,omitempty"`
+	// Which of the banner's image variants the client shows; empty is its default image.
+	ImageKey      string `protobuf:"bytes,8,opt,name=image_key,json=imageKey,proto3" json:"image_key,omitempty"`
 	unknownFields protoimpl.UnknownFields
 	sizeCache     protoimpl.SizeCache
 }
@@ -7178,6 +7180,13 @@ func (x *ProtoSummonBannerData) GetMaxDraws() int32 {
 		return x.MaxDraws
 	}
 	return 0
+}
+
+func (x *ProtoSummonBannerData) GetImageKey() string {
+	if x != nil {
+		return x.ImageKey
+	}
+	return ""
 }
 
 type ProtoSummonBannerSchedule struct {
@@ -8296,7 +8305,7 @@ const file_protogame_data_proto_rawDesc = "" +
 	"\x05scale\x18\x06 \x01(\x05R\x05scale\x12\x18\n" +
 	"\aupdated\x18c \x01(\x03R\aupdated\"H\n" +
 	"\x0fProtoSummonData\x125\n" +
-	"\abanners\x18\x01 \x03(\v2\x1b.game.ProtoSummonBannerDataR\abanners\"\xfd\x01\n" +
+	"\abanners\x18\x01 \x03(\v2\x1b.game.ProtoSummonBannerDataR\abanners\"\x9a\x02\n" +
 	"\x15ProtoSummonBannerData\x12\x0e\n" +
 	"\x02id\x18\x01 \x01(\tR\x02id\x12;\n" +
 	"\bschedule\x18\x02 \x01(\v2\x1f.game.ProtoSummonBannerScheduleR\bschedule\x12\x1a\n" +
@@ -8304,7 +8313,8 @@ const file_protogame_data_proto_rawDesc = "" +
 	"\abatches\x18\x04 \x03(\tR\abatches\x12!\n" +
 	"\fpity_counter\x18\x05 \x01(\x05R\vpityCounter\x12!\n" +
 	"\fdraw_counter\x18\x06 \x01(\x05R\vdrawCounter\x12\x1b\n" +
-	"\tmax_draws\x18\a \x01(\x05R\bmaxDraws\"e\n" +
+	"\tmax_draws\x18\a \x01(\x05R\bmaxDraws\x12\x1b\n" +
+	"\timage_key\x18\b \x01(\tR\bimageKey\"e\n" +
 	"\x19ProtoSummonBannerSchedule\x12\x0e\n" +
 	"\x02id\x18\x01 \x01(\tR\x02id\x12\x1d\n" +
 	"\n" +

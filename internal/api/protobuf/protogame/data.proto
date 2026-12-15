@@ -801,6 +801,8 @@ message ProtoSummonBannerData {
   int32 draw_counter = 6;
   // The most draws the banner allows each player; 0 is unlimited.
   int32 max_draws = 7;
+  // Which of the banner's image variants the client shows; empty is its default image.
+  string image_key = 8;
 }
 
 message ProtoSummonBannerSchedule {
