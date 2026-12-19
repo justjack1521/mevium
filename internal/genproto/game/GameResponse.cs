@@ -100,104 +100,107 @@ namespace Mobius.Proto.Game {
             "C2l0ZW1fYW1vdW50GAIgASgFEhcKD2N1cnJlbnRfc3RhbWluYRgDIAEoBRIT",
             "CgtzdGFtaW5hX2RlYxgEIAEoBCJSChpTdGFtcExheW91dEVkaXRBbGxSZXNw",
             "b25zZRI0CgpDb2xsZWN0aW9uGAEgASgLMiAuZ2FtZS5Qcm90b1N0YW1wTGF5",
-            "b3V0Q29sbGVjdGlvbiLPBAoYU2tpbGxQYW5lbFVubG9ja1Jlc3BvbnNlEi8K",
-            "DWl0ZW1zX3JlbW92ZWQYASADKAsyGC5nYW1lLlByb3RvSXRlbVZhbHVlUGFp",
-            "chIYChBocF9zdGF0X2luY3JlYXNlGAIgASgFEhwKFGF0dGFja19zdGF0X2lu",
-            "Y3JlYXNlGAMgASgFEiEKGWJyZWFrX3Bvd2VyX3N0YXRfaW5jcmVhc2UYBCAB",
-            "KAUSGwoTbWFnaWNfc3RhdF9pbmNyZWFzZRgFIAEoBRIfChdzdWJfam9iX3Vu",
-            "bG9ja19pbmNyZWFzZRgGIAEoBRIfChd1bHRpbWF0ZV9ib29zdF9pbmNyZWFz",
-            "ZRgHIAEoBRJHCg13ZWFwb25fdW5sb2NrGAggAygLMjAuZ2FtZS5Ta2lsbFBh",
-            "bmVsVW5sb2NrUmVzcG9uc2UuV2VhcG9uVW5sb2NrRW50cnkSVAoUYXV0b19h",
-            "YmlsaXRpZXNfYWRkZWQYCSADKAsyNi5nYW1lLlNraWxsUGFuZWxVbmxvY2tS",
-            "ZXNwb25zZS5BdXRvQWJpbGl0aWVzQWRkZWRFbnRyeRIcChRjcm93bl9sZXZl",
-            "bF9pbmNyZWFzZRgKIAEoCBIbChNzcGVlZF9zdGF0X2luY3JlYXNlGAsgASgF",
-            "GjMKEVdlYXBvblVubG9ja0VudHJ5EgsKA2tleRgBIAEoCRINCgV2YWx1ZRgC",
-            "IAEoBToCOAEaOQoXQXV0b0FiaWxpdGllc0FkZGVkRW50cnkSCwoDa2V5GAEg",
-            "ASgJEg0KBXZhbHVlGAIgASgFOgI4ASL3BAodU2tpbGxQYW5lbE11bHRpVW5s",
-            "b2NrUmVzcG9uc2USLwoNaXRlbXNfcmVtb3ZlZBgBIAMoCzIYLmdhbWUuUHJv",
-            "dG9JdGVtVmFsdWVQYWlyEhgKEGhwX3N0YXRfaW5jcmVhc2UYAiABKAUSHAoU",
-            "YXR0YWNrX3N0YXRfaW5jcmVhc2UYAyABKAUSIQoZYnJlYWtfcG93ZXJfc3Rh",
-            "dF9pbmNyZWFzZRgEIAEoBRIbChNtYWdpY19zdGF0X2luY3JlYXNlGAUgASgF",
-            "Eh8KF3N1Yl9qb2JfdW5sb2NrX2luY3JlYXNlGAYgASgFEh8KF3VsdGltYXRl",
-            "X2Jvb3N0X2luY3JlYXNlGAcgASgFEkwKDXdlYXBvbl91bmxvY2sYCCADKAsy",
-            "NS5nYW1lLlNraWxsUGFuZWxNdWx0aVVubG9ja1Jlc3BvbnNlLldlYXBvblVu",
-            "bG9ja0VudHJ5ElkKFGF1dG9fYWJpbGl0aWVzX2FkZGVkGAkgAygLMjsuZ2Ft",
-            "ZS5Ta2lsbFBhbmVsTXVsdGlVbmxvY2tSZXNwb25zZS5BdXRvQWJpbGl0aWVz",
-            "QWRkZWRFbnRyeRIcChRjcm93bl9sZXZlbF9pbmNyZWFzZRgKIAEoBRIbChNz",
-            "cGVlZF9zdGF0X2luY3JlYXNlGAsgASgFEhcKD3BhbmVsc191bmxvY2tlZBgM",
-            "IAEoBRozChFXZWFwb25VbmxvY2tFbnRyeRILCgNrZXkYASABKAkSDQoFdmFs",
-            "dWUYAiABKAU6AjgBGjkKF0F1dG9BYmlsaXRpZXNBZGRlZEVudHJ5EgsKA2tl",
-            "eRgBIAEoCRINCgV2YWx1ZRgCIAEoBToCOAEiowIKEFRlbGVwb3J0UmVzcG9u",
-            "c2USEgoKcmVnaW9uX21hcBgBIAEoCRIXCg9yZWdpb25fbWFwX25vZGUYAiAB",
-            "KAUSLQoNcmVnaW9uX2V2ZW50cxgDIAMoCzIWLmdhbWUuUHJvdG9SZWdpb25F",
-            "dmVudBIvCgtub2RlX2V2ZW50cxgEIAMoCzIaLmdhbWUuUHJvdG9SZWdpb25O",
-            "b2RlRXZlbnQSOwoQY3VycmVudF9tYXBfZGF0YRgFIAEoCzIcLmdhbWUuUHJv",
-            "dG9SZWdpb25NYXBJbnN0YW5jZUgAiAEBEhoKEnVuYXZhaWxhYmxlX3JlYXNv",
-            "bhgGIAEoBRIUCgxhcmVuYV9yZXNldHMYByADKAlCEwoRX2N1cnJlbnRfbWFw",
-            "X2RhdGEiLQoaUHJvY2Vzc1JlZ2lvbkV2ZW50UmVzcG9uc2USDwoHcGVyc2lz",
-            "dBgBIAEoCCIxCh5Qcm9jZXNzUmVnaW9uTm9kZUV2ZW50UmVzcG9uc2USDwoH",
-            "cGVyc2lzdBgBIAEoCCJMCh1FeHBhbmRBYmlsaXR5Q2FyZFNsb3RSZXNwb25z",
-            "ZRIrCgljb3N0X2l0ZW0YASABKAsyGC5nYW1lLlByb3RvSXRlbVZhbHVlUGFp",
-            "ciIeChxJdGVtU2hvcEl0ZW1QdXJjaGFzZVJlc3BvbnNlIlUKHEl0ZW1TaG9w",
-            "Q2FyZFB1cmNoYXNlUmVzcG9uc2USNQoNYWJpbGl0eV9jYXJkcxgBIAMoCzIe",
-            "LmdhbWUuUHJvdG9BYmlsaXR5Q2FyZEluc3RhbmNlIokBChtBYmlsaXR5U2hv",
-            "cFB1cmNoYXNlUmVzcG9uc2USPQoVYWJpbGl0eV9jYXJkX2luc3RhbmNlGAEg",
-            "ASgLMh4uZ2FtZS5Qcm90b0FiaWxpdHlDYXJkSW5zdGFuY2USKwoJY29zdF9p",
-            "dGVtGAIgASgLMhguZ2FtZS5Qcm90b0l0ZW1WYWx1ZVBhaXIi8AEKFkNsYWlt",
-            "UmVnaW9uTWFwUmVzcG9uc2USFQoNcmVnaW9uX21hcF9pZBgBIAEoCRItCg1y",
-            "ZWdpb25fZXZlbnRzGAMgAygLMhYuZ2FtZS5Qcm90b1JlZ2lvbkV2ZW50ElQK",
-            "FWF1Z21lbnRfbGV2ZWxfcmV3YXJkcxgEIAMoCzI1LmdhbWUuQ2xhaW1SZWdp",
-            "b25NYXBSZXNwb25zZS5BdWdtZW50TGV2ZWxSZXdhcmRzRW50cnkaOgoYQXVn",
-            "bWVudExldmVsUmV3YXJkc0VudHJ5EgsKA2tleRgBIAEoCRINCgV2YWx1ZRgC",
-            "IAEoBToCOAEipwIKGUFiaWxpdHlDYXJkU3VtbW9uUmVzcG9uc2USRAoUYWJp",
-            "bGl0eV9jYXJkX3Jlc3VsdHMYASADKAsyJi5nYW1lLlByb3RvQWJpbGl0eUNh",
-            "cmRTdW1tb25EcmF3UmVzdWx0EjwKEGpvYl9jYXJkX3Jlc3VsdHMYAiADKAsy",
-            "Ii5nYW1lLlByb3RvSm9iQ2FyZFN1bW1vbkRyYXdSZXN1bHQSLAoKY29zdF9p",
-            "dGVtcxgDIAMoCzIYLmdhbWUuUHJvdG9JdGVtVmFsdWVQYWlyEhQKDHBpdHlf",
-            "Y291bnRlchgEIAEoBRIUCgxkcmF3X2NvdW50ZXIYBSABKAUSLAoMaW5ib3hf",
-            "Y2xhaW1zGAYgAygLMhYuZ2FtZS5Qcm90b01haWxCb3hJdGVtIkoKF0V4ZWN1",
-            "dGVEaWFsb2d1ZVJlc3BvbnNlEi8KC25vZGVfZXZlbnRzGAEgAygLMhouZ2Ft",
-            "ZS5Qcm90b1JlZ2lvbk5vZGVFdmVudCJAChpDbGFpbUl0ZW1EaXN0aWxsZXJS",
-            "ZXNwb25zZRIQCghyZWNlaXZlZBgBIAEoBRIQCghkZWNfdGltZRgCIAEoAyJc",
-            "ChdSZWdpb25NYXBVbmxvY2tSZXNwb25zZRITCgt1bmxvY2tfdGltZRgBIAEo",
-            "AxIsCgpjb3N0X2l0ZW1zGAIgAygLMhguZ2FtZS5Qcm90b0l0ZW1WYWx1ZVBh",
-            "aXIiUgoUQ2xhaW1EdW5nZW9uUmVzcG9uc2USCgoCaWQYASABKAkSLgoMcmV3",
-            "YXJkX2l0ZW1zGAIgAygLMhguZ2FtZS5Qcm90b0l0ZW1WYWx1ZVBhaXIiZQob",
-            "UmVnaW9uTWFwTm9kZVVubG9ja1Jlc3BvbnNlEhUKDXVubG9ja2VkX25vZGUY",
-            "ASABKAkSLwoNaXRlbXNfcmVtb3ZlZBgCIAMoCzIYLmdhbWUuUHJvdG9JdGVt",
-            "VmFsdWVQYWlyIlQKGVB1cmNoYXNlQ29tcGFuaW9uUmVzcG9uc2USCgoCaWQY",
-            "ASABKAkSKwoJY29zdF9pdGVtGAIgASgLMhguZ2FtZS5Qcm90b0l0ZW1WYWx1",
-            "ZVBhaXIiogEKF1B1cmNoYXNlR2lmdEJveFJlc3BvbnNlEiwKCGluc3RhbmNl",
-            "GAEgASgLMhouZ2FtZS5Qcm90b0dpZnRCb3hJbnN0YW5jZRIrCgljb3N0X2l0",
-            "ZW0YAiABKAsyGC5nYW1lLlByb3RvSXRlbVZhbHVlUGFpchIsCgxpbmJveF9j",
-            "bGFpbXMYAyADKAsyFi5nYW1lLlByb3RvTWFpbEJveEl0ZW0iXAoWU3RhbWlu",
-            "YURlcG9zaXRSZXNwb25zZRIXCg9zdGFtaW5hX2N1cnJlbnQYASABKAUSEwoL",
-            "c3RhbWluYV9kZWMYAiABKAQSFAoMc3RhbWluYV9iYW5rGAMgASgFIlwKFlN0",
-            "YW1pbmFDb252ZXJ0UmVzcG9uc2USFwoPc3RhbWluYV9jdXJyZW50GAEgASgF",
-            "EhMKC3N0YW1pbmFfZGVjGAIgASgEEhQKDHN0YW1pbmFfYmFuaxgDIAEoBSLT",
-            "AQoSQXJlbmFTdGFydFJlc3BvbnNlEjkKEGFyZW5hX2VudHJ5X2RhdGEYASAB",
-            "KAsyHy5nYW1lLlByb3RvUmVnaW9uQXJlbmFFbnRyeURhdGESKgoGZXZlbnRz",
-            "GAIgAygLMhouZ2FtZS5Qcm90b1JlZ2lvbk5vZGVFdmVudBIXCg9zdGFtaW5h",
-            "X2N1cnJlbnQYAyABKAUSEwoLc3RhbWluYV9kZWMYBCABKAQSEAoIYXJlbmFf",
-            "aWQYBSABKAkSFgoOYXJlbmFfZW50cnlfaWQYBiABKAkidQoSQXJlbmFDbGFp",
-            "bVJlc3BvbnNlEgoKAmlkGAEgASgJEi4KDHJld2FyZF9pdGVtcxgCIAMoCzIY",
-            "LmdhbWUuUHJvdG9JdGVtVmFsdWVQYWlyEhAKCHVubG9ja2VkGAMgASgIEhEK",
-            "CWNvbXBsZXRlZBgEIAEoCCIkChZDb25maXJtR2lmdEJveFJlc3BvbnNlEgoK",
-            "AmlkGAEgASgJIlQKGENsYWltQWNoaWV2ZW1lbnRSZXNwb25zZRIKCgJpZBgB",
-            "IAEoCRIsCgxpbmJveF9jbGFpbXMYAiADKAsyFi5nYW1lLlByb3RvTWFpbEJv",
-            "eEl0ZW0i7gEKGVB1cmNoYXNlU2hvcEVudHJ5UmVzcG9uc2USPgoWcmVjZWl2",
-            "ZWRfYWJpbGl0eV9jYXJkcxgBIAMoCzIeLmdhbWUuUHJvdG9BYmlsaXR5Q2Fy",
-            "ZEluc3RhbmNlEjAKDnJlY2VpdmVkX2l0ZW1zGAIgAygLMhguZ2FtZS5Qcm90",
-            "b0l0ZW1WYWx1ZVBhaXISLAoKY29zdF9pdGVtcxgDIAMoCzIYLmdhbWUuUHJv",
-            "dG9JdGVtVmFsdWVQYWlyEjEKD3JlY2VpdmVkX3N0YW1wcxgEIAMoCzIYLmdh",
-            "bWUuUHJvdG9TdGFtcEluc3RhbmNlItEBCh1HZXRNdWx0aVF1ZXN0U2NoZWR1",
-            "bGVSZXNwb25zZRIwCglzY2hlZHVsZXMYASADKAsyHS5nYW1lLlByb3RvTXVs",
-            "dGlRdWVzdFNjaGVkdWxlEkoKDGNsZWFyX2NvdW50cxgCIAMoCzI0LmdhbWUu",
-            "R2V0TXVsdGlRdWVzdFNjaGVkdWxlUmVzcG9uc2UuQ2xlYXJDb3VudHNFbnRy",
-            "eRoyChBDbGVhckNvdW50c0VudHJ5EgsKA2tleRgBIAEoCRINCgV2YWx1ZRgC",
-            "IAEoBToCOAFCS1o1Z2l0aHViLmNvbS9qdXN0amFjazE1MjEvbWV2aXVtL3Br",
-            "Zy9nZW5wcm90by9wcm90b2dhbWWqAhFNb2JpdXMuUHJvdG8uR2FtZWIGcHJv",
-            "dG8z"));
+            "b3V0Q29sbGVjdGlvbiJhChRKb2JPdmVyQm9vc3RSZXNwb25zZRIYChBvdmVy",
+            "X2Jvb3N0X2xldmVsGAEgASgFEi8KDWl0ZW1zX3JlbW92ZWQYAiADKAsyGC5n",
+            "YW1lLlByb3RvSXRlbVZhbHVlUGFpciLPBAoYU2tpbGxQYW5lbFVubG9ja1Jl",
+            "c3BvbnNlEi8KDWl0ZW1zX3JlbW92ZWQYASADKAsyGC5nYW1lLlByb3RvSXRl",
+            "bVZhbHVlUGFpchIYChBocF9zdGF0X2luY3JlYXNlGAIgASgFEhwKFGF0dGFj",
+            "a19zdGF0X2luY3JlYXNlGAMgASgFEiEKGWJyZWFrX3Bvd2VyX3N0YXRfaW5j",
+            "cmVhc2UYBCABKAUSGwoTbWFnaWNfc3RhdF9pbmNyZWFzZRgFIAEoBRIfChdz",
+            "dWJfam9iX3VubG9ja19pbmNyZWFzZRgGIAEoBRIfChd1bHRpbWF0ZV9ib29z",
+            "dF9pbmNyZWFzZRgHIAEoBRJHCg13ZWFwb25fdW5sb2NrGAggAygLMjAuZ2Ft",
+            "ZS5Ta2lsbFBhbmVsVW5sb2NrUmVzcG9uc2UuV2VhcG9uVW5sb2NrRW50cnkS",
+            "VAoUYXV0b19hYmlsaXRpZXNfYWRkZWQYCSADKAsyNi5nYW1lLlNraWxsUGFu",
+            "ZWxVbmxvY2tSZXNwb25zZS5BdXRvQWJpbGl0aWVzQWRkZWRFbnRyeRIcChRj",
+            "cm93bl9sZXZlbF9pbmNyZWFzZRgKIAEoCBIbChNzcGVlZF9zdGF0X2luY3Jl",
+            "YXNlGAsgASgFGjMKEVdlYXBvblVubG9ja0VudHJ5EgsKA2tleRgBIAEoCRIN",
+            "CgV2YWx1ZRgCIAEoBToCOAEaOQoXQXV0b0FiaWxpdGllc0FkZGVkRW50cnkS",
+            "CwoDa2V5GAEgASgJEg0KBXZhbHVlGAIgASgFOgI4ASL3BAodU2tpbGxQYW5l",
+            "bE11bHRpVW5sb2NrUmVzcG9uc2USLwoNaXRlbXNfcmVtb3ZlZBgBIAMoCzIY",
+            "LmdhbWUuUHJvdG9JdGVtVmFsdWVQYWlyEhgKEGhwX3N0YXRfaW5jcmVhc2UY",
+            "AiABKAUSHAoUYXR0YWNrX3N0YXRfaW5jcmVhc2UYAyABKAUSIQoZYnJlYWtf",
+            "cG93ZXJfc3RhdF9pbmNyZWFzZRgEIAEoBRIbChNtYWdpY19zdGF0X2luY3Jl",
+            "YXNlGAUgASgFEh8KF3N1Yl9qb2JfdW5sb2NrX2luY3JlYXNlGAYgASgFEh8K",
+            "F3VsdGltYXRlX2Jvb3N0X2luY3JlYXNlGAcgASgFEkwKDXdlYXBvbl91bmxv",
+            "Y2sYCCADKAsyNS5nYW1lLlNraWxsUGFuZWxNdWx0aVVubG9ja1Jlc3BvbnNl",
+            "LldlYXBvblVubG9ja0VudHJ5ElkKFGF1dG9fYWJpbGl0aWVzX2FkZGVkGAkg",
+            "AygLMjsuZ2FtZS5Ta2lsbFBhbmVsTXVsdGlVbmxvY2tSZXNwb25zZS5BdXRv",
+            "QWJpbGl0aWVzQWRkZWRFbnRyeRIcChRjcm93bl9sZXZlbF9pbmNyZWFzZRgK",
+            "IAEoBRIbChNzcGVlZF9zdGF0X2luY3JlYXNlGAsgASgFEhcKD3BhbmVsc191",
+            "bmxvY2tlZBgMIAEoBRozChFXZWFwb25VbmxvY2tFbnRyeRILCgNrZXkYASAB",
+            "KAkSDQoFdmFsdWUYAiABKAU6AjgBGjkKF0F1dG9BYmlsaXRpZXNBZGRlZEVu",
+            "dHJ5EgsKA2tleRgBIAEoCRINCgV2YWx1ZRgCIAEoBToCOAEiowIKEFRlbGVw",
+            "b3J0UmVzcG9uc2USEgoKcmVnaW9uX21hcBgBIAEoCRIXCg9yZWdpb25fbWFw",
+            "X25vZGUYAiABKAUSLQoNcmVnaW9uX2V2ZW50cxgDIAMoCzIWLmdhbWUuUHJv",
+            "dG9SZWdpb25FdmVudBIvCgtub2RlX2V2ZW50cxgEIAMoCzIaLmdhbWUuUHJv",
+            "dG9SZWdpb25Ob2RlRXZlbnQSOwoQY3VycmVudF9tYXBfZGF0YRgFIAEoCzIc",
+            "LmdhbWUuUHJvdG9SZWdpb25NYXBJbnN0YW5jZUgAiAEBEhoKEnVuYXZhaWxh",
+            "YmxlX3JlYXNvbhgGIAEoBRIUCgxhcmVuYV9yZXNldHMYByADKAlCEwoRX2N1",
+            "cnJlbnRfbWFwX2RhdGEiLQoaUHJvY2Vzc1JlZ2lvbkV2ZW50UmVzcG9uc2US",
+            "DwoHcGVyc2lzdBgBIAEoCCIxCh5Qcm9jZXNzUmVnaW9uTm9kZUV2ZW50UmVz",
+            "cG9uc2USDwoHcGVyc2lzdBgBIAEoCCJMCh1FeHBhbmRBYmlsaXR5Q2FyZFNs",
+            "b3RSZXNwb25zZRIrCgljb3N0X2l0ZW0YASABKAsyGC5nYW1lLlByb3RvSXRl",
+            "bVZhbHVlUGFpciIeChxJdGVtU2hvcEl0ZW1QdXJjaGFzZVJlc3BvbnNlIlUK",
+            "HEl0ZW1TaG9wQ2FyZFB1cmNoYXNlUmVzcG9uc2USNQoNYWJpbGl0eV9jYXJk",
+            "cxgBIAMoCzIeLmdhbWUuUHJvdG9BYmlsaXR5Q2FyZEluc3RhbmNlIokBChtB",
+            "YmlsaXR5U2hvcFB1cmNoYXNlUmVzcG9uc2USPQoVYWJpbGl0eV9jYXJkX2lu",
+            "c3RhbmNlGAEgASgLMh4uZ2FtZS5Qcm90b0FiaWxpdHlDYXJkSW5zdGFuY2US",
+            "KwoJY29zdF9pdGVtGAIgASgLMhguZ2FtZS5Qcm90b0l0ZW1WYWx1ZVBhaXIi",
+            "8AEKFkNsYWltUmVnaW9uTWFwUmVzcG9uc2USFQoNcmVnaW9uX21hcF9pZBgB",
+            "IAEoCRItCg1yZWdpb25fZXZlbnRzGAMgAygLMhYuZ2FtZS5Qcm90b1JlZ2lv",
+            "bkV2ZW50ElQKFWF1Z21lbnRfbGV2ZWxfcmV3YXJkcxgEIAMoCzI1LmdhbWUu",
+            "Q2xhaW1SZWdpb25NYXBSZXNwb25zZS5BdWdtZW50TGV2ZWxSZXdhcmRzRW50",
+            "cnkaOgoYQXVnbWVudExldmVsUmV3YXJkc0VudHJ5EgsKA2tleRgBIAEoCRIN",
+            "CgV2YWx1ZRgCIAEoBToCOAEi2QIKGUFiaWxpdHlDYXJkU3VtbW9uUmVzcG9u",
+            "c2USRAoUYWJpbGl0eV9jYXJkX3Jlc3VsdHMYASADKAsyJi5nYW1lLlByb3Rv",
+            "QWJpbGl0eUNhcmRTdW1tb25EcmF3UmVzdWx0EjwKEGpvYl9jYXJkX3Jlc3Vs",
+            "dHMYAiADKAsyIi5nYW1lLlByb3RvSm9iQ2FyZFN1bW1vbkRyYXdSZXN1bHQS",
+            "LAoKY29zdF9pdGVtcxgDIAMoCzIYLmdhbWUuUHJvdG9JdGVtVmFsdWVQYWly",
+            "EhQKDHBpdHlfY291bnRlchgEIAEoBRIUCgxkcmF3X2NvdW50ZXIYBSABKAUS",
+            "LAoMaW5ib3hfY2xhaW1zGAYgAygLMhYuZ2FtZS5Qcm90b01haWxCb3hJdGVt",
+            "EjAKDnJlY2VpdmVkX2l0ZW1zGAcgAygLMhguZ2FtZS5Qcm90b0l0ZW1WYWx1",
+            "ZVBhaXIiSgoXRXhlY3V0ZURpYWxvZ3VlUmVzcG9uc2USLwoLbm9kZV9ldmVu",
+            "dHMYASADKAsyGi5nYW1lLlByb3RvUmVnaW9uTm9kZUV2ZW50IkAKGkNsYWlt",
+            "SXRlbURpc3RpbGxlclJlc3BvbnNlEhAKCHJlY2VpdmVkGAEgASgFEhAKCGRl",
+            "Y190aW1lGAIgASgDIlwKF1JlZ2lvbk1hcFVubG9ja1Jlc3BvbnNlEhMKC3Vu",
+            "bG9ja190aW1lGAEgASgDEiwKCmNvc3RfaXRlbXMYAiADKAsyGC5nYW1lLlBy",
+            "b3RvSXRlbVZhbHVlUGFpciJSChRDbGFpbUR1bmdlb25SZXNwb25zZRIKCgJp",
+            "ZBgBIAEoCRIuCgxyZXdhcmRfaXRlbXMYAiADKAsyGC5nYW1lLlByb3RvSXRl",
+            "bVZhbHVlUGFpciJlChtSZWdpb25NYXBOb2RlVW5sb2NrUmVzcG9uc2USFQoN",
+            "dW5sb2NrZWRfbm9kZRgBIAEoCRIvCg1pdGVtc19yZW1vdmVkGAIgAygLMhgu",
+            "Z2FtZS5Qcm90b0l0ZW1WYWx1ZVBhaXIiVAoZUHVyY2hhc2VDb21wYW5pb25S",
+            "ZXNwb25zZRIKCgJpZBgBIAEoCRIrCgljb3N0X2l0ZW0YAiABKAsyGC5nYW1l",
+            "LlByb3RvSXRlbVZhbHVlUGFpciKiAQoXUHVyY2hhc2VHaWZ0Qm94UmVzcG9u",
+            "c2USLAoIaW5zdGFuY2UYASABKAsyGi5nYW1lLlByb3RvR2lmdEJveEluc3Rh",
+            "bmNlEisKCWNvc3RfaXRlbRgCIAEoCzIYLmdhbWUuUHJvdG9JdGVtVmFsdWVQ",
+            "YWlyEiwKDGluYm94X2NsYWltcxgDIAMoCzIWLmdhbWUuUHJvdG9NYWlsQm94",
+            "SXRlbSJcChZTdGFtaW5hRGVwb3NpdFJlc3BvbnNlEhcKD3N0YW1pbmFfY3Vy",
+            "cmVudBgBIAEoBRITCgtzdGFtaW5hX2RlYxgCIAEoBBIUCgxzdGFtaW5hX2Jh",
+            "bmsYAyABKAUiXAoWU3RhbWluYUNvbnZlcnRSZXNwb25zZRIXCg9zdGFtaW5h",
+            "X2N1cnJlbnQYASABKAUSEwoLc3RhbWluYV9kZWMYAiABKAQSFAoMc3RhbWlu",
+            "YV9iYW5rGAMgASgFItMBChJBcmVuYVN0YXJ0UmVzcG9uc2USOQoQYXJlbmFf",
+            "ZW50cnlfZGF0YRgBIAEoCzIfLmdhbWUuUHJvdG9SZWdpb25BcmVuYUVudHJ5",
+            "RGF0YRIqCgZldmVudHMYAiADKAsyGi5nYW1lLlByb3RvUmVnaW9uTm9kZUV2",
+            "ZW50EhcKD3N0YW1pbmFfY3VycmVudBgDIAEoBRITCgtzdGFtaW5hX2RlYxgE",
+            "IAEoBBIQCghhcmVuYV9pZBgFIAEoCRIWCg5hcmVuYV9lbnRyeV9pZBgGIAEo",
+            "CSJ1ChJBcmVuYUNsYWltUmVzcG9uc2USCgoCaWQYASABKAkSLgoMcmV3YXJk",
+            "X2l0ZW1zGAIgAygLMhguZ2FtZS5Qcm90b0l0ZW1WYWx1ZVBhaXISEAoIdW5s",
+            "b2NrZWQYAyABKAgSEQoJY29tcGxldGVkGAQgASgIIiQKFkNvbmZpcm1HaWZ0",
+            "Qm94UmVzcG9uc2USCgoCaWQYASABKAkiVAoYQ2xhaW1BY2hpZXZlbWVudFJl",
+            "c3BvbnNlEgoKAmlkGAEgASgJEiwKDGluYm94X2NsYWltcxgCIAMoCzIWLmdh",
+            "bWUuUHJvdG9NYWlsQm94SXRlbSLuAQoZUHVyY2hhc2VTaG9wRW50cnlSZXNw",
+            "b25zZRI+ChZyZWNlaXZlZF9hYmlsaXR5X2NhcmRzGAEgAygLMh4uZ2FtZS5Q",
+            "cm90b0FiaWxpdHlDYXJkSW5zdGFuY2USMAoOcmVjZWl2ZWRfaXRlbXMYAiAD",
+            "KAsyGC5nYW1lLlByb3RvSXRlbVZhbHVlUGFpchIsCgpjb3N0X2l0ZW1zGAMg",
+            "AygLMhguZ2FtZS5Qcm90b0l0ZW1WYWx1ZVBhaXISMQoPcmVjZWl2ZWRfc3Rh",
+            "bXBzGAQgAygLMhguZ2FtZS5Qcm90b1N0YW1wSW5zdGFuY2Ui0QEKHUdldE11",
+            "bHRpUXVlc3RTY2hlZHVsZVJlc3BvbnNlEjAKCXNjaGVkdWxlcxgBIAMoCzId",
+            "LmdhbWUuUHJvdG9NdWx0aVF1ZXN0U2NoZWR1bGUSSgoMY2xlYXJfY291bnRz",
+            "GAIgAygLMjQuZ2FtZS5HZXRNdWx0aVF1ZXN0U2NoZWR1bGVSZXNwb25zZS5D",
+            "bGVhckNvdW50c0VudHJ5GjIKEENsZWFyQ291bnRzRW50cnkSCwoDa2V5GAEg",
+            "ASgJEg0KBXZhbHVlGAIgASgFOgI4AUJLWjVnaXRodWIuY29tL2p1c3RqYWNr",
+            "MTUyMS9tZXZpdW0vcGtnL2dlbnByb3RvL3Byb3RvZ2FtZaoCEU1vYml1cy5Q",
+            "cm90by5HYW1lYgZwcm90bzM="));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { global::Mobius.Proto.Game.DataReflection.Descriptor, global::Mobius.Proto.Rank.RankReflection.Descriptor, global::Model.ItemReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(null, null, new pbr::GeneratedClrTypeInfo[] {
@@ -227,6 +230,7 @@ namespace Mobius.Proto.Game {
             new pbr::GeneratedClrTypeInfo(typeof(global::Mobius.Proto.Game.UpdateProfileResponse), global::Mobius.Proto.Game.UpdateProfileResponse.Parser, new[]{ "CompanionId" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Mobius.Proto.Game.StaminaRestoreResponse), global::Mobius.Proto.Game.StaminaRestoreResponse.Parser, new[]{ "ItemId", "ItemAmount", "CurrentStamina", "StaminaDec" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Mobius.Proto.Game.StampLayoutEditAllResponse), global::Mobius.Proto.Game.StampLayoutEditAllResponse.Parser, new[]{ "Collection" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Mobius.Proto.Game.JobOverBoostResponse), global::Mobius.Proto.Game.JobOverBoostResponse.Parser, new[]{ "OverBoostLevel", "ItemsRemoved" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Mobius.Proto.Game.SkillPanelUnlockResponse), global::Mobius.Proto.Game.SkillPanelUnlockResponse.Parser, new[]{ "ItemsRemoved", "HpStatIncrease", "AttackStatIncrease", "BreakPowerStatIncrease", "MagicStatIncrease", "SubJobUnlockIncrease", "UltimateBoostIncrease", "WeaponUnlock", "AutoAbilitiesAdded", "CrownLevelIncrease", "SpeedStatIncrease" }, null, null, null, new pbr::GeneratedClrTypeInfo[] { null, null, }),
             new pbr::GeneratedClrTypeInfo(typeof(global::Mobius.Proto.Game.SkillPanelMultiUnlockResponse), global::Mobius.Proto.Game.SkillPanelMultiUnlockResponse.Parser, new[]{ "ItemsRemoved", "HpStatIncrease", "AttackStatIncrease", "BreakPowerStatIncrease", "MagicStatIncrease", "SubJobUnlockIncrease", "UltimateBoostIncrease", "WeaponUnlock", "AutoAbilitiesAdded", "CrownLevelIncrease", "SpeedStatIncrease", "PanelsUnlocked" }, null, null, null, new pbr::GeneratedClrTypeInfo[] { null, null, }),
             new pbr::GeneratedClrTypeInfo(typeof(global::Mobius.Proto.Game.TeleportResponse), global::Mobius.Proto.Game.TeleportResponse.Parser, new[]{ "RegionMap", "RegionMapNode", "RegionEvents", "NodeEvents", "CurrentMapData", "UnavailableReason", "ArenaResets" }, new[]{ "CurrentMapData" }, null, null, null),
@@ -237,7 +241,7 @@ namespace Mobius.Proto.Game {
             new pbr::GeneratedClrTypeInfo(typeof(global::Mobius.Proto.Game.ItemShopCardPurchaseResponse), global::Mobius.Proto.Game.ItemShopCardPurchaseResponse.Parser, new[]{ "AbilityCards" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Mobius.Proto.Game.AbilityShopPurchaseResponse), global::Mobius.Proto.Game.AbilityShopPurchaseResponse.Parser, new[]{ "AbilityCardInstance", "CostItem" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Mobius.Proto.Game.ClaimRegionMapResponse), global::Mobius.Proto.Game.ClaimRegionMapResponse.Parser, new[]{ "RegionMapId", "RegionEvents", "AugmentLevelRewards" }, null, null, null, new pbr::GeneratedClrTypeInfo[] { null, }),
-            new pbr::GeneratedClrTypeInfo(typeof(global::Mobius.Proto.Game.AbilityCardSummonResponse), global::Mobius.Proto.Game.AbilityCardSummonResponse.Parser, new[]{ "AbilityCardResults", "JobCardResults", "CostItems", "PityCounter", "DrawCounter", "InboxClaims" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Mobius.Proto.Game.AbilityCardSummonResponse), global::Mobius.Proto.Game.AbilityCardSummonResponse.Parser, new[]{ "AbilityCardResults", "JobCardResults", "CostItems", "PityCounter", "DrawCounter", "InboxClaims", "ReceivedItems" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Mobius.Proto.Game.ExecuteDialogueResponse), global::Mobius.Proto.Game.ExecuteDialogueResponse.Parser, new[]{ "NodeEvents" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Mobius.Proto.Game.ClaimItemDistillerResponse), global::Mobius.Proto.Game.ClaimItemDistillerResponse.Parser, new[]{ "Received", "DecTime" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Mobius.Proto.Game.RegionMapUnlockResponse), global::Mobius.Proto.Game.RegionMapUnlockResponse.Parser, new[]{ "UnlockTime", "CostItems" }, null, null, null, null),
@@ -6453,6 +6457,206 @@ namespace Mobius.Proto.Game {
 
   }
 
+  public sealed partial class JobOverBoostResponse : pb::IMessage<JobOverBoostResponse>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<JobOverBoostResponse> _parser = new pb::MessageParser<JobOverBoostResponse>(() => new JobOverBoostResponse());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public static pb::MessageParser<JobOverBoostResponse> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Mobius.Proto.Game.GameResponseReflection.Descriptor.MessageTypes[26]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public JobOverBoostResponse() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public JobOverBoostResponse(JobOverBoostResponse other) : this() {
+      overBoostLevel_ = other.overBoostLevel_;
+      itemsRemoved_ = other.itemsRemoved_.Clone();
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public JobOverBoostResponse Clone() {
+      return new JobOverBoostResponse(this);
+    }
+
+    /// <summary>Field number for the "over_boost_level" field.</summary>
+    public const int OverBoostLevelFieldNumber = 1;
+    private int overBoostLevel_;
+    /// <summary>
+    /// The job card's overboost level after the boost.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public int OverBoostLevel {
+      get { return overBoostLevel_; }
+      set {
+        overBoostLevel_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "items_removed" field.</summary>
+    public const int ItemsRemovedFieldNumber = 2;
+    private static readonly pb::FieldCodec<global::Mobius.Proto.Game.ProtoItemValuePair> _repeated_itemsRemoved_codec
+        = pb::FieldCodec.ForMessage(18, global::Mobius.Proto.Game.ProtoItemValuePair.Parser);
+    private readonly pbc::RepeatedField<global::Mobius.Proto.Game.ProtoItemValuePair> itemsRemoved_ = new pbc::RepeatedField<global::Mobius.Proto.Game.ProtoItemValuePair>();
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public pbc::RepeatedField<global::Mobius.Proto.Game.ProtoItemValuePair> ItemsRemoved {
+      get { return itemsRemoved_; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public override bool Equals(object other) {
+      return Equals(other as JobOverBoostResponse);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public bool Equals(JobOverBoostResponse other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (OverBoostLevel != other.OverBoostLevel) return false;
+      if(!itemsRemoved_.Equals(other.itemsRemoved_)) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (OverBoostLevel != 0) hash ^= OverBoostLevel.GetHashCode();
+      hash ^= itemsRemoved_.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (OverBoostLevel != 0) {
+        output.WriteRawTag(8);
+        output.WriteInt32(OverBoostLevel);
+      }
+      itemsRemoved_.WriteTo(output, _repeated_itemsRemoved_codec);
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (OverBoostLevel != 0) {
+        output.WriteRawTag(8);
+        output.WriteInt32(OverBoostLevel);
+      }
+      itemsRemoved_.WriteTo(ref output, _repeated_itemsRemoved_codec);
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public int CalculateSize() {
+      int size = 0;
+      if (OverBoostLevel != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeInt32Size(OverBoostLevel);
+      }
+      size += itemsRemoved_.CalculateSize(_repeated_itemsRemoved_codec);
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public void MergeFrom(JobOverBoostResponse other) {
+      if (other == null) {
+        return;
+      }
+      if (other.OverBoostLevel != 0) {
+        OverBoostLevel = other.OverBoostLevel;
+      }
+      itemsRemoved_.Add(other.itemsRemoved_);
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+        switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 8: {
+            OverBoostLevel = input.ReadInt32();
+            break;
+          }
+          case 18: {
+            itemsRemoved_.AddEntriesFrom(input, _repeated_itemsRemoved_codec);
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+        switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 8: {
+            OverBoostLevel = input.ReadInt32();
+            break;
+          }
+          case 18: {
+            itemsRemoved_.AddEntriesFrom(ref input, _repeated_itemsRemoved_codec);
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
   public sealed partial class SkillPanelUnlockResponse : pb::IMessage<SkillPanelUnlockResponse>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -6465,7 +6669,7 @@ namespace Mobius.Proto.Game {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Mobius.Proto.Game.GameResponseReflection.Descriptor.MessageTypes[26]; }
+      get { return global::Mobius.Proto.Game.GameResponseReflection.Descriptor.MessageTypes[27]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -6964,7 +7168,7 @@ namespace Mobius.Proto.Game {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Mobius.Proto.Game.GameResponseReflection.Descriptor.MessageTypes[27]; }
+      get { return global::Mobius.Proto.Game.GameResponseReflection.Descriptor.MessageTypes[28]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -7502,7 +7706,7 @@ namespace Mobius.Proto.Game {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Mobius.Proto.Game.GameResponseReflection.Descriptor.MessageTypes[28]; }
+      get { return global::Mobius.Proto.Game.GameResponseReflection.Descriptor.MessageTypes[29]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -7866,7 +8070,7 @@ namespace Mobius.Proto.Game {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Mobius.Proto.Game.GameResponseReflection.Descriptor.MessageTypes[29]; }
+      get { return global::Mobius.Proto.Game.GameResponseReflection.Descriptor.MessageTypes[30]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -8038,7 +8242,7 @@ namespace Mobius.Proto.Game {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Mobius.Proto.Game.GameResponseReflection.Descriptor.MessageTypes[30]; }
+      get { return global::Mobius.Proto.Game.GameResponseReflection.Descriptor.MessageTypes[31]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -8210,7 +8414,7 @@ namespace Mobius.Proto.Game {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Mobius.Proto.Game.GameResponseReflection.Descriptor.MessageTypes[31]; }
+      get { return global::Mobius.Proto.Game.GameResponseReflection.Descriptor.MessageTypes[32]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -8391,7 +8595,7 @@ namespace Mobius.Proto.Game {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Mobius.Proto.Game.GameResponseReflection.Descriptor.MessageTypes[32]; }
+      get { return global::Mobius.Proto.Game.GameResponseReflection.Descriptor.MessageTypes[33]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -8527,7 +8731,7 @@ namespace Mobius.Proto.Game {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Mobius.Proto.Game.GameResponseReflection.Descriptor.MessageTypes[33]; }
+      get { return global::Mobius.Proto.Game.GameResponseReflection.Descriptor.MessageTypes[34]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -8688,7 +8892,7 @@ namespace Mobius.Proto.Game {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Mobius.Proto.Game.GameResponseReflection.Descriptor.MessageTypes[34]; }
+      get { return global::Mobius.Proto.Game.GameResponseReflection.Descriptor.MessageTypes[35]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -8914,7 +9118,7 @@ namespace Mobius.Proto.Game {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Mobius.Proto.Game.GameResponseReflection.Descriptor.MessageTypes[35]; }
+      get { return global::Mobius.Proto.Game.GameResponseReflection.Descriptor.MessageTypes[36]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -9136,7 +9340,7 @@ namespace Mobius.Proto.Game {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Mobius.Proto.Game.GameResponseReflection.Descriptor.MessageTypes[36]; }
+      get { return global::Mobius.Proto.Game.GameResponseReflection.Descriptor.MessageTypes[37]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -9159,6 +9363,7 @@ namespace Mobius.Proto.Game {
       pityCounter_ = other.pityCounter_;
       drawCounter_ = other.drawCounter_;
       inboxClaims_ = other.inboxClaims_.Clone();
+      receivedItems_ = other.receivedItems_.Clone();
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
     }
 
@@ -9232,6 +9437,20 @@ namespace Mobius.Proto.Game {
       get { return inboxClaims_; }
     }
 
+    /// <summary>Field number for the "received_items" field.</summary>
+    public const int ReceivedItemsFieldNumber = 7;
+    private static readonly pb::FieldCodec<global::Mobius.Proto.Game.ProtoItemValuePair> _repeated_receivedItems_codec
+        = pb::FieldCodec.ForMessage(58, global::Mobius.Proto.Game.ProtoItemValuePair.Parser);
+    private readonly pbc::RepeatedField<global::Mobius.Proto.Game.ProtoItemValuePair> receivedItems_ = new pbc::RepeatedField<global::Mobius.Proto.Game.ProtoItemValuePair>();
+    /// <summary>
+    /// Items the summon added to the inventory: auto sold draws' proceeds and the
+    /// banner's duplicate reward, as actually added.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public pbc::RepeatedField<global::Mobius.Proto.Game.ProtoItemValuePair> ReceivedItems {
+      get { return receivedItems_; }
+    }
+
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public override bool Equals(object other) {
       return Equals(other as AbilityCardSummonResponse);
@@ -9251,6 +9470,7 @@ namespace Mobius.Proto.Game {
       if (PityCounter != other.PityCounter) return false;
       if (DrawCounter != other.DrawCounter) return false;
       if(!inboxClaims_.Equals(other.inboxClaims_)) return false;
+      if(!receivedItems_.Equals(other.receivedItems_)) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
 
@@ -9263,6 +9483,7 @@ namespace Mobius.Proto.Game {
       if (PityCounter != 0) hash ^= PityCounter.GetHashCode();
       if (DrawCounter != 0) hash ^= DrawCounter.GetHashCode();
       hash ^= inboxClaims_.GetHashCode();
+      hash ^= receivedItems_.GetHashCode();
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
       }
@@ -9291,6 +9512,7 @@ namespace Mobius.Proto.Game {
         output.WriteInt32(DrawCounter);
       }
       inboxClaims_.WriteTo(output, _repeated_inboxClaims_codec);
+      receivedItems_.WriteTo(output, _repeated_receivedItems_codec);
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
@@ -9312,6 +9534,7 @@ namespace Mobius.Proto.Game {
         output.WriteInt32(DrawCounter);
       }
       inboxClaims_.WriteTo(ref output, _repeated_inboxClaims_codec);
+      receivedItems_.WriteTo(ref output, _repeated_receivedItems_codec);
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
       }
@@ -9331,6 +9554,7 @@ namespace Mobius.Proto.Game {
         size += 1 + pb::CodedOutputStream.ComputeInt32Size(DrawCounter);
       }
       size += inboxClaims_.CalculateSize(_repeated_inboxClaims_codec);
+      size += receivedItems_.CalculateSize(_repeated_receivedItems_codec);
       if (_unknownFields != null) {
         size += _unknownFields.CalculateSize();
       }
@@ -9352,6 +9576,7 @@ namespace Mobius.Proto.Game {
         DrawCounter = other.DrawCounter;
       }
       inboxClaims_.Add(other.inboxClaims_);
+      receivedItems_.Add(other.receivedItems_);
       _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
     }
 
@@ -9388,6 +9613,10 @@ namespace Mobius.Proto.Game {
           }
           case 50: {
             inboxClaims_.AddEntriesFrom(input, _repeated_inboxClaims_codec);
+            break;
+          }
+          case 58: {
+            receivedItems_.AddEntriesFrom(input, _repeated_receivedItems_codec);
             break;
           }
         }
@@ -9428,6 +9657,10 @@ namespace Mobius.Proto.Game {
             inboxClaims_.AddEntriesFrom(ref input, _repeated_inboxClaims_codec);
             break;
           }
+          case 58: {
+            receivedItems_.AddEntriesFrom(ref input, _repeated_receivedItems_codec);
+            break;
+          }
         }
       }
     }
@@ -9447,7 +9680,7 @@ namespace Mobius.Proto.Game {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Mobius.Proto.Game.GameResponseReflection.Descriptor.MessageTypes[37]; }
+      get { return global::Mobius.Proto.Game.GameResponseReflection.Descriptor.MessageTypes[38]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -9608,7 +9841,7 @@ namespace Mobius.Proto.Game {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Mobius.Proto.Game.GameResponseReflection.Descriptor.MessageTypes[38]; }
+      get { return global::Mobius.Proto.Game.GameResponseReflection.Descriptor.MessageTypes[39]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -9816,7 +10049,7 @@ namespace Mobius.Proto.Game {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Mobius.Proto.Game.GameResponseReflection.Descriptor.MessageTypes[39]; }
+      get { return global::Mobius.Proto.Game.GameResponseReflection.Descriptor.MessageTypes[40]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -10013,7 +10246,7 @@ namespace Mobius.Proto.Game {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Mobius.Proto.Game.GameResponseReflection.Descriptor.MessageTypes[40]; }
+      get { return global::Mobius.Proto.Game.GameResponseReflection.Descriptor.MessageTypes[41]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -10210,7 +10443,7 @@ namespace Mobius.Proto.Game {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Mobius.Proto.Game.GameResponseReflection.Descriptor.MessageTypes[41]; }
+      get { return global::Mobius.Proto.Game.GameResponseReflection.Descriptor.MessageTypes[42]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -10407,7 +10640,7 @@ namespace Mobius.Proto.Game {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Mobius.Proto.Game.GameResponseReflection.Descriptor.MessageTypes[42]; }
+      get { return global::Mobius.Proto.Game.GameResponseReflection.Descriptor.MessageTypes[43]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -10624,7 +10857,7 @@ namespace Mobius.Proto.Game {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Mobius.Proto.Game.GameResponseReflection.Descriptor.MessageTypes[43]; }
+      get { return global::Mobius.Proto.Game.GameResponseReflection.Descriptor.MessageTypes[44]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -10875,7 +11108,7 @@ namespace Mobius.Proto.Game {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Mobius.Proto.Game.GameResponseReflection.Descriptor.MessageTypes[44]; }
+      get { return global::Mobius.Proto.Game.GameResponseReflection.Descriptor.MessageTypes[45]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -11119,7 +11352,7 @@ namespace Mobius.Proto.Game {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Mobius.Proto.Game.GameResponseReflection.Descriptor.MessageTypes[45]; }
+      get { return global::Mobius.Proto.Game.GameResponseReflection.Descriptor.MessageTypes[46]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -11363,7 +11596,7 @@ namespace Mobius.Proto.Game {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Mobius.Proto.Game.GameResponseReflection.Descriptor.MessageTypes[46]; }
+      get { return global::Mobius.Proto.Game.GameResponseReflection.Descriptor.MessageTypes[47]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -11713,7 +11946,7 @@ namespace Mobius.Proto.Game {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Mobius.Proto.Game.GameResponseReflection.Descriptor.MessageTypes[47]; }
+      get { return global::Mobius.Proto.Game.GameResponseReflection.Descriptor.MessageTypes[48]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -11982,7 +12215,7 @@ namespace Mobius.Proto.Game {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Mobius.Proto.Game.GameResponseReflection.Descriptor.MessageTypes[48]; }
+      get { return global::Mobius.Proto.Game.GameResponseReflection.Descriptor.MessageTypes[49]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -12154,7 +12387,7 @@ namespace Mobius.Proto.Game {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Mobius.Proto.Game.GameResponseReflection.Descriptor.MessageTypes[49]; }
+      get { return global::Mobius.Proto.Game.GameResponseReflection.Descriptor.MessageTypes[50]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -12351,7 +12584,7 @@ namespace Mobius.Proto.Game {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Mobius.Proto.Game.GameResponseReflection.Descriptor.MessageTypes[50]; }
+      get { return global::Mobius.Proto.Game.GameResponseReflection.Descriptor.MessageTypes[51]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -12590,7 +12823,7 @@ namespace Mobius.Proto.Game {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Mobius.Proto.Game.GameResponseReflection.Descriptor.MessageTypes[51]; }
+      get { return global::Mobius.Proto.Game.GameResponseReflection.Descriptor.MessageTypes[52]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]

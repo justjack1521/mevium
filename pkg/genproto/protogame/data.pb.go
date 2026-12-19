@@ -6244,11 +6244,15 @@ func (x *ProtoEnemyDeathStatistic) GetGroupIndex() int32 {
 }
 
 type ProtoAbilityCardSummonDrawResult struct {
-	state         protoimpl.MessageState    `protogen:"open.v1"`
-	Instance      *ProtoAbilityCardInstance `protobuf:"bytes,1,opt,name=instance,proto3" json:"instance,omitempty"`
-	Index         int32                     `protobuf:"varint,2,opt,name=index,proto3" json:"index,omitempty"`
-	NewCard       bool                      `protobuf:"varint,3,opt,name=new_card,json=newCard,proto3" json:"new_card,omitempty"`
-	UpgradeCard   bool                      `protobuf:"varint,4,opt,name=upgrade_card,json=upgradeCard,proto3" json:"upgrade_card,omitempty"`
+	state       protoimpl.MessageState    `protogen:"open.v1"`
+	Instance    *ProtoAbilityCardInstance `protobuf:"bytes,1,opt,name=instance,proto3" json:"instance,omitempty"`
+	Index       int32                     `protobuf:"varint,2,opt,name=index,proto3" json:"index,omitempty"`
+	NewCard     bool                      `protobuf:"varint,3,opt,name=new_card,json=newCard,proto3" json:"new_card,omitempty"`
+	UpgradeCard bool                      `protobuf:"varint,4,opt,name=upgrade_card,json=upgradeCard,proto3" json:"upgrade_card,omitempty"`
+	// Auto sold on the draw: never added to the player's inventory or history,
+	// sent only so the results can show it. Its proceeds are in the summon
+	// response's received_items.
+	Sold          bool `protobuf:"varint,5,opt,name=sold,proto3" json:"sold,omitempty"`
 	unknownFields protoimpl.UnknownFields
 	sizeCache     protoimpl.SizeCache
 }
@@ -6307,6 +6311,13 @@ func (x *ProtoAbilityCardSummonDrawResult) GetNewCard() bool {
 func (x *ProtoAbilityCardSummonDrawResult) GetUpgradeCard() bool {
 	if x != nil {
 		return x.UpgradeCard
+	}
+	return false
+}
+
+func (x *ProtoAbilityCardSummonDrawResult) GetSold() bool {
+	if x != nil {
+		return x.Sold
 	}
 	return false
 }
@@ -8252,12 +8263,13 @@ const file_protogame_data_proto_rawDesc = "" +
 	"fiendIndex\x12\x1f\n" +
 	"\vgroup_index\x18\n" +
 	" \x01(\x05R\n" +
-	"groupIndex\"\xb2\x01\n" +
+	"groupIndex\"\xc6\x01\n" +
 	" ProtoAbilityCardSummonDrawResult\x12:\n" +
 	"\binstance\x18\x01 \x01(\v2\x1e.game.ProtoAbilityCardInstanceR\binstance\x12\x14\n" +
 	"\x05index\x18\x02 \x01(\x05R\x05index\x12\x19\n" +
 	"\bnew_card\x18\x03 \x01(\bR\anewCard\x12!\n" +
-	"\fupgrade_card\x18\x04 \x01(\bR\vupgradeCard\"\xb7\x01\n" +
+	"\fupgrade_card\x18\x04 \x01(\bR\vupgradeCard\x12\x12\n" +
+	"\x04sold\x18\x05 \x01(\bR\x04sold\"\xb7\x01\n" +
 	"\x1cProtoJobCardSummonDrawResult\x126\n" +
 	"\binstance\x18\x01 \x01(\v2\x1a.game.ProtoJobCardInstanceR\binstance\x12I\n" +
 	"\x12skill_panel_groups\x18\x02 \x01(\v2\x1b.game.ProtoSkillPanelGroupsR\x10skillPanelGroups\x12\x14\n" +

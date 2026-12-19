@@ -170,6 +170,12 @@ message StampLayoutEditAllResponse {
   game.ProtoStampLayoutCollection Collection = 1;
 }
 
+message JobOverBoostResponse {
+  // The job card's overboost level after the boost.
+  int32 over_boost_level = 1;
+  repeated ProtoItemValuePair items_removed = 2;
+}
+
 message SkillPanelUnlockResponse {
   repeated game.ProtoItemValuePair items_removed = 1;
   int32 hp_stat_increase = 2;
@@ -248,6 +254,9 @@ message AbilityCardSummonResponse {
   int32 draw_counter = 5;
   // Banner gifts this summon sent to the inbox.
   repeated game.ProtoMailBoxItem inbox_claims = 6;
+  // Items the summon added to the inventory: auto sold draws' proceeds and the
+  // banner's duplicate reward, as actually added.
+  repeated ProtoItemValuePair received_items = 7;
 }
 
 message ExecuteDialogueResponse {

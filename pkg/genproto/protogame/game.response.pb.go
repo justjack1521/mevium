@@ -1567,6 +1567,59 @@ func (x *StampLayoutEditAllResponse) GetCollection() *ProtoStampLayoutCollection
 	return nil
 }
 
+type JobOverBoostResponse struct {
+	state protoimpl.MessageState `protogen:"open.v1"`
+	// The job card's overboost level after the boost.
+	OverBoostLevel int32                 `protobuf:"varint,1,opt,name=over_boost_level,json=overBoostLevel,proto3" json:"over_boost_level,omitempty"`
+	ItemsRemoved   []*ProtoItemValuePair `protobuf:"bytes,2,rep,name=items_removed,json=itemsRemoved,proto3" json:"items_removed,omitempty"`
+	unknownFields  protoimpl.UnknownFields
+	sizeCache      protoimpl.SizeCache
+}
+
+func (x *JobOverBoostResponse) Reset() {
+	*x = JobOverBoostResponse{}
+	mi := &file_protogame_game_response_proto_msgTypes[26]
+	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+	ms.StoreMessageInfo(mi)
+}
+
+func (x *JobOverBoostResponse) String() string {
+	return protoimpl.X.MessageStringOf(x)
+}
+
+func (*JobOverBoostResponse) ProtoMessage() {}
+
+func (x *JobOverBoostResponse) ProtoReflect() protoreflect.Message {
+	mi := &file_protogame_game_response_proto_msgTypes[26]
+	if x != nil {
+		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+		if ms.LoadMessageInfo() == nil {
+			ms.StoreMessageInfo(mi)
+		}
+		return ms
+	}
+	return mi.MessageOf(x)
+}
+
+// Deprecated: Use JobOverBoostResponse.ProtoReflect.Descriptor instead.
+func (*JobOverBoostResponse) Descriptor() ([]byte, []int) {
+	return file_protogame_game_response_proto_rawDescGZIP(), []int{26}
+}
+
+func (x *JobOverBoostResponse) GetOverBoostLevel() int32 {
+	if x != nil {
+		return x.OverBoostLevel
+	}
+	return 0
+}
+
+func (x *JobOverBoostResponse) GetItemsRemoved() []*ProtoItemValuePair {
+	if x != nil {
+		return x.ItemsRemoved
+	}
+	return nil
+}
+
 type SkillPanelUnlockResponse struct {
 	state                  protoimpl.MessageState `protogen:"open.v1"`
 	ItemsRemoved           []*ProtoItemValuePair  `protobuf:"bytes,1,rep,name=items_removed,json=itemsRemoved,proto3" json:"items_removed,omitempty"`
@@ -1586,7 +1639,7 @@ type SkillPanelUnlockResponse struct {
 
 func (x *SkillPanelUnlockResponse) Reset() {
 	*x = SkillPanelUnlockResponse{}
-	mi := &file_protogame_game_response_proto_msgTypes[26]
+	mi := &file_protogame_game_response_proto_msgTypes[27]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -1598,7 +1651,7 @@ func (x *SkillPanelUnlockResponse) String() string {
 func (*SkillPanelUnlockResponse) ProtoMessage() {}
 
 func (x *SkillPanelUnlockResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_protogame_game_response_proto_msgTypes[26]
+	mi := &file_protogame_game_response_proto_msgTypes[27]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1611,7 +1664,7 @@ func (x *SkillPanelUnlockResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use SkillPanelUnlockResponse.ProtoReflect.Descriptor instead.
 func (*SkillPanelUnlockResponse) Descriptor() ([]byte, []int) {
-	return file_protogame_game_response_proto_rawDescGZIP(), []int{26}
+	return file_protogame_game_response_proto_rawDescGZIP(), []int{27}
 }
 
 func (x *SkillPanelUnlockResponse) GetItemsRemoved() []*ProtoItemValuePair {
@@ -1711,7 +1764,7 @@ type SkillPanelMultiUnlockResponse struct {
 
 func (x *SkillPanelMultiUnlockResponse) Reset() {
 	*x = SkillPanelMultiUnlockResponse{}
-	mi := &file_protogame_game_response_proto_msgTypes[27]
+	mi := &file_protogame_game_response_proto_msgTypes[28]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -1723,7 +1776,7 @@ func (x *SkillPanelMultiUnlockResponse) String() string {
 func (*SkillPanelMultiUnlockResponse) ProtoMessage() {}
 
 func (x *SkillPanelMultiUnlockResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_protogame_game_response_proto_msgTypes[27]
+	mi := &file_protogame_game_response_proto_msgTypes[28]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1736,7 +1789,7 @@ func (x *SkillPanelMultiUnlockResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use SkillPanelMultiUnlockResponse.ProtoReflect.Descriptor instead.
 func (*SkillPanelMultiUnlockResponse) Descriptor() ([]byte, []int) {
-	return file_protogame_game_response_proto_rawDescGZIP(), []int{27}
+	return file_protogame_game_response_proto_rawDescGZIP(), []int{28}
 }
 
 func (x *SkillPanelMultiUnlockResponse) GetItemsRemoved() []*ProtoItemValuePair {
@@ -1838,7 +1891,7 @@ type TeleportResponse struct {
 
 func (x *TeleportResponse) Reset() {
 	*x = TeleportResponse{}
-	mi := &file_protogame_game_response_proto_msgTypes[28]
+	mi := &file_protogame_game_response_proto_msgTypes[29]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -1850,7 +1903,7 @@ func (x *TeleportResponse) String() string {
 func (*TeleportResponse) ProtoMessage() {}
 
 func (x *TeleportResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_protogame_game_response_proto_msgTypes[28]
+	mi := &file_protogame_game_response_proto_msgTypes[29]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1863,7 +1916,7 @@ func (x *TeleportResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use TeleportResponse.ProtoReflect.Descriptor instead.
 func (*TeleportResponse) Descriptor() ([]byte, []int) {
-	return file_protogame_game_response_proto_rawDescGZIP(), []int{28}
+	return file_protogame_game_response_proto_rawDescGZIP(), []int{29}
 }
 
 func (x *TeleportResponse) GetRegionMap() string {
@@ -1924,7 +1977,7 @@ type ProcessRegionEventResponse struct {
 
 func (x *ProcessRegionEventResponse) Reset() {
 	*x = ProcessRegionEventResponse{}
-	mi := &file_protogame_game_response_proto_msgTypes[29]
+	mi := &file_protogame_game_response_proto_msgTypes[30]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -1936,7 +1989,7 @@ func (x *ProcessRegionEventResponse) String() string {
 func (*ProcessRegionEventResponse) ProtoMessage() {}
 
 func (x *ProcessRegionEventResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_protogame_game_response_proto_msgTypes[29]
+	mi := &file_protogame_game_response_proto_msgTypes[30]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1949,7 +2002,7 @@ func (x *ProcessRegionEventResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use ProcessRegionEventResponse.ProtoReflect.Descriptor instead.
 func (*ProcessRegionEventResponse) Descriptor() ([]byte, []int) {
-	return file_protogame_game_response_proto_rawDescGZIP(), []int{29}
+	return file_protogame_game_response_proto_rawDescGZIP(), []int{30}
 }
 
 func (x *ProcessRegionEventResponse) GetPersist() bool {
@@ -1968,7 +2021,7 @@ type ProcessRegionNodeEventResponse struct {
 
 func (x *ProcessRegionNodeEventResponse) Reset() {
 	*x = ProcessRegionNodeEventResponse{}
-	mi := &file_protogame_game_response_proto_msgTypes[30]
+	mi := &file_protogame_game_response_proto_msgTypes[31]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -1980,7 +2033,7 @@ func (x *ProcessRegionNodeEventResponse) String() string {
 func (*ProcessRegionNodeEventResponse) ProtoMessage() {}
 
 func (x *ProcessRegionNodeEventResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_protogame_game_response_proto_msgTypes[30]
+	mi := &file_protogame_game_response_proto_msgTypes[31]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1993,7 +2046,7 @@ func (x *ProcessRegionNodeEventResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use ProcessRegionNodeEventResponse.ProtoReflect.Descriptor instead.
 func (*ProcessRegionNodeEventResponse) Descriptor() ([]byte, []int) {
-	return file_protogame_game_response_proto_rawDescGZIP(), []int{30}
+	return file_protogame_game_response_proto_rawDescGZIP(), []int{31}
 }
 
 func (x *ProcessRegionNodeEventResponse) GetPersist() bool {
@@ -2012,7 +2065,7 @@ type ExpandAbilityCardSlotResponse struct {
 
 func (x *ExpandAbilityCardSlotResponse) Reset() {
 	*x = ExpandAbilityCardSlotResponse{}
-	mi := &file_protogame_game_response_proto_msgTypes[31]
+	mi := &file_protogame_game_response_proto_msgTypes[32]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -2024,7 +2077,7 @@ func (x *ExpandAbilityCardSlotResponse) String() string {
 func (*ExpandAbilityCardSlotResponse) ProtoMessage() {}
 
 func (x *ExpandAbilityCardSlotResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_protogame_game_response_proto_msgTypes[31]
+	mi := &file_protogame_game_response_proto_msgTypes[32]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -2037,7 +2090,7 @@ func (x *ExpandAbilityCardSlotResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use ExpandAbilityCardSlotResponse.ProtoReflect.Descriptor instead.
 func (*ExpandAbilityCardSlotResponse) Descriptor() ([]byte, []int) {
-	return file_protogame_game_response_proto_rawDescGZIP(), []int{31}
+	return file_protogame_game_response_proto_rawDescGZIP(), []int{32}
 }
 
 func (x *ExpandAbilityCardSlotResponse) GetCostItem() *ProtoItemValuePair {
@@ -2055,7 +2108,7 @@ type ItemShopItemPurchaseResponse struct {
 
 func (x *ItemShopItemPurchaseResponse) Reset() {
 	*x = ItemShopItemPurchaseResponse{}
-	mi := &file_protogame_game_response_proto_msgTypes[32]
+	mi := &file_protogame_game_response_proto_msgTypes[33]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -2067,7 +2120,7 @@ func (x *ItemShopItemPurchaseResponse) String() string {
 func (*ItemShopItemPurchaseResponse) ProtoMessage() {}
 
 func (x *ItemShopItemPurchaseResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_protogame_game_response_proto_msgTypes[32]
+	mi := &file_protogame_game_response_proto_msgTypes[33]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -2080,7 +2133,7 @@ func (x *ItemShopItemPurchaseResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use ItemShopItemPurchaseResponse.ProtoReflect.Descriptor instead.
 func (*ItemShopItemPurchaseResponse) Descriptor() ([]byte, []int) {
-	return file_protogame_game_response_proto_rawDescGZIP(), []int{32}
+	return file_protogame_game_response_proto_rawDescGZIP(), []int{33}
 }
 
 type ItemShopCardPurchaseResponse struct {
@@ -2092,7 +2145,7 @@ type ItemShopCardPurchaseResponse struct {
 
 func (x *ItemShopCardPurchaseResponse) Reset() {
 	*x = ItemShopCardPurchaseResponse{}
-	mi := &file_protogame_game_response_proto_msgTypes[33]
+	mi := &file_protogame_game_response_proto_msgTypes[34]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -2104,7 +2157,7 @@ func (x *ItemShopCardPurchaseResponse) String() string {
 func (*ItemShopCardPurchaseResponse) ProtoMessage() {}
 
 func (x *ItemShopCardPurchaseResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_protogame_game_response_proto_msgTypes[33]
+	mi := &file_protogame_game_response_proto_msgTypes[34]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -2117,7 +2170,7 @@ func (x *ItemShopCardPurchaseResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use ItemShopCardPurchaseResponse.ProtoReflect.Descriptor instead.
 func (*ItemShopCardPurchaseResponse) Descriptor() ([]byte, []int) {
-	return file_protogame_game_response_proto_rawDescGZIP(), []int{33}
+	return file_protogame_game_response_proto_rawDescGZIP(), []int{34}
 }
 
 func (x *ItemShopCardPurchaseResponse) GetAbilityCards() []*ProtoAbilityCardInstance {
@@ -2137,7 +2190,7 @@ type AbilityShopPurchaseResponse struct {
 
 func (x *AbilityShopPurchaseResponse) Reset() {
 	*x = AbilityShopPurchaseResponse{}
-	mi := &file_protogame_game_response_proto_msgTypes[34]
+	mi := &file_protogame_game_response_proto_msgTypes[35]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -2149,7 +2202,7 @@ func (x *AbilityShopPurchaseResponse) String() string {
 func (*AbilityShopPurchaseResponse) ProtoMessage() {}
 
 func (x *AbilityShopPurchaseResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_protogame_game_response_proto_msgTypes[34]
+	mi := &file_protogame_game_response_proto_msgTypes[35]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -2162,7 +2215,7 @@ func (x *AbilityShopPurchaseResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use AbilityShopPurchaseResponse.ProtoReflect.Descriptor instead.
 func (*AbilityShopPurchaseResponse) Descriptor() ([]byte, []int) {
-	return file_protogame_game_response_proto_rawDescGZIP(), []int{34}
+	return file_protogame_game_response_proto_rawDescGZIP(), []int{35}
 }
 
 func (x *AbilityShopPurchaseResponse) GetAbilityCardInstance() *ProtoAbilityCardInstance {
@@ -2190,7 +2243,7 @@ type ClaimRegionMapResponse struct {
 
 func (x *ClaimRegionMapResponse) Reset() {
 	*x = ClaimRegionMapResponse{}
-	mi := &file_protogame_game_response_proto_msgTypes[35]
+	mi := &file_protogame_game_response_proto_msgTypes[36]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -2202,7 +2255,7 @@ func (x *ClaimRegionMapResponse) String() string {
 func (*ClaimRegionMapResponse) ProtoMessage() {}
 
 func (x *ClaimRegionMapResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_protogame_game_response_proto_msgTypes[35]
+	mi := &file_protogame_game_response_proto_msgTypes[36]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -2215,7 +2268,7 @@ func (x *ClaimRegionMapResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use ClaimRegionMapResponse.ProtoReflect.Descriptor instead.
 func (*ClaimRegionMapResponse) Descriptor() ([]byte, []int) {
-	return file_protogame_game_response_proto_rawDescGZIP(), []int{35}
+	return file_protogame_game_response_proto_rawDescGZIP(), []int{36}
 }
 
 func (x *ClaimRegionMapResponse) GetRegionMapId() string {
@@ -2247,14 +2300,17 @@ type AbilityCardSummonResponse struct {
 	PityCounter        int32                               `protobuf:"varint,4,opt,name=pity_counter,json=pityCounter,proto3" json:"pity_counter,omitempty"`
 	DrawCounter        int32                               `protobuf:"varint,5,opt,name=draw_counter,json=drawCounter,proto3" json:"draw_counter,omitempty"`
 	// Banner gifts this summon sent to the inbox.
-	InboxClaims   []*ProtoMailBoxItem `protobuf:"bytes,6,rep,name=inbox_claims,json=inboxClaims,proto3" json:"inbox_claims,omitempty"`
+	InboxClaims []*ProtoMailBoxItem `protobuf:"bytes,6,rep,name=inbox_claims,json=inboxClaims,proto3" json:"inbox_claims,omitempty"`
+	// Items the summon added to the inventory: auto sold draws' proceeds and the
+	// banner's duplicate reward, as actually added.
+	ReceivedItems []*ProtoItemValuePair `protobuf:"bytes,7,rep,name=received_items,json=receivedItems,proto3" json:"received_items,omitempty"`
 	unknownFields protoimpl.UnknownFields
 	sizeCache     protoimpl.SizeCache
 }
 
 func (x *AbilityCardSummonResponse) Reset() {
 	*x = AbilityCardSummonResponse{}
-	mi := &file_protogame_game_response_proto_msgTypes[36]
+	mi := &file_protogame_game_response_proto_msgTypes[37]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -2266,7 +2322,7 @@ func (x *AbilityCardSummonResponse) String() string {
 func (*AbilityCardSummonResponse) ProtoMessage() {}
 
 func (x *AbilityCardSummonResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_protogame_game_response_proto_msgTypes[36]
+	mi := &file_protogame_game_response_proto_msgTypes[37]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -2279,7 +2335,7 @@ func (x *AbilityCardSummonResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use AbilityCardSummonResponse.ProtoReflect.Descriptor instead.
 func (*AbilityCardSummonResponse) Descriptor() ([]byte, []int) {
-	return file_protogame_game_response_proto_rawDescGZIP(), []int{36}
+	return file_protogame_game_response_proto_rawDescGZIP(), []int{37}
 }
 
 func (x *AbilityCardSummonResponse) GetAbilityCardResults() []*ProtoAbilityCardSummonDrawResult {
@@ -2324,6 +2380,13 @@ func (x *AbilityCardSummonResponse) GetInboxClaims() []*ProtoMailBoxItem {
 	return nil
 }
 
+func (x *AbilityCardSummonResponse) GetReceivedItems() []*ProtoItemValuePair {
+	if x != nil {
+		return x.ReceivedItems
+	}
+	return nil
+}
+
 type ExecuteDialogueResponse struct {
 	state         protoimpl.MessageState  `protogen:"open.v1"`
 	NodeEvents    []*ProtoRegionNodeEvent `protobuf:"bytes,1,rep,name=node_events,json=nodeEvents,proto3" json:"node_events,omitempty"`
@@ -2333,7 +2396,7 @@ type ExecuteDialogueResponse struct {
 
 func (x *ExecuteDialogueResponse) Reset() {
 	*x = ExecuteDialogueResponse{}
-	mi := &file_protogame_game_response_proto_msgTypes[37]
+	mi := &file_protogame_game_response_proto_msgTypes[38]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -2345,7 +2408,7 @@ func (x *ExecuteDialogueResponse) String() string {
 func (*ExecuteDialogueResponse) ProtoMessage() {}
 
 func (x *ExecuteDialogueResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_protogame_game_response_proto_msgTypes[37]
+	mi := &file_protogame_game_response_proto_msgTypes[38]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -2358,7 +2421,7 @@ func (x *ExecuteDialogueResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use ExecuteDialogueResponse.ProtoReflect.Descriptor instead.
 func (*ExecuteDialogueResponse) Descriptor() ([]byte, []int) {
-	return file_protogame_game_response_proto_rawDescGZIP(), []int{37}
+	return file_protogame_game_response_proto_rawDescGZIP(), []int{38}
 }
 
 func (x *ExecuteDialogueResponse) GetNodeEvents() []*ProtoRegionNodeEvent {
@@ -2378,7 +2441,7 @@ type ClaimItemDistillerResponse struct {
 
 func (x *ClaimItemDistillerResponse) Reset() {
 	*x = ClaimItemDistillerResponse{}
-	mi := &file_protogame_game_response_proto_msgTypes[38]
+	mi := &file_protogame_game_response_proto_msgTypes[39]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -2390,7 +2453,7 @@ func (x *ClaimItemDistillerResponse) String() string {
 func (*ClaimItemDistillerResponse) ProtoMessage() {}
 
 func (x *ClaimItemDistillerResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_protogame_game_response_proto_msgTypes[38]
+	mi := &file_protogame_game_response_proto_msgTypes[39]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -2403,7 +2466,7 @@ func (x *ClaimItemDistillerResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use ClaimItemDistillerResponse.ProtoReflect.Descriptor instead.
 func (*ClaimItemDistillerResponse) Descriptor() ([]byte, []int) {
-	return file_protogame_game_response_proto_rawDescGZIP(), []int{38}
+	return file_protogame_game_response_proto_rawDescGZIP(), []int{39}
 }
 
 func (x *ClaimItemDistillerResponse) GetReceived() int32 {
@@ -2430,7 +2493,7 @@ type RegionMapUnlockResponse struct {
 
 func (x *RegionMapUnlockResponse) Reset() {
 	*x = RegionMapUnlockResponse{}
-	mi := &file_protogame_game_response_proto_msgTypes[39]
+	mi := &file_protogame_game_response_proto_msgTypes[40]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -2442,7 +2505,7 @@ func (x *RegionMapUnlockResponse) String() string {
 func (*RegionMapUnlockResponse) ProtoMessage() {}
 
 func (x *RegionMapUnlockResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_protogame_game_response_proto_msgTypes[39]
+	mi := &file_protogame_game_response_proto_msgTypes[40]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -2455,7 +2518,7 @@ func (x *RegionMapUnlockResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use RegionMapUnlockResponse.ProtoReflect.Descriptor instead.
 func (*RegionMapUnlockResponse) Descriptor() ([]byte, []int) {
-	return file_protogame_game_response_proto_rawDescGZIP(), []int{39}
+	return file_protogame_game_response_proto_rawDescGZIP(), []int{40}
 }
 
 func (x *RegionMapUnlockResponse) GetUnlockTime() int64 {
@@ -2482,7 +2545,7 @@ type ClaimDungeonResponse struct {
 
 func (x *ClaimDungeonResponse) Reset() {
 	*x = ClaimDungeonResponse{}
-	mi := &file_protogame_game_response_proto_msgTypes[40]
+	mi := &file_protogame_game_response_proto_msgTypes[41]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -2494,7 +2557,7 @@ func (x *ClaimDungeonResponse) String() string {
 func (*ClaimDungeonResponse) ProtoMessage() {}
 
 func (x *ClaimDungeonResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_protogame_game_response_proto_msgTypes[40]
+	mi := &file_protogame_game_response_proto_msgTypes[41]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -2507,7 +2570,7 @@ func (x *ClaimDungeonResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use ClaimDungeonResponse.ProtoReflect.Descriptor instead.
 func (*ClaimDungeonResponse) Descriptor() ([]byte, []int) {
-	return file_protogame_game_response_proto_rawDescGZIP(), []int{40}
+	return file_protogame_game_response_proto_rawDescGZIP(), []int{41}
 }
 
 func (x *ClaimDungeonResponse) GetId() string {
@@ -2534,7 +2597,7 @@ type RegionMapNodeUnlockResponse struct {
 
 func (x *RegionMapNodeUnlockResponse) Reset() {
 	*x = RegionMapNodeUnlockResponse{}
-	mi := &file_protogame_game_response_proto_msgTypes[41]
+	mi := &file_protogame_game_response_proto_msgTypes[42]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -2546,7 +2609,7 @@ func (x *RegionMapNodeUnlockResponse) String() string {
 func (*RegionMapNodeUnlockResponse) ProtoMessage() {}
 
 func (x *RegionMapNodeUnlockResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_protogame_game_response_proto_msgTypes[41]
+	mi := &file_protogame_game_response_proto_msgTypes[42]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -2559,7 +2622,7 @@ func (x *RegionMapNodeUnlockResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use RegionMapNodeUnlockResponse.ProtoReflect.Descriptor instead.
 func (*RegionMapNodeUnlockResponse) Descriptor() ([]byte, []int) {
-	return file_protogame_game_response_proto_rawDescGZIP(), []int{41}
+	return file_protogame_game_response_proto_rawDescGZIP(), []int{42}
 }
 
 func (x *RegionMapNodeUnlockResponse) GetUnlockedNode() string {
@@ -2586,7 +2649,7 @@ type PurchaseCompanionResponse struct {
 
 func (x *PurchaseCompanionResponse) Reset() {
 	*x = PurchaseCompanionResponse{}
-	mi := &file_protogame_game_response_proto_msgTypes[42]
+	mi := &file_protogame_game_response_proto_msgTypes[43]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -2598,7 +2661,7 @@ func (x *PurchaseCompanionResponse) String() string {
 func (*PurchaseCompanionResponse) ProtoMessage() {}
 
 func (x *PurchaseCompanionResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_protogame_game_response_proto_msgTypes[42]
+	mi := &file_protogame_game_response_proto_msgTypes[43]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -2611,7 +2674,7 @@ func (x *PurchaseCompanionResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use PurchaseCompanionResponse.ProtoReflect.Descriptor instead.
 func (*PurchaseCompanionResponse) Descriptor() ([]byte, []int) {
-	return file_protogame_game_response_proto_rawDescGZIP(), []int{42}
+	return file_protogame_game_response_proto_rawDescGZIP(), []int{43}
 }
 
 func (x *PurchaseCompanionResponse) GetId() string {
@@ -2639,7 +2702,7 @@ type PurchaseGiftBoxResponse struct {
 
 func (x *PurchaseGiftBoxResponse) Reset() {
 	*x = PurchaseGiftBoxResponse{}
-	mi := &file_protogame_game_response_proto_msgTypes[43]
+	mi := &file_protogame_game_response_proto_msgTypes[44]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -2651,7 +2714,7 @@ func (x *PurchaseGiftBoxResponse) String() string {
 func (*PurchaseGiftBoxResponse) ProtoMessage() {}
 
 func (x *PurchaseGiftBoxResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_protogame_game_response_proto_msgTypes[43]
+	mi := &file_protogame_game_response_proto_msgTypes[44]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -2664,7 +2727,7 @@ func (x *PurchaseGiftBoxResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use PurchaseGiftBoxResponse.ProtoReflect.Descriptor instead.
 func (*PurchaseGiftBoxResponse) Descriptor() ([]byte, []int) {
-	return file_protogame_game_response_proto_rawDescGZIP(), []int{43}
+	return file_protogame_game_response_proto_rawDescGZIP(), []int{44}
 }
 
 func (x *PurchaseGiftBoxResponse) GetInstance() *ProtoGiftBoxInstance {
@@ -2699,7 +2762,7 @@ type StaminaDepositResponse struct {
 
 func (x *StaminaDepositResponse) Reset() {
 	*x = StaminaDepositResponse{}
-	mi := &file_protogame_game_response_proto_msgTypes[44]
+	mi := &file_protogame_game_response_proto_msgTypes[45]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -2711,7 +2774,7 @@ func (x *StaminaDepositResponse) String() string {
 func (*StaminaDepositResponse) ProtoMessage() {}
 
 func (x *StaminaDepositResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_protogame_game_response_proto_msgTypes[44]
+	mi := &file_protogame_game_response_proto_msgTypes[45]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -2724,7 +2787,7 @@ func (x *StaminaDepositResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use StaminaDepositResponse.ProtoReflect.Descriptor instead.
 func (*StaminaDepositResponse) Descriptor() ([]byte, []int) {
-	return file_protogame_game_response_proto_rawDescGZIP(), []int{44}
+	return file_protogame_game_response_proto_rawDescGZIP(), []int{45}
 }
 
 func (x *StaminaDepositResponse) GetStaminaCurrent() int32 {
@@ -2759,7 +2822,7 @@ type StaminaConvertResponse struct {
 
 func (x *StaminaConvertResponse) Reset() {
 	*x = StaminaConvertResponse{}
-	mi := &file_protogame_game_response_proto_msgTypes[45]
+	mi := &file_protogame_game_response_proto_msgTypes[46]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -2771,7 +2834,7 @@ func (x *StaminaConvertResponse) String() string {
 func (*StaminaConvertResponse) ProtoMessage() {}
 
 func (x *StaminaConvertResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_protogame_game_response_proto_msgTypes[45]
+	mi := &file_protogame_game_response_proto_msgTypes[46]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -2784,7 +2847,7 @@ func (x *StaminaConvertResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use StaminaConvertResponse.ProtoReflect.Descriptor instead.
 func (*StaminaConvertResponse) Descriptor() ([]byte, []int) {
-	return file_protogame_game_response_proto_rawDescGZIP(), []int{45}
+	return file_protogame_game_response_proto_rawDescGZIP(), []int{46}
 }
 
 func (x *StaminaConvertResponse) GetStaminaCurrent() int32 {
@@ -2822,7 +2885,7 @@ type ArenaStartResponse struct {
 
 func (x *ArenaStartResponse) Reset() {
 	*x = ArenaStartResponse{}
-	mi := &file_protogame_game_response_proto_msgTypes[46]
+	mi := &file_protogame_game_response_proto_msgTypes[47]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -2834,7 +2897,7 @@ func (x *ArenaStartResponse) String() string {
 func (*ArenaStartResponse) ProtoMessage() {}
 
 func (x *ArenaStartResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_protogame_game_response_proto_msgTypes[46]
+	mi := &file_protogame_game_response_proto_msgTypes[47]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -2847,7 +2910,7 @@ func (x *ArenaStartResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use ArenaStartResponse.ProtoReflect.Descriptor instead.
 func (*ArenaStartResponse) Descriptor() ([]byte, []int) {
-	return file_protogame_game_response_proto_rawDescGZIP(), []int{46}
+	return file_protogame_game_response_proto_rawDescGZIP(), []int{47}
 }
 
 func (x *ArenaStartResponse) GetArenaEntryData() *ProtoRegionArenaEntryData {
@@ -2904,7 +2967,7 @@ type ArenaClaimResponse struct {
 
 func (x *ArenaClaimResponse) Reset() {
 	*x = ArenaClaimResponse{}
-	mi := &file_protogame_game_response_proto_msgTypes[47]
+	mi := &file_protogame_game_response_proto_msgTypes[48]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -2916,7 +2979,7 @@ func (x *ArenaClaimResponse) String() string {
 func (*ArenaClaimResponse) ProtoMessage() {}
 
 func (x *ArenaClaimResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_protogame_game_response_proto_msgTypes[47]
+	mi := &file_protogame_game_response_proto_msgTypes[48]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -2929,7 +2992,7 @@ func (x *ArenaClaimResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use ArenaClaimResponse.ProtoReflect.Descriptor instead.
 func (*ArenaClaimResponse) Descriptor() ([]byte, []int) {
-	return file_protogame_game_response_proto_rawDescGZIP(), []int{47}
+	return file_protogame_game_response_proto_rawDescGZIP(), []int{48}
 }
 
 func (x *ArenaClaimResponse) GetId() string {
@@ -2969,7 +3032,7 @@ type ConfirmGiftBoxResponse struct {
 
 func (x *ConfirmGiftBoxResponse) Reset() {
 	*x = ConfirmGiftBoxResponse{}
-	mi := &file_protogame_game_response_proto_msgTypes[48]
+	mi := &file_protogame_game_response_proto_msgTypes[49]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -2981,7 +3044,7 @@ func (x *ConfirmGiftBoxResponse) String() string {
 func (*ConfirmGiftBoxResponse) ProtoMessage() {}
 
 func (x *ConfirmGiftBoxResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_protogame_game_response_proto_msgTypes[48]
+	mi := &file_protogame_game_response_proto_msgTypes[49]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -2994,7 +3057,7 @@ func (x *ConfirmGiftBoxResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use ConfirmGiftBoxResponse.ProtoReflect.Descriptor instead.
 func (*ConfirmGiftBoxResponse) Descriptor() ([]byte, []int) {
-	return file_protogame_game_response_proto_rawDescGZIP(), []int{48}
+	return file_protogame_game_response_proto_rawDescGZIP(), []int{49}
 }
 
 func (x *ConfirmGiftBoxResponse) GetId() string {
@@ -3014,7 +3077,7 @@ type ClaimAchievementResponse struct {
 
 func (x *ClaimAchievementResponse) Reset() {
 	*x = ClaimAchievementResponse{}
-	mi := &file_protogame_game_response_proto_msgTypes[49]
+	mi := &file_protogame_game_response_proto_msgTypes[50]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -3026,7 +3089,7 @@ func (x *ClaimAchievementResponse) String() string {
 func (*ClaimAchievementResponse) ProtoMessage() {}
 
 func (x *ClaimAchievementResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_protogame_game_response_proto_msgTypes[49]
+	mi := &file_protogame_game_response_proto_msgTypes[50]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -3039,7 +3102,7 @@ func (x *ClaimAchievementResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use ClaimAchievementResponse.ProtoReflect.Descriptor instead.
 func (*ClaimAchievementResponse) Descriptor() ([]byte, []int) {
-	return file_protogame_game_response_proto_rawDescGZIP(), []int{49}
+	return file_protogame_game_response_proto_rawDescGZIP(), []int{50}
 }
 
 func (x *ClaimAchievementResponse) GetId() string {
@@ -3069,7 +3132,7 @@ type PurchaseShopEntryResponse struct {
 
 func (x *PurchaseShopEntryResponse) Reset() {
 	*x = PurchaseShopEntryResponse{}
-	mi := &file_protogame_game_response_proto_msgTypes[50]
+	mi := &file_protogame_game_response_proto_msgTypes[51]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -3081,7 +3144,7 @@ func (x *PurchaseShopEntryResponse) String() string {
 func (*PurchaseShopEntryResponse) ProtoMessage() {}
 
 func (x *PurchaseShopEntryResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_protogame_game_response_proto_msgTypes[50]
+	mi := &file_protogame_game_response_proto_msgTypes[51]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -3094,7 +3157,7 @@ func (x *PurchaseShopEntryResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use PurchaseShopEntryResponse.ProtoReflect.Descriptor instead.
 func (*PurchaseShopEntryResponse) Descriptor() ([]byte, []int) {
-	return file_protogame_game_response_proto_rawDescGZIP(), []int{50}
+	return file_protogame_game_response_proto_rawDescGZIP(), []int{51}
 }
 
 func (x *PurchaseShopEntryResponse) GetReceivedAbilityCards() []*ProtoAbilityCardInstance {
@@ -3137,7 +3200,7 @@ type GetMultiQuestScheduleResponse struct {
 
 func (x *GetMultiQuestScheduleResponse) Reset() {
 	*x = GetMultiQuestScheduleResponse{}
-	mi := &file_protogame_game_response_proto_msgTypes[51]
+	mi := &file_protogame_game_response_proto_msgTypes[52]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -3149,7 +3212,7 @@ func (x *GetMultiQuestScheduleResponse) String() string {
 func (*GetMultiQuestScheduleResponse) ProtoMessage() {}
 
 func (x *GetMultiQuestScheduleResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_protogame_game_response_proto_msgTypes[51]
+	mi := &file_protogame_game_response_proto_msgTypes[52]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -3162,7 +3225,7 @@ func (x *GetMultiQuestScheduleResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use GetMultiQuestScheduleResponse.ProtoReflect.Descriptor instead.
 func (*GetMultiQuestScheduleResponse) Descriptor() ([]byte, []int) {
-	return file_protogame_game_response_proto_rawDescGZIP(), []int{51}
+	return file_protogame_game_response_proto_rawDescGZIP(), []int{52}
 }
 
 func (x *GetMultiQuestScheduleResponse) GetSchedules() []*ProtoMultiQuestSchedule {
@@ -3308,7 +3371,10 @@ const file_protogame_game_response_proto_rawDesc = "" +
 	"\x1aStampLayoutEditAllResponse\x12@\n" +
 	"\n" +
 	"Collection\x18\x01 \x01(\v2 .game.ProtoStampLayoutCollectionR\n" +
-	"Collection\"\xba\x06\n" +
+	"Collection\"\x7f\n" +
+	"\x14JobOverBoostResponse\x12(\n" +
+	"\x10over_boost_level\x18\x01 \x01(\x05R\x0eoverBoostLevel\x12=\n" +
+	"\ritems_removed\x18\x02 \x03(\v2\x18.game.ProtoItemValuePairR\fitemsRemoved\"\xba\x06\n" +
 	"\x18SkillPanelUnlockResponse\x12=\n" +
 	"\ritems_removed\x18\x01 \x03(\v2\x18.game.ProtoItemValuePairR\fitemsRemoved\x12(\n" +
 	"\x10hp_stat_increase\x18\x02 \x01(\x05R\x0ehpStatIncrease\x120\n" +
@@ -3377,7 +3443,7 @@ const file_protogame_game_response_proto_rawDesc = "" +
 	"\x15augment_level_rewards\x18\x04 \x03(\v25.game.ClaimRegionMapResponse.AugmentLevelRewardsEntryR\x13augmentLevelRewards\x1aF\n" +
 	"\x18AugmentLevelRewardsEntry\x12\x10\n" +
 	"\x03key\x18\x01 \x01(\tR\x03key\x12\x14\n" +
-	"\x05value\x18\x02 \x01(\x05R\x05value:\x028\x01\"\xfd\x02\n" +
+	"\x05value\x18\x02 \x01(\x05R\x05value:\x028\x01\"\xbe\x03\n" +
 	"\x19AbilityCardSummonResponse\x12X\n" +
 	"\x14ability_card_results\x18\x01 \x03(\v2&.game.ProtoAbilityCardSummonDrawResultR\x12abilityCardResults\x12L\n" +
 	"\x10job_card_results\x18\x02 \x03(\v2\".game.ProtoJobCardSummonDrawResultR\x0ejobCardResults\x127\n" +
@@ -3385,7 +3451,8 @@ const file_protogame_game_response_proto_rawDesc = "" +
 	"cost_items\x18\x03 \x03(\v2\x18.game.ProtoItemValuePairR\tcostItems\x12!\n" +
 	"\fpity_counter\x18\x04 \x01(\x05R\vpityCounter\x12!\n" +
 	"\fdraw_counter\x18\x05 \x01(\x05R\vdrawCounter\x129\n" +
-	"\finbox_claims\x18\x06 \x03(\v2\x16.game.ProtoMailBoxItemR\vinboxClaims\"V\n" +
+	"\finbox_claims\x18\x06 \x03(\v2\x16.game.ProtoMailBoxItemR\vinboxClaims\x12?\n" +
+	"\x0ereceived_items\x18\a \x03(\v2\x18.game.ProtoItemValuePairR\rreceivedItems\"V\n" +
 	"\x17ExecuteDialogueResponse\x12;\n" +
 	"\vnode_events\x18\x01 \x03(\v2\x1a.game.ProtoRegionNodeEventR\n" +
 	"nodeEvents\"S\n" +
@@ -3463,7 +3530,7 @@ func file_protogame_game_response_proto_rawDescGZIP() []byte {
 	return file_protogame_game_response_proto_rawDescData
 }
 
-var file_protogame_game_response_proto_msgTypes = make([]protoimpl.MessageInfo, 59)
+var file_protogame_game_response_proto_msgTypes = make([]protoimpl.MessageInfo, 60)
 var file_protogame_game_response_proto_goTypes = []any{
 	(*BattleCompleteResponse)(nil),           // 0: game.BattleCompleteResponse
 	(*BattleReviveResponse)(nil),             // 1: game.BattleReviveResponse
@@ -3491,138 +3558,141 @@ var file_protogame_game_response_proto_goTypes = []any{
 	(*UpdateProfileResponse)(nil),            // 23: game.UpdateProfileResponse
 	(*StaminaRestoreResponse)(nil),           // 24: game.StaminaRestoreResponse
 	(*StampLayoutEditAllResponse)(nil),       // 25: game.StampLayoutEditAllResponse
-	(*SkillPanelUnlockResponse)(nil),         // 26: game.SkillPanelUnlockResponse
-	(*SkillPanelMultiUnlockResponse)(nil),    // 27: game.SkillPanelMultiUnlockResponse
-	(*TeleportResponse)(nil),                 // 28: game.TeleportResponse
-	(*ProcessRegionEventResponse)(nil),       // 29: game.ProcessRegionEventResponse
-	(*ProcessRegionNodeEventResponse)(nil),   // 30: game.ProcessRegionNodeEventResponse
-	(*ExpandAbilityCardSlotResponse)(nil),    // 31: game.ExpandAbilityCardSlotResponse
-	(*ItemShopItemPurchaseResponse)(nil),     // 32: game.ItemShopItemPurchaseResponse
-	(*ItemShopCardPurchaseResponse)(nil),     // 33: game.ItemShopCardPurchaseResponse
-	(*AbilityShopPurchaseResponse)(nil),      // 34: game.AbilityShopPurchaseResponse
-	(*ClaimRegionMapResponse)(nil),           // 35: game.ClaimRegionMapResponse
-	(*AbilityCardSummonResponse)(nil),        // 36: game.AbilityCardSummonResponse
-	(*ExecuteDialogueResponse)(nil),          // 37: game.ExecuteDialogueResponse
-	(*ClaimItemDistillerResponse)(nil),       // 38: game.ClaimItemDistillerResponse
-	(*RegionMapUnlockResponse)(nil),          // 39: game.RegionMapUnlockResponse
-	(*ClaimDungeonResponse)(nil),             // 40: game.ClaimDungeonResponse
-	(*RegionMapNodeUnlockResponse)(nil),      // 41: game.RegionMapNodeUnlockResponse
-	(*PurchaseCompanionResponse)(nil),        // 42: game.PurchaseCompanionResponse
-	(*PurchaseGiftBoxResponse)(nil),          // 43: game.PurchaseGiftBoxResponse
-	(*StaminaDepositResponse)(nil),           // 44: game.StaminaDepositResponse
-	(*StaminaConvertResponse)(nil),           // 45: game.StaminaConvertResponse
-	(*ArenaStartResponse)(nil),               // 46: game.ArenaStartResponse
-	(*ArenaClaimResponse)(nil),               // 47: game.ArenaClaimResponse
-	(*ConfirmGiftBoxResponse)(nil),           // 48: game.ConfirmGiftBoxResponse
-	(*ClaimAchievementResponse)(nil),         // 49: game.ClaimAchievementResponse
-	(*PurchaseShopEntryResponse)(nil),        // 50: game.PurchaseShopEntryResponse
-	(*GetMultiQuestScheduleResponse)(nil),    // 51: game.GetMultiQuestScheduleResponse
-	nil,                                      // 52: game.BattleCompleteResponse.SeedMultipliersEntry
-	nil,                                      // 53: game.SkillPanelUnlockResponse.WeaponUnlockEntry
-	nil,                                      // 54: game.SkillPanelUnlockResponse.AutoAbilitiesAddedEntry
-	nil,                                      // 55: game.SkillPanelMultiUnlockResponse.WeaponUnlockEntry
-	nil,                                      // 56: game.SkillPanelMultiUnlockResponse.AutoAbilitiesAddedEntry
-	nil,                                      // 57: game.ClaimRegionMapResponse.AugmentLevelRewardsEntry
-	nil,                                      // 58: game.GetMultiQuestScheduleResponse.ClearCountsEntry
-	(*ProtoLastBattleResults)(nil),           // 59: game.ProtoLastBattleResults
-	(*ProtoItemValuePair)(nil),               // 60: game.ProtoItemValuePair
-	(*ProtoAbilityCardInstance)(nil),         // 61: game.ProtoAbilityCardInstance
-	(*protorank.ProtoRankingInfo)(nil),       // 62: rank.ProtoRankingInfo
-	(*ProtoBattleStartData)(nil),             // 63: game.ProtoBattleStartData
-	(*ProtoMailBoxItem)(nil),                 // 64: game.ProtoMailBoxItem
-	(*ProtoMailboxClaimResult)(nil),          // 65: game.ProtoMailboxClaimResult
-	(*ProtoPlayerDeckCollection)(nil),        // 66: game.ProtoPlayerDeckCollection
-	(*ProtoGameData)(nil),                    // 67: game.ProtoGameData
-	(*ProtoDailyMissionInstance)(nil),        // 68: game.ProtoDailyMissionInstance
-	(*ProtoLoginCampaignInstance)(nil),       // 69: game.ProtoLoginCampaignInstance
-	(*protomodel.ProtoItemShop)(nil),         // 70: model.ProtoItemShop
-	(*protomodel.ProtoAbilityShopCard)(nil),  // 71: model.ProtoAbilityShopCard
-	(*protomodel.ProtoJobSummonJob)(nil),     // 72: model.ProtoJobSummonJob
-	(*ProtoCardFilterSort)(nil),              // 73: game.ProtoCardFilterSort
-	(*ProtoStampLayoutCollection)(nil),       // 74: game.ProtoStampLayoutCollection
-	(*ProtoRegionEvent)(nil),                 // 75: game.ProtoRegionEvent
-	(*ProtoRegionNodeEvent)(nil),             // 76: game.ProtoRegionNodeEvent
-	(*ProtoRegionMapInstance)(nil),           // 77: game.ProtoRegionMapInstance
-	(*ProtoAbilityCardSummonDrawResult)(nil), // 78: game.ProtoAbilityCardSummonDrawResult
-	(*ProtoJobCardSummonDrawResult)(nil),     // 79: game.ProtoJobCardSummonDrawResult
-	(*ProtoGiftBoxInstance)(nil),             // 80: game.ProtoGiftBoxInstance
-	(*ProtoRegionArenaEntryData)(nil),        // 81: game.ProtoRegionArenaEntryData
-	(*ProtoStampInstance)(nil),               // 82: game.ProtoStampInstance
-	(*ProtoMultiQuestSchedule)(nil),          // 83: game.ProtoMultiQuestSchedule
+	(*JobOverBoostResponse)(nil),             // 26: game.JobOverBoostResponse
+	(*SkillPanelUnlockResponse)(nil),         // 27: game.SkillPanelUnlockResponse
+	(*SkillPanelMultiUnlockResponse)(nil),    // 28: game.SkillPanelMultiUnlockResponse
+	(*TeleportResponse)(nil),                 // 29: game.TeleportResponse
+	(*ProcessRegionEventResponse)(nil),       // 30: game.ProcessRegionEventResponse
+	(*ProcessRegionNodeEventResponse)(nil),   // 31: game.ProcessRegionNodeEventResponse
+	(*ExpandAbilityCardSlotResponse)(nil),    // 32: game.ExpandAbilityCardSlotResponse
+	(*ItemShopItemPurchaseResponse)(nil),     // 33: game.ItemShopItemPurchaseResponse
+	(*ItemShopCardPurchaseResponse)(nil),     // 34: game.ItemShopCardPurchaseResponse
+	(*AbilityShopPurchaseResponse)(nil),      // 35: game.AbilityShopPurchaseResponse
+	(*ClaimRegionMapResponse)(nil),           // 36: game.ClaimRegionMapResponse
+	(*AbilityCardSummonResponse)(nil),        // 37: game.AbilityCardSummonResponse
+	(*ExecuteDialogueResponse)(nil),          // 38: game.ExecuteDialogueResponse
+	(*ClaimItemDistillerResponse)(nil),       // 39: game.ClaimItemDistillerResponse
+	(*RegionMapUnlockResponse)(nil),          // 40: game.RegionMapUnlockResponse
+	(*ClaimDungeonResponse)(nil),             // 41: game.ClaimDungeonResponse
+	(*RegionMapNodeUnlockResponse)(nil),      // 42: game.RegionMapNodeUnlockResponse
+	(*PurchaseCompanionResponse)(nil),        // 43: game.PurchaseCompanionResponse
+	(*PurchaseGiftBoxResponse)(nil),          // 44: game.PurchaseGiftBoxResponse
+	(*StaminaDepositResponse)(nil),           // 45: game.StaminaDepositResponse
+	(*StaminaConvertResponse)(nil),           // 46: game.StaminaConvertResponse
+	(*ArenaStartResponse)(nil),               // 47: game.ArenaStartResponse
+	(*ArenaClaimResponse)(nil),               // 48: game.ArenaClaimResponse
+	(*ConfirmGiftBoxResponse)(nil),           // 49: game.ConfirmGiftBoxResponse
+	(*ClaimAchievementResponse)(nil),         // 50: game.ClaimAchievementResponse
+	(*PurchaseShopEntryResponse)(nil),        // 51: game.PurchaseShopEntryResponse
+	(*GetMultiQuestScheduleResponse)(nil),    // 52: game.GetMultiQuestScheduleResponse
+	nil,                                      // 53: game.BattleCompleteResponse.SeedMultipliersEntry
+	nil,                                      // 54: game.SkillPanelUnlockResponse.WeaponUnlockEntry
+	nil,                                      // 55: game.SkillPanelUnlockResponse.AutoAbilitiesAddedEntry
+	nil,                                      // 56: game.SkillPanelMultiUnlockResponse.WeaponUnlockEntry
+	nil,                                      // 57: game.SkillPanelMultiUnlockResponse.AutoAbilitiesAddedEntry
+	nil,                                      // 58: game.ClaimRegionMapResponse.AugmentLevelRewardsEntry
+	nil,                                      // 59: game.GetMultiQuestScheduleResponse.ClearCountsEntry
+	(*ProtoLastBattleResults)(nil),           // 60: game.ProtoLastBattleResults
+	(*ProtoItemValuePair)(nil),               // 61: game.ProtoItemValuePair
+	(*ProtoAbilityCardInstance)(nil),         // 62: game.ProtoAbilityCardInstance
+	(*protorank.ProtoRankingInfo)(nil),       // 63: rank.ProtoRankingInfo
+	(*ProtoBattleStartData)(nil),             // 64: game.ProtoBattleStartData
+	(*ProtoMailBoxItem)(nil),                 // 65: game.ProtoMailBoxItem
+	(*ProtoMailboxClaimResult)(nil),          // 66: game.ProtoMailboxClaimResult
+	(*ProtoPlayerDeckCollection)(nil),        // 67: game.ProtoPlayerDeckCollection
+	(*ProtoGameData)(nil),                    // 68: game.ProtoGameData
+	(*ProtoDailyMissionInstance)(nil),        // 69: game.ProtoDailyMissionInstance
+	(*ProtoLoginCampaignInstance)(nil),       // 70: game.ProtoLoginCampaignInstance
+	(*protomodel.ProtoItemShop)(nil),         // 71: model.ProtoItemShop
+	(*protomodel.ProtoAbilityShopCard)(nil),  // 72: model.ProtoAbilityShopCard
+	(*protomodel.ProtoJobSummonJob)(nil),     // 73: model.ProtoJobSummonJob
+	(*ProtoCardFilterSort)(nil),              // 74: game.ProtoCardFilterSort
+	(*ProtoStampLayoutCollection)(nil),       // 75: game.ProtoStampLayoutCollection
+	(*ProtoRegionEvent)(nil),                 // 76: game.ProtoRegionEvent
+	(*ProtoRegionNodeEvent)(nil),             // 77: game.ProtoRegionNodeEvent
+	(*ProtoRegionMapInstance)(nil),           // 78: game.ProtoRegionMapInstance
+	(*ProtoAbilityCardSummonDrawResult)(nil), // 79: game.ProtoAbilityCardSummonDrawResult
+	(*ProtoJobCardSummonDrawResult)(nil),     // 80: game.ProtoJobCardSummonDrawResult
+	(*ProtoGiftBoxInstance)(nil),             // 81: game.ProtoGiftBoxInstance
+	(*ProtoRegionArenaEntryData)(nil),        // 82: game.ProtoRegionArenaEntryData
+	(*ProtoStampInstance)(nil),               // 83: game.ProtoStampInstance
+	(*ProtoMultiQuestSchedule)(nil),          // 84: game.ProtoMultiQuestSchedule
 }
 var file_protogame_game_response_proto_depIdxs = []int32{
-	59, // 0: game.BattleCompleteResponse.Results:type_name -> game.ProtoLastBattleResults
-	60, // 1: game.BattleCompleteResponse.seed_rewards:type_name -> game.ProtoItemValuePair
-	60, // 2: game.BattleCompleteResponse.item_rewards:type_name -> game.ProtoItemValuePair
-	61, // 3: game.BattleCompleteResponse.card_drops:type_name -> game.ProtoAbilityCardInstance
-	62, // 4: game.BattleCompleteResponse.weekly_rank_update:type_name -> rank.ProtoRankingInfo
-	62, // 5: game.BattleCompleteResponse.event_rank_update:type_name -> rank.ProtoRankingInfo
-	52, // 6: game.BattleCompleteResponse.seed_multipliers:type_name -> game.BattleCompleteResponse.SeedMultipliersEntry
-	60, // 7: game.BattleReviveResponse.ItemRemoved:type_name -> game.ProtoItemValuePair
-	63, // 8: game.BattleStartResponse.BattleStartData:type_name -> game.ProtoBattleStartData
-	60, // 9: game.BattleStartResponse.cost_items:type_name -> game.ProtoItemValuePair
-	60, // 10: game.CardFusionResponse.fusion_cost:type_name -> game.ProtoItemValuePair
-	60, // 11: game.CardBoostFusionResponse.fusion_cost:type_name -> game.ProtoItemValuePair
-	60, // 12: game.CardSaleResponse.items_received:type_name -> game.ProtoItemValuePair
-	64, // 13: game.ClaimLoginCampaignResponse.claim:type_name -> game.ProtoMailBoxItem
-	65, // 14: game.ClaimMailBoxItemResponse.claim:type_name -> game.ProtoMailboxClaimResult
-	65, // 15: game.ClaimAllMailBoxItemResponse.claims:type_name -> game.ProtoMailboxClaimResult
-	64, // 16: game.ClaimEventRankingResponse.claims:type_name -> game.ProtoMailBoxItem
-	64, // 17: game.ClaimDailyMissionResponse.claims:type_name -> game.ProtoMailBoxItem
-	60, // 18: game.ClaimRentalCardRewardResponse.reward_item:type_name -> game.ProtoItemValuePair
-	66, // 19: game.DeckEditAllResponse.Collection:type_name -> game.ProtoPlayerDeckCollection
-	67, // 20: game.FetchPlayerDataResponse.data:type_name -> game.ProtoGameData
-	68, // 21: game.FirstDailyLoginResponse.daily_mission:type_name -> game.ProtoDailyMissionInstance
-	69, // 22: game.FirstDailyLoginResponse.standard_login_bonus:type_name -> game.ProtoLoginCampaignInstance
-	69, // 23: game.FirstDailyLoginResponse.special_login_bonus:type_name -> game.ProtoLoginCampaignInstance
-	64, // 24: game.FirstDailyLoginResponse.login_rewards:type_name -> game.ProtoMailBoxItem
-	70, // 25: game.FirstDailyLoginResponse.item_shops:type_name -> model.ProtoItemShop
-	71, // 26: game.FirstDailyLoginResponse.ability_shop_cards:type_name -> model.ProtoAbilityShopCard
-	72, // 27: game.FirstDailyLoginResponse.job_summon_jobs:type_name -> model.ProtoJobSummonJob
-	73, // 28: game.FilterSortResponse.FilterSort:type_name -> game.ProtoCardFilterSort
-	74, // 29: game.StampLayoutEditAllResponse.Collection:type_name -> game.ProtoStampLayoutCollection
-	60, // 30: game.SkillPanelUnlockResponse.items_removed:type_name -> game.ProtoItemValuePair
-	53, // 31: game.SkillPanelUnlockResponse.weapon_unlock:type_name -> game.SkillPanelUnlockResponse.WeaponUnlockEntry
-	54, // 32: game.SkillPanelUnlockResponse.auto_abilities_added:type_name -> game.SkillPanelUnlockResponse.AutoAbilitiesAddedEntry
-	60, // 33: game.SkillPanelMultiUnlockResponse.items_removed:type_name -> game.ProtoItemValuePair
-	55, // 34: game.SkillPanelMultiUnlockResponse.weapon_unlock:type_name -> game.SkillPanelMultiUnlockResponse.WeaponUnlockEntry
-	56, // 35: game.SkillPanelMultiUnlockResponse.auto_abilities_added:type_name -> game.SkillPanelMultiUnlockResponse.AutoAbilitiesAddedEntry
-	75, // 36: game.TeleportResponse.region_events:type_name -> game.ProtoRegionEvent
-	76, // 37: game.TeleportResponse.node_events:type_name -> game.ProtoRegionNodeEvent
-	77, // 38: game.TeleportResponse.current_map_data:type_name -> game.ProtoRegionMapInstance
-	60, // 39: game.ExpandAbilityCardSlotResponse.cost_item:type_name -> game.ProtoItemValuePair
-	61, // 40: game.ItemShopCardPurchaseResponse.ability_cards:type_name -> game.ProtoAbilityCardInstance
-	61, // 41: game.AbilityShopPurchaseResponse.ability_card_instance:type_name -> game.ProtoAbilityCardInstance
-	60, // 42: game.AbilityShopPurchaseResponse.cost_item:type_name -> game.ProtoItemValuePair
-	75, // 43: game.ClaimRegionMapResponse.region_events:type_name -> game.ProtoRegionEvent
-	57, // 44: game.ClaimRegionMapResponse.augment_level_rewards:type_name -> game.ClaimRegionMapResponse.AugmentLevelRewardsEntry
-	78, // 45: game.AbilityCardSummonResponse.ability_card_results:type_name -> game.ProtoAbilityCardSummonDrawResult
-	79, // 46: game.AbilityCardSummonResponse.job_card_results:type_name -> game.ProtoJobCardSummonDrawResult
-	60, // 47: game.AbilityCardSummonResponse.cost_items:type_name -> game.ProtoItemValuePair
-	64, // 48: game.AbilityCardSummonResponse.inbox_claims:type_name -> game.ProtoMailBoxItem
-	76, // 49: game.ExecuteDialogueResponse.node_events:type_name -> game.ProtoRegionNodeEvent
-	60, // 50: game.RegionMapUnlockResponse.cost_items:type_name -> game.ProtoItemValuePair
-	60, // 51: game.ClaimDungeonResponse.reward_items:type_name -> game.ProtoItemValuePair
-	60, // 52: game.RegionMapNodeUnlockResponse.items_removed:type_name -> game.ProtoItemValuePair
-	60, // 53: game.PurchaseCompanionResponse.cost_item:type_name -> game.ProtoItemValuePair
-	80, // 54: game.PurchaseGiftBoxResponse.instance:type_name -> game.ProtoGiftBoxInstance
-	60, // 55: game.PurchaseGiftBoxResponse.cost_item:type_name -> game.ProtoItemValuePair
-	64, // 56: game.PurchaseGiftBoxResponse.inbox_claims:type_name -> game.ProtoMailBoxItem
-	81, // 57: game.ArenaStartResponse.arena_entry_data:type_name -> game.ProtoRegionArenaEntryData
-	76, // 58: game.ArenaStartResponse.events:type_name -> game.ProtoRegionNodeEvent
-	60, // 59: game.ArenaClaimResponse.reward_items:type_name -> game.ProtoItemValuePair
-	64, // 60: game.ClaimAchievementResponse.inbox_claims:type_name -> game.ProtoMailBoxItem
-	61, // 61: game.PurchaseShopEntryResponse.received_ability_cards:type_name -> game.ProtoAbilityCardInstance
-	60, // 62: game.PurchaseShopEntryResponse.received_items:type_name -> game.ProtoItemValuePair
-	60, // 63: game.PurchaseShopEntryResponse.cost_items:type_name -> game.ProtoItemValuePair
-	82, // 64: game.PurchaseShopEntryResponse.received_stamps:type_name -> game.ProtoStampInstance
-	83, // 65: game.GetMultiQuestScheduleResponse.schedules:type_name -> game.ProtoMultiQuestSchedule
-	58, // 66: game.GetMultiQuestScheduleResponse.clear_counts:type_name -> game.GetMultiQuestScheduleResponse.ClearCountsEntry
-	67, // [67:67] is the sub-list for method output_type
-	67, // [67:67] is the sub-list for method input_type
-	67, // [67:67] is the sub-list for extension type_name
-	67, // [67:67] is the sub-list for extension extendee
-	0,  // [0:67] is the sub-list for field type_name
+	60, // 0: game.BattleCompleteResponse.Results:type_name -> game.ProtoLastBattleResults
+	61, // 1: game.BattleCompleteResponse.seed_rewards:type_name -> game.ProtoItemValuePair
+	61, // 2: game.BattleCompleteResponse.item_rewards:type_name -> game.ProtoItemValuePair
+	62, // 3: game.BattleCompleteResponse.card_drops:type_name -> game.ProtoAbilityCardInstance
+	63, // 4: game.BattleCompleteResponse.weekly_rank_update:type_name -> rank.ProtoRankingInfo
+	63, // 5: game.BattleCompleteResponse.event_rank_update:type_name -> rank.ProtoRankingInfo
+	53, // 6: game.BattleCompleteResponse.seed_multipliers:type_name -> game.BattleCompleteResponse.SeedMultipliersEntry
+	61, // 7: game.BattleReviveResponse.ItemRemoved:type_name -> game.ProtoItemValuePair
+	64, // 8: game.BattleStartResponse.BattleStartData:type_name -> game.ProtoBattleStartData
+	61, // 9: game.BattleStartResponse.cost_items:type_name -> game.ProtoItemValuePair
+	61, // 10: game.CardFusionResponse.fusion_cost:type_name -> game.ProtoItemValuePair
+	61, // 11: game.CardBoostFusionResponse.fusion_cost:type_name -> game.ProtoItemValuePair
+	61, // 12: game.CardSaleResponse.items_received:type_name -> game.ProtoItemValuePair
+	65, // 13: game.ClaimLoginCampaignResponse.claim:type_name -> game.ProtoMailBoxItem
+	66, // 14: game.ClaimMailBoxItemResponse.claim:type_name -> game.ProtoMailboxClaimResult
+	66, // 15: game.ClaimAllMailBoxItemResponse.claims:type_name -> game.ProtoMailboxClaimResult
+	65, // 16: game.ClaimEventRankingResponse.claims:type_name -> game.ProtoMailBoxItem
+	65, // 17: game.ClaimDailyMissionResponse.claims:type_name -> game.ProtoMailBoxItem
+	61, // 18: game.ClaimRentalCardRewardResponse.reward_item:type_name -> game.ProtoItemValuePair
+	67, // 19: game.DeckEditAllResponse.Collection:type_name -> game.ProtoPlayerDeckCollection
+	68, // 20: game.FetchPlayerDataResponse.data:type_name -> game.ProtoGameData
+	69, // 21: game.FirstDailyLoginResponse.daily_mission:type_name -> game.ProtoDailyMissionInstance
+	70, // 22: game.FirstDailyLoginResponse.standard_login_bonus:type_name -> game.ProtoLoginCampaignInstance
+	70, // 23: game.FirstDailyLoginResponse.special_login_bonus:type_name -> game.ProtoLoginCampaignInstance
+	65, // 24: game.FirstDailyLoginResponse.login_rewards:type_name -> game.ProtoMailBoxItem
+	71, // 25: game.FirstDailyLoginResponse.item_shops:type_name -> model.ProtoItemShop
+	72, // 26: game.FirstDailyLoginResponse.ability_shop_cards:type_name -> model.ProtoAbilityShopCard
+	73, // 27: game.FirstDailyLoginResponse.job_summon_jobs:type_name -> model.ProtoJobSummonJob
+	74, // 28: game.FilterSortResponse.FilterSort:type_name -> game.ProtoCardFilterSort
+	75, // 29: game.StampLayoutEditAllResponse.Collection:type_name -> game.ProtoStampLayoutCollection
+	61, // 30: game.JobOverBoostResponse.items_removed:type_name -> game.ProtoItemValuePair
+	61, // 31: game.SkillPanelUnlockResponse.items_removed:type_name -> game.ProtoItemValuePair
+	54, // 32: game.SkillPanelUnlockResponse.weapon_unlock:type_name -> game.SkillPanelUnlockResponse.WeaponUnlockEntry
+	55, // 33: game.SkillPanelUnlockResponse.auto_abilities_added:type_name -> game.SkillPanelUnlockResponse.AutoAbilitiesAddedEntry
+	61, // 34: game.SkillPanelMultiUnlockResponse.items_removed:type_name -> game.ProtoItemValuePair
+	56, // 35: game.SkillPanelMultiUnlockResponse.weapon_unlock:type_name -> game.SkillPanelMultiUnlockResponse.WeaponUnlockEntry
+	57, // 36: game.SkillPanelMultiUnlockResponse.auto_abilities_added:type_name -> game.SkillPanelMultiUnlockResponse.AutoAbilitiesAddedEntry
+	76, // 37: game.TeleportResponse.region_events:type_name -> game.ProtoRegionEvent
+	77, // 38: game.TeleportResponse.node_events:type_name -> game.ProtoRegionNodeEvent
+	78, // 39: game.TeleportResponse.current_map_data:type_name -> game.ProtoRegionMapInstance
+	61, // 40: game.ExpandAbilityCardSlotResponse.cost_item:type_name -> game.ProtoItemValuePair
+	62, // 41: game.ItemShopCardPurchaseResponse.ability_cards:type_name -> game.ProtoAbilityCardInstance
+	62, // 42: game.AbilityShopPurchaseResponse.ability_card_instance:type_name -> game.ProtoAbilityCardInstance
+	61, // 43: game.AbilityShopPurchaseResponse.cost_item:type_name -> game.ProtoItemValuePair
+	76, // 44: game.ClaimRegionMapResponse.region_events:type_name -> game.ProtoRegionEvent
+	58, // 45: game.ClaimRegionMapResponse.augment_level_rewards:type_name -> game.ClaimRegionMapResponse.AugmentLevelRewardsEntry
+	79, // 46: game.AbilityCardSummonResponse.ability_card_results:type_name -> game.ProtoAbilityCardSummonDrawResult
+	80, // 47: game.AbilityCardSummonResponse.job_card_results:type_name -> game.ProtoJobCardSummonDrawResult
+	61, // 48: game.AbilityCardSummonResponse.cost_items:type_name -> game.ProtoItemValuePair
+	65, // 49: game.AbilityCardSummonResponse.inbox_claims:type_name -> game.ProtoMailBoxItem
+	61, // 50: game.AbilityCardSummonResponse.received_items:type_name -> game.ProtoItemValuePair
+	77, // 51: game.ExecuteDialogueResponse.node_events:type_name -> game.ProtoRegionNodeEvent
+	61, // 52: game.RegionMapUnlockResponse.cost_items:type_name -> game.ProtoItemValuePair
+	61, // 53: game.ClaimDungeonResponse.reward_items:type_name -> game.ProtoItemValuePair
+	61, // 54: game.RegionMapNodeUnlockResponse.items_removed:type_name -> game.ProtoItemValuePair
+	61, // 55: game.PurchaseCompanionResponse.cost_item:type_name -> game.ProtoItemValuePair
+	81, // 56: game.PurchaseGiftBoxResponse.instance:type_name -> game.ProtoGiftBoxInstance
+	61, // 57: game.PurchaseGiftBoxResponse.cost_item:type_name -> game.ProtoItemValuePair
+	65, // 58: game.PurchaseGiftBoxResponse.inbox_claims:type_name -> game.ProtoMailBoxItem
+	82, // 59: game.ArenaStartResponse.arena_entry_data:type_name -> game.ProtoRegionArenaEntryData
+	77, // 60: game.ArenaStartResponse.events:type_name -> game.ProtoRegionNodeEvent
+	61, // 61: game.ArenaClaimResponse.reward_items:type_name -> game.ProtoItemValuePair
+	65, // 62: game.ClaimAchievementResponse.inbox_claims:type_name -> game.ProtoMailBoxItem
+	62, // 63: game.PurchaseShopEntryResponse.received_ability_cards:type_name -> game.ProtoAbilityCardInstance
+	61, // 64: game.PurchaseShopEntryResponse.received_items:type_name -> game.ProtoItemValuePair
+	61, // 65: game.PurchaseShopEntryResponse.cost_items:type_name -> game.ProtoItemValuePair
+	83, // 66: game.PurchaseShopEntryResponse.received_stamps:type_name -> game.ProtoStampInstance
+	84, // 67: game.GetMultiQuestScheduleResponse.schedules:type_name -> game.ProtoMultiQuestSchedule
+	59, // 68: game.GetMultiQuestScheduleResponse.clear_counts:type_name -> game.GetMultiQuestScheduleResponse.ClearCountsEntry
+	69, // [69:69] is the sub-list for method output_type
+	69, // [69:69] is the sub-list for method input_type
+	69, // [69:69] is the sub-list for extension type_name
+	69, // [69:69] is the sub-list for extension extendee
+	0,  // [0:69] is the sub-list for field type_name
 }
 
 func init() { file_protogame_game_response_proto_init() }
@@ -3631,14 +3701,14 @@ func file_protogame_game_response_proto_init() {
 		return
 	}
 	file_protogame_data_proto_init()
-	file_protogame_game_response_proto_msgTypes[28].OneofWrappers = []any{}
+	file_protogame_game_response_proto_msgTypes[29].OneofWrappers = []any{}
 	type x struct{}
 	out := protoimpl.TypeBuilder{
 		File: protoimpl.DescBuilder{
 			GoPackagePath: reflect.TypeOf(x{}).PkgPath(),
 			RawDescriptor: unsafe.Slice(unsafe.StringData(file_protogame_game_response_proto_rawDesc), len(file_protogame_game_response_proto_rawDesc)),
 			NumEnums:      0,
-			NumMessages:   59,
+			NumMessages:   60,
 			NumExtensions: 0,
 			NumServices:   0,
 		},

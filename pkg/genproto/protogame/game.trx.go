@@ -622,3 +622,15 @@ func NewGetMultiQuestScheduleRequest(bytes []byte) (*GetMultiQuestScheduleReques
 func (x *GetMultiQuestScheduleResponse) MarshallBinary() ([]byte, error) {
 	return proto.Marshal(x)
 }
+
+func NewJobOverBoostRequest(bytes []byte) (*JobOverBoostRequest, error) {
+	req := &JobOverBoostRequest{}
+	if err := proto.Unmarshal(bytes, req); err != nil {
+		return nil, err
+	}
+	return req, nil
+}
+
+func (x *JobOverBoostResponse) MarshallBinary() ([]byte, error) {
+	return proto.Marshal(x)
+}

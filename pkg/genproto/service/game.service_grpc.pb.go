@@ -48,6 +48,7 @@ const (
 	MeviusGameService_RestoreStamina_FullMethodName         = "/service.MeviusGameService/RestoreStamina"
 	MeviusGameService_SkillPanelUnlock_FullMethodName       = "/service.MeviusGameService/SkillPanelUnlock"
 	MeviusGameService_SkillPanelMultiUnlock_FullMethodName  = "/service.MeviusGameService/SkillPanelMultiUnlock"
+	MeviusGameService_JobOverBoost_FullMethodName           = "/service.MeviusGameService/JobOverBoost"
 	MeviusGameService_StampLayoutEdit_FullMethodName        = "/service.MeviusGameService/StampLayoutEdit"
 	MeviusGameService_Teleport_FullMethodName               = "/service.MeviusGameService/Teleport"
 	MeviusGameService_UpdateProfile_FullMethodName          = "/service.MeviusGameService/UpdateProfile"
@@ -106,6 +107,7 @@ type MeviusGameServiceClient interface {
 	RestoreStamina(ctx context.Context, in *protogame.StaminaRestoreRequest, opts ...grpc.CallOption) (*protogame.StaminaRestoreResponse, error)
 	SkillPanelUnlock(ctx context.Context, in *protogame.SkillPanelUnlockRequest, opts ...grpc.CallOption) (*protogame.SkillPanelUnlockResponse, error)
 	SkillPanelMultiUnlock(ctx context.Context, in *protogame.SkillPanelMultiUnlockRequest, opts ...grpc.CallOption) (*protogame.SkillPanelMultiUnlockResponse, error)
+	JobOverBoost(ctx context.Context, in *protogame.JobOverBoostRequest, opts ...grpc.CallOption) (*protogame.JobOverBoostResponse, error)
 	StampLayoutEdit(ctx context.Context, in *protogame.StampLayoutEditAllRequest, opts ...grpc.CallOption) (*protogame.StampLayoutEditAllResponse, error)
 	Teleport(ctx context.Context, in *protogame.TeleportRequest, opts ...grpc.CallOption) (*protogame.TeleportResponse, error)
 	UpdateProfile(ctx context.Context, in *protogame.UpdateProfileRequest, opts ...grpc.CallOption) (*protogame.UpdateProfileResponse, error)
@@ -391,6 +393,15 @@ func (c *meviusGameServiceClient) SkillPanelMultiUnlock(ctx context.Context, in 
 	return out, nil
 }
 
+func (c *meviusGameServiceClient) JobOverBoost(ctx context.Context, in *protogame.JobOverBoostRequest, opts ...grpc.CallOption) (*protogame.JobOverBoostResponse, error) {
+	out := new(protogame.JobOverBoostResponse)
+	err := c.cc.Invoke(ctx, MeviusGameService_JobOverBoost_FullMethodName, in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 func (c *meviusGameServiceClient) StampLayoutEdit(ctx context.Context, in *protogame.StampLayoutEditAllRequest, opts ...grpc.CallOption) (*protogame.StampLayoutEditAllResponse, error) {
 	out := new(protogame.StampLayoutEditAllResponse)
 	err := c.cc.Invoke(ctx, MeviusGameService_StampLayoutEdit_FullMethodName, in, out, opts...)
@@ -631,6 +642,7 @@ type MeviusGameServiceServer interface {
 	RestoreStamina(context.Context, *protogame.StaminaRestoreRequest) (*protogame.StaminaRestoreResponse, error)
 	SkillPanelUnlock(context.Context, *protogame.SkillPanelUnlockRequest) (*protogame.SkillPanelUnlockResponse, error)
 	SkillPanelMultiUnlock(context.Context, *protogame.SkillPanelMultiUnlockRequest) (*protogame.SkillPanelMultiUnlockResponse, error)
+	JobOverBoost(context.Context, *protogame.JobOverBoostRequest) (*protogame.JobOverBoostResponse, error)
 	StampLayoutEdit(context.Context, *protogame.StampLayoutEditAllRequest) (*protogame.StampLayoutEditAllResponse, error)
 	Teleport(context.Context, *protogame.TeleportRequest) (*protogame.TeleportResponse, error)
 	UpdateProfile(context.Context, *protogame.UpdateProfileRequest) (*protogame.UpdateProfileResponse, error)
@@ -743,6 +755,9 @@ func (UnimplementedMeviusGameServiceServer) SkillPanelUnlock(context.Context, *p
 }
 func (UnimplementedMeviusGameServiceServer) SkillPanelMultiUnlock(context.Context, *protogame.SkillPanelMultiUnlockRequest) (*protogame.SkillPanelMultiUnlockResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method SkillPanelMultiUnlock not implemented")
+}
+func (UnimplementedMeviusGameServiceServer) JobOverBoost(context.Context, *protogame.JobOverBoostRequest) (*protogame.JobOverBoostResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method JobOverBoost not implemented")
 }
 func (UnimplementedMeviusGameServiceServer) StampLayoutEdit(context.Context, *protogame.StampLayoutEditAllRequest) (*protogame.StampLayoutEditAllResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method StampLayoutEdit not implemented")
@@ -1329,6 +1344,24 @@ func _MeviusGameService_SkillPanelMultiUnlock_Handler(srv interface{}, ctx conte
 	return interceptor(ctx, in, info, handler)
 }
 
+func _MeviusGameService_JobOverBoost_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(protogame.JobOverBoostRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(MeviusGameServiceServer).JobOverBoost(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: MeviusGameService_JobOverBoost_FullMethodName,
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(MeviusGameServiceServer).JobOverBoost(ctx, req.(*protogame.JobOverBoostRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 func _MeviusGameService_StampLayoutEdit_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
 	in := new(protogame.StampLayoutEditAllRequest)
 	if err := dec(in); err != nil {
@@ -1861,6 +1894,10 @@ var MeviusGameService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "SkillPanelMultiUnlock",
 			Handler:    _MeviusGameService_SkillPanelMultiUnlock_Handler,
+		},
+		{
+			MethodName: "JobOverBoost",
+			Handler:    _MeviusGameService_JobOverBoost_Handler,
 		},
 		{
 			MethodName: "StampLayoutEdit",

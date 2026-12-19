@@ -714,6 +714,10 @@ message ProtoAbilityCardSummonDrawResult {
   int32 index = 2;
   bool new_card = 3;
   bool upgrade_card = 4;
+  // Auto sold on the draw: never added to the player's inventory or history,
+  // sent only so the results can show it. Its proceeds are in the summon
+  // response's received_items.
+  bool sold = 5;
 }
 
 message ProtoJobCardSummonDrawResult {

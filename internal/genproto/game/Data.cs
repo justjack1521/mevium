@@ -355,67 +355,68 @@ namespace Mobius.Proto.Game {
             "C2pvYl90eXBlX2lkGAMgASgJEhUKDWZyb21fd2Vha25lc3MYBCABKAgSEwoL",
             "ZnJvbV9ub3JtYWwYBSABKAgSFQoNZnJvbV91bHRpbWF0ZRgGIAEoCBIUCgxh",
             "Y3Rpb25fY291bnQYByABKAUSEgoKd2F2ZV9pbmRleBgIIAEoBRITCgtmaWVu",
-            "ZF9pbmRleBgJIAEoBRITCgtncm91cF9pbmRleBgKIAEoBSKLAQogUHJvdG9B",
+            "ZF9pbmRleBgJIAEoBRITCgtncm91cF9pbmRleBgKIAEoBSKZAQogUHJvdG9B",
             "YmlsaXR5Q2FyZFN1bW1vbkRyYXdSZXN1bHQSMAoIaW5zdGFuY2UYASABKAsy",
             "Hi5nYW1lLlByb3RvQWJpbGl0eUNhcmRJbnN0YW5jZRINCgVpbmRleBgCIAEo",
-            "BRIQCghuZXdfY2FyZBgDIAEoCBIUCgx1cGdyYWRlX2NhcmQYBCABKAgilAEK",
-            "HFByb3RvSm9iQ2FyZFN1bW1vbkRyYXdSZXN1bHQSLAoIaW5zdGFuY2UYASAB",
-            "KAsyGi5nYW1lLlByb3RvSm9iQ2FyZEluc3RhbmNlEjcKEnNraWxsX3BhbmVs",
-            "X2dyb3VwcxgCIAEoCzIbLmdhbWUuUHJvdG9Ta2lsbFBhbmVsR3JvdXBzEg0K",
-            "BWluZGV4GAMgASgFIrsCChdQcm90b01haWxib3hDbGFpbVJlc3VsdBIoCgRp",
-            "dGVtGAEgASgLMhouZ2FtZS5Qcm90b0l0ZW1DbGFpbVJlc3VsdBI3CgxhYmls",
-            "aXR5X2NhcmQYAiABKAsyIS5nYW1lLlByb3RvQWJpbGl0eUNhcmRDbGFpbVJl",
-            "c3VsdBIvCghqb2JfY2FyZBgDIAEoCzIdLmdhbWUuUHJvdG9Kb2JDYXJkQ2xh",
-            "aW1SZXN1bHQSLAoGd2VhcG9uGAQgASgLMhwuZ2FtZS5Qcm90b1dlYXBvbkNs",
-            "YWltUmVzdWx0EjIKCWNvbXBhbmlvbhgFIAEoCzIfLmdhbWUuUHJvdG9Db21w",
-            "YW5pb25DbGFpbVJlc3VsdBIqCgVzdGFtcBgGIAEoCzIbLmdhbWUuUHJvdG9T",
-            "dGFtcENsYWltUmVzdWx0IjkKFFByb3RvSXRlbUNsYWltUmVzdWx0Eg8KB2l0",
-            "ZW1faWQYASABKAkSEAoIcXVhbnRpdHkYAiABKAUiTwobUHJvdG9BYmlsaXR5",
-            "Q2FyZENsYWltUmVzdWx0EjAKCGluc3RhbmNlGAEgASgLMh4uZ2FtZS5Qcm90",
-            "b0FiaWxpdHlDYXJkSW5zdGFuY2UigAEKF1Byb3RvSm9iQ2FyZENsYWltUmVz",
-            "dWx0EiwKCGluc3RhbmNlGAEgASgLMhouZ2FtZS5Qcm90b0pvYkNhcmRJbnN0",
-            "YW5jZRI3ChJza2lsbF9wYW5lbF9ncm91cHMYAiABKAsyGy5nYW1lLlByb3Rv",
-            "U2tpbGxQYW5lbEdyb3VwcyJDChZQcm90b1dlYXBvbkNsYWltUmVzdWx0EikK",
-            "BndlYXBvbhgBIAEoCzIZLmdhbWUuUHJvdG9XZWFwb25JbnN0YW5jZSJRChlQ",
-            "cm90b0NvbXBhbmlvbkNsYWltUmVzdWx0EjQKCWNvbXBhbmlvbhgBIAEoCzIh",
-            "LmdhbWUuUHJvdG9GYWlyeUNvbXBhbmlvbkluc3RhbmNlIkAKFVByb3RvU3Rh",
-            "bXBDbGFpbVJlc3VsdBInCgVzdGFtcBgBIAEoCzIYLmdhbWUuUHJvdG9TdGFt",
-            "cEluc3RhbmNlIkoKFFByb3RvQmF0dGxlU2VsZWN0aW9uEiQKBXdhdmVzGAEg",
-            "AygLMhUuZ2FtZS5Qcm90b0JhdHRsZVdhdmUSDAoEc2VlZBgCIAEoAyJkCg9Q",
-            "cm90b0JhdHRsZVdhdmUSDQoFaW5kZXgYASABKAUSKgoGZ3JvdXBzGAIgAygL",
-            "MhouZ2FtZS5Qcm90b0JhdHRsZVdhdmVHcm91cBIWCg5sZXZlbF9vdmVycmlk",
-            "ZRgDIAEoBSJGChRQcm90b0JhdHRsZVdhdmVHcm91cBINCgVpbmRleBgBIAEo",
-            "BRINCgVjb3VudBgCIAEoBRIQCghmaWVuZF9pZBgDIAEoCSI6Cg5Qcm90b1Rv",
-            "d2VyRGF0YRIoCgZ0b3dlcnMYASADKAsyGC5nYW1lLlByb3RvVG93ZXJJbnN0",
-            "YW5jZSKSAQoSUHJvdG9Ub3dlckluc3RhbmNlEhAKCHRvd2VyX2lkGAEgASgJ",
-            "Eg0KBWxldmVsGAIgASgFEhUKDWhpZ2hlc3RfbGV2ZWwYAyABKAUSDQoFc2Nv",
-            "cmUYBCABKAQSFQoNaGlnaGVzdF9zY29yZRgFIAEoBBINCgVzY2FsZRgGIAEo",
-            "BRIPCgd1cGRhdGVkGGMgASgDIj8KD1Byb3RvU3VtbW9uRGF0YRIsCgdiYW5u",
-            "ZXJzGAEgAygLMhsuZ2FtZS5Qcm90b1N1bW1vbkJhbm5lckRhdGEiywEKFVBy",
-            "b3RvU3VtbW9uQmFubmVyRGF0YRIKCgJpZBgBIAEoCRIxCghzY2hlZHVsZRgC",
-            "IAEoCzIfLmdhbWUuUHJvdG9TdW1tb25CYW5uZXJTY2hlZHVsZRIQCgh1cGNv",
-            "bWluZxgDIAEoCBIPCgdiYXRjaGVzGAQgAygJEhQKDHBpdHlfY291bnRlchgF",
-            "IAEoBRIUCgxkcmF3X2NvdW50ZXIYBiABKAUSEQoJbWF4X2RyYXdzGAcgASgF",
-            "EhEKCWltYWdlX2tleRgIIAEoCSJNChlQcm90b1N1bW1vbkJhbm5lclNjaGVk",
-            "dWxlEgoKAmlkGAEgASgJEhIKCnN0YXJ0X2RhdGUYAiABKAMSEAoIZW5kX2Rh",
-            "dGUYAyABKAMifAoXUHJvdG9NdWx0aVF1ZXN0U2NoZWR1bGUSEAoIcXVlc3Rf",
-            "aWQYASABKAkSEgoKc3RhcnRfZGF0ZRgCIAEoAxIQCghlbmRfZGF0ZRgDIAEo",
-            "AxIUCgxzdGFtaW5hX2Nvc3QYBCABKAUSEwoLY2xlYXJfY291bnQYBSABKAUi",
-            "cQoOUHJvdG9TdGFtcERhdGESLAoJaW52ZW50b3J5GAEgASgLMhkuZ2FtZS5Q",
-            "cm90b1N0YW1wSW52ZW50b3J5EjEKB2xheW91dHMYAiABKAsyIC5nYW1lLlBy",
-            "b3RvU3RhbXBMYXlvdXRDb2xsZWN0aW9uIkMKE1Byb3RvU3RhbXBJbnZlbnRv",
-            "cnkSLAoKc3RhbXBfbGlzdBgBIAMoCzIYLmdhbWUuUHJvdG9TdGFtcEluc3Rh",
-            "bmNlIj8KElByb3RvU3RhbXBJbnN0YW5jZRIVCg1iYXNlX3N0YW1wX2lkGAEg",
-            "ASgJEhIKCmNyZWF0ZWRfYXQYAiABKAMiRQoaUHJvdG9TdGFtcExheW91dENv",
-            "bGxlY3Rpb24SJwoHbGF5b3V0cxgBIAMoCzIWLmdhbWUuUHJvdG9TdGFtcExh",
-            "eW91dCJTChBQcm90b1N0YW1wTGF5b3V0EhQKDGxheW91dF9pbmRleBgBIAEo",
-            "BRIpCgVzbG90cxgCIAMoCzIaLmdhbWUuUHJvdG9TdGFtcExheW91dFNsb3Qi",
-            "PAoUUHJvdG9TdGFtcExheW91dFNsb3QSEAoIc3RhbXBfaWQYASABKAkSEgoK",
-            "c2xvdF9pbmRleBgCIAEoBSp0Cg9SZWZlcmVuY2VTb3VyY2USCAoETk9ORRAA",
-            "EhAKDEFCSUxJVFlfQ0FSRBABEgwKCEpPQl9DQVJEEAISCAoESVRFTRADEgoK",
-            "BldFQVBPThAEEhMKD0ZBSVJZX0NPTVBBTklPThAFEgwKCE1QX1NUQU1QEAZC",
-            "S1o1Z2l0aHViLmNvbS9qdXN0amFjazE1MjEvbWV2aXVtL3BrZy9nZW5wcm90",
-            "by9wcm90b2dhbWWqAhFNb2JpdXMuUHJvdG8uR2FtZWIGcHJvdG8z"));
+            "BRIQCghuZXdfY2FyZBgDIAEoCBIUCgx1cGdyYWRlX2NhcmQYBCABKAgSDAoE",
+            "c29sZBgFIAEoCCKUAQocUHJvdG9Kb2JDYXJkU3VtbW9uRHJhd1Jlc3VsdBIs",
+            "CghpbnN0YW5jZRgBIAEoCzIaLmdhbWUuUHJvdG9Kb2JDYXJkSW5zdGFuY2US",
+            "NwoSc2tpbGxfcGFuZWxfZ3JvdXBzGAIgASgLMhsuZ2FtZS5Qcm90b1NraWxs",
+            "UGFuZWxHcm91cHMSDQoFaW5kZXgYAyABKAUiuwIKF1Byb3RvTWFpbGJveENs",
+            "YWltUmVzdWx0EigKBGl0ZW0YASABKAsyGi5nYW1lLlByb3RvSXRlbUNsYWlt",
+            "UmVzdWx0EjcKDGFiaWxpdHlfY2FyZBgCIAEoCzIhLmdhbWUuUHJvdG9BYmls",
+            "aXR5Q2FyZENsYWltUmVzdWx0Ei8KCGpvYl9jYXJkGAMgASgLMh0uZ2FtZS5Q",
+            "cm90b0pvYkNhcmRDbGFpbVJlc3VsdBIsCgZ3ZWFwb24YBCABKAsyHC5nYW1l",
+            "LlByb3RvV2VhcG9uQ2xhaW1SZXN1bHQSMgoJY29tcGFuaW9uGAUgASgLMh8u",
+            "Z2FtZS5Qcm90b0NvbXBhbmlvbkNsYWltUmVzdWx0EioKBXN0YW1wGAYgASgL",
+            "MhsuZ2FtZS5Qcm90b1N0YW1wQ2xhaW1SZXN1bHQiOQoUUHJvdG9JdGVtQ2xh",
+            "aW1SZXN1bHQSDwoHaXRlbV9pZBgBIAEoCRIQCghxdWFudGl0eRgCIAEoBSJP",
+            "ChtQcm90b0FiaWxpdHlDYXJkQ2xhaW1SZXN1bHQSMAoIaW5zdGFuY2UYASAB",
+            "KAsyHi5nYW1lLlByb3RvQWJpbGl0eUNhcmRJbnN0YW5jZSKAAQoXUHJvdG9K",
+            "b2JDYXJkQ2xhaW1SZXN1bHQSLAoIaW5zdGFuY2UYASABKAsyGi5nYW1lLlBy",
+            "b3RvSm9iQ2FyZEluc3RhbmNlEjcKEnNraWxsX3BhbmVsX2dyb3VwcxgCIAEo",
+            "CzIbLmdhbWUuUHJvdG9Ta2lsbFBhbmVsR3JvdXBzIkMKFlByb3RvV2VhcG9u",
+            "Q2xhaW1SZXN1bHQSKQoGd2VhcG9uGAEgASgLMhkuZ2FtZS5Qcm90b1dlYXBv",
+            "bkluc3RhbmNlIlEKGVByb3RvQ29tcGFuaW9uQ2xhaW1SZXN1bHQSNAoJY29t",
+            "cGFuaW9uGAEgASgLMiEuZ2FtZS5Qcm90b0ZhaXJ5Q29tcGFuaW9uSW5zdGFu",
+            "Y2UiQAoVUHJvdG9TdGFtcENsYWltUmVzdWx0EicKBXN0YW1wGAEgASgLMhgu",
+            "Z2FtZS5Qcm90b1N0YW1wSW5zdGFuY2UiSgoUUHJvdG9CYXR0bGVTZWxlY3Rp",
+            "b24SJAoFd2F2ZXMYASADKAsyFS5nYW1lLlByb3RvQmF0dGxlV2F2ZRIMCgRz",
+            "ZWVkGAIgASgDImQKD1Byb3RvQmF0dGxlV2F2ZRINCgVpbmRleBgBIAEoBRIq",
+            "CgZncm91cHMYAiADKAsyGi5nYW1lLlByb3RvQmF0dGxlV2F2ZUdyb3VwEhYK",
+            "DmxldmVsX292ZXJyaWRlGAMgASgFIkYKFFByb3RvQmF0dGxlV2F2ZUdyb3Vw",
+            "Eg0KBWluZGV4GAEgASgFEg0KBWNvdW50GAIgASgFEhAKCGZpZW5kX2lkGAMg",
+            "ASgJIjoKDlByb3RvVG93ZXJEYXRhEigKBnRvd2VycxgBIAMoCzIYLmdhbWUu",
+            "UHJvdG9Ub3dlckluc3RhbmNlIpIBChJQcm90b1Rvd2VySW5zdGFuY2USEAoI",
+            "dG93ZXJfaWQYASABKAkSDQoFbGV2ZWwYAiABKAUSFQoNaGlnaGVzdF9sZXZl",
+            "bBgDIAEoBRINCgVzY29yZRgEIAEoBBIVCg1oaWdoZXN0X3Njb3JlGAUgASgE",
+            "Eg0KBXNjYWxlGAYgASgFEg8KB3VwZGF0ZWQYYyABKAMiPwoPUHJvdG9TdW1t",
+            "b25EYXRhEiwKB2Jhbm5lcnMYASADKAsyGy5nYW1lLlByb3RvU3VtbW9uQmFu",
+            "bmVyRGF0YSLLAQoVUHJvdG9TdW1tb25CYW5uZXJEYXRhEgoKAmlkGAEgASgJ",
+            "EjEKCHNjaGVkdWxlGAIgASgLMh8uZ2FtZS5Qcm90b1N1bW1vbkJhbm5lclNj",
+            "aGVkdWxlEhAKCHVwY29taW5nGAMgASgIEg8KB2JhdGNoZXMYBCADKAkSFAoM",
+            "cGl0eV9jb3VudGVyGAUgASgFEhQKDGRyYXdfY291bnRlchgGIAEoBRIRCglt",
+            "YXhfZHJhd3MYByABKAUSEQoJaW1hZ2Vfa2V5GAggASgJIk0KGVByb3RvU3Vt",
+            "bW9uQmFubmVyU2NoZWR1bGUSCgoCaWQYASABKAkSEgoKc3RhcnRfZGF0ZRgC",
+            "IAEoAxIQCghlbmRfZGF0ZRgDIAEoAyJ8ChdQcm90b011bHRpUXVlc3RTY2hl",
+            "ZHVsZRIQCghxdWVzdF9pZBgBIAEoCRISCgpzdGFydF9kYXRlGAIgASgDEhAK",
+            "CGVuZF9kYXRlGAMgASgDEhQKDHN0YW1pbmFfY29zdBgEIAEoBRITCgtjbGVh",
+            "cl9jb3VudBgFIAEoBSJxCg5Qcm90b1N0YW1wRGF0YRIsCglpbnZlbnRvcnkY",
+            "ASABKAsyGS5nYW1lLlByb3RvU3RhbXBJbnZlbnRvcnkSMQoHbGF5b3V0cxgC",
+            "IAEoCzIgLmdhbWUuUHJvdG9TdGFtcExheW91dENvbGxlY3Rpb24iQwoTUHJv",
+            "dG9TdGFtcEludmVudG9yeRIsCgpzdGFtcF9saXN0GAEgAygLMhguZ2FtZS5Q",
+            "cm90b1N0YW1wSW5zdGFuY2UiPwoSUHJvdG9TdGFtcEluc3RhbmNlEhUKDWJh",
+            "c2Vfc3RhbXBfaWQYASABKAkSEgoKY3JlYXRlZF9hdBgCIAEoAyJFChpQcm90",
+            "b1N0YW1wTGF5b3V0Q29sbGVjdGlvbhInCgdsYXlvdXRzGAEgAygLMhYuZ2Ft",
+            "ZS5Qcm90b1N0YW1wTGF5b3V0IlMKEFByb3RvU3RhbXBMYXlvdXQSFAoMbGF5",
+            "b3V0X2luZGV4GAEgASgFEikKBXNsb3RzGAIgAygLMhouZ2FtZS5Qcm90b1N0",
+            "YW1wTGF5b3V0U2xvdCI8ChRQcm90b1N0YW1wTGF5b3V0U2xvdBIQCghzdGFt",
+            "cF9pZBgBIAEoCRISCgpzbG90X2luZGV4GAIgASgFKnQKD1JlZmVyZW5jZVNv",
+            "dXJjZRIICgROT05FEAASEAoMQUJJTElUWV9DQVJEEAESDAoISk9CX0NBUkQQ",
+            "AhIICgRJVEVNEAMSCgoGV0VBUE9OEAQSEwoPRkFJUllfQ09NUEFOSU9OEAUS",
+            "DAoITVBfU1RBTVAQBkJLWjVnaXRodWIuY29tL2p1c3RqYWNrMTUyMS9tZXZp",
+            "dW0vcGtnL2dlbnByb3RvL3Byb3RvZ2FtZaoCEU1vYml1cy5Qcm90by5HYW1l",
+            "YgZwcm90bzM="));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { global::Mobius.Proto.Identity.PlayerReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(new[] {typeof(global::Mobius.Proto.Game.ReferenceSource), }, null, new pbr::GeneratedClrTypeInfo[] {
@@ -497,7 +498,7 @@ namespace Mobius.Proto.Game {
             new pbr::GeneratedClrTypeInfo(typeof(global::Mobius.Proto.Game.AbilityCardUsageStatistic), global::Mobius.Proto.Game.AbilityCardUsageStatistic.Parser, new[]{ "InstanceId", "Count" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Mobius.Proto.Game.ElementUsageStatistic), global::Mobius.Proto.Game.ElementUsageStatistic.Parser, new[]{ "ElementId", "Count" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Mobius.Proto.Game.ProtoEnemyDeathStatistic), global::Mobius.Proto.Game.ProtoEnemyDeathStatistic.Parser, new[]{ "FiendId", "ElementId", "JobTypeId", "FromWeakness", "FromNormal", "FromUltimate", "ActionCount", "WaveIndex", "FiendIndex", "GroupIndex" }, null, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::Mobius.Proto.Game.ProtoAbilityCardSummonDrawResult), global::Mobius.Proto.Game.ProtoAbilityCardSummonDrawResult.Parser, new[]{ "Instance", "Index", "NewCard", "UpgradeCard" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Mobius.Proto.Game.ProtoAbilityCardSummonDrawResult), global::Mobius.Proto.Game.ProtoAbilityCardSummonDrawResult.Parser, new[]{ "Instance", "Index", "NewCard", "UpgradeCard", "Sold" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Mobius.Proto.Game.ProtoJobCardSummonDrawResult), global::Mobius.Proto.Game.ProtoJobCardSummonDrawResult.Parser, new[]{ "Instance", "SkillPanelGroups", "Index" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Mobius.Proto.Game.ProtoMailboxClaimResult), global::Mobius.Proto.Game.ProtoMailboxClaimResult.Parser, new[]{ "Item", "AbilityCard", "JobCard", "Weapon", "Companion", "Stamp" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Mobius.Proto.Game.ProtoItemClaimResult), global::Mobius.Proto.Game.ProtoItemClaimResult.Parser, new[]{ "ItemId", "Quantity" }, null, null, null, null),
@@ -25862,6 +25863,7 @@ namespace Mobius.Proto.Game {
       index_ = other.index_;
       newCard_ = other.newCard_;
       upgradeCard_ = other.upgradeCard_;
+      sold_ = other.sold_;
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
     }
 
@@ -25914,6 +25916,22 @@ namespace Mobius.Proto.Game {
       }
     }
 
+    /// <summary>Field number for the "sold" field.</summary>
+    public const int SoldFieldNumber = 5;
+    private bool sold_;
+    /// <summary>
+    /// Auto sold on the draw: never added to the player's inventory or history,
+    /// sent only so the results can show it. Its proceeds are in the summon
+    /// response's received_items.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public bool Sold {
+      get { return sold_; }
+      set {
+        sold_ = value;
+      }
+    }
+
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public override bool Equals(object other) {
       return Equals(other as ProtoAbilityCardSummonDrawResult);
@@ -25931,6 +25949,7 @@ namespace Mobius.Proto.Game {
       if (Index != other.Index) return false;
       if (NewCard != other.NewCard) return false;
       if (UpgradeCard != other.UpgradeCard) return false;
+      if (Sold != other.Sold) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
 
@@ -25941,6 +25960,7 @@ namespace Mobius.Proto.Game {
       if (Index != 0) hash ^= Index.GetHashCode();
       if (NewCard != false) hash ^= NewCard.GetHashCode();
       if (UpgradeCard != false) hash ^= UpgradeCard.GetHashCode();
+      if (Sold != false) hash ^= Sold.GetHashCode();
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
       }
@@ -25973,6 +25993,10 @@ namespace Mobius.Proto.Game {
         output.WriteRawTag(32);
         output.WriteBool(UpgradeCard);
       }
+      if (Sold != false) {
+        output.WriteRawTag(40);
+        output.WriteBool(Sold);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
@@ -25998,6 +26022,10 @@ namespace Mobius.Proto.Game {
         output.WriteRawTag(32);
         output.WriteBool(UpgradeCard);
       }
+      if (Sold != false) {
+        output.WriteRawTag(40);
+        output.WriteBool(Sold);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
       }
@@ -26017,6 +26045,9 @@ namespace Mobius.Proto.Game {
         size += 1 + 1;
       }
       if (UpgradeCard != false) {
+        size += 1 + 1;
+      }
+      if (Sold != false) {
         size += 1 + 1;
       }
       if (_unknownFields != null) {
@@ -26044,6 +26075,9 @@ namespace Mobius.Proto.Game {
       }
       if (other.UpgradeCard != false) {
         UpgradeCard = other.UpgradeCard;
+      }
+      if (other.Sold != false) {
+        Sold = other.Sold;
       }
       _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
     }
@@ -26078,6 +26112,10 @@ namespace Mobius.Proto.Game {
             UpgradeCard = input.ReadBool();
             break;
           }
+          case 40: {
+            Sold = input.ReadBool();
+            break;
+          }
         }
       }
     #endif
@@ -26109,6 +26147,10 @@ namespace Mobius.Proto.Game {
           }
           case 32: {
             UpgradeCard = input.ReadBool();
+            break;
+          }
+          case 40: {
+            Sold = input.ReadBool();
             break;
           }
         }
