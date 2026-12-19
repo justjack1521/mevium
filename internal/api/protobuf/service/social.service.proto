@@ -10,6 +10,7 @@ import "protosocial/social.request.proto";
 service MeviusSocialService {
   rpc FollowPlayer(presence.FollowPlayerRequest) returns (presence.FollowPlayerResponse) {}
   rpc UnfollowPlayer(presence.UnfollowPlayerRequest) returns (presence.UnfollowPlayerResponse) {}
+  rpc RemoveFollower(presence.RemoveFollowerRequest) returns (presence.RemoveFollowerResponse) {}
   rpc PlayerSearch(presence.PlayerSearchRequest) returns (presence.PlayerSearchResponse){}
   rpc FetchPlayerSocialInfo(presence.FetchPlayerSocialInfoRequest) returns (presence.FetchPlayerSocialInfoResponse) {}
 

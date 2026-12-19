@@ -22,6 +22,7 @@ const _ = grpc.SupportPackageIsVersion7
 const (
 	MeviusSocialService_FollowPlayer_FullMethodName           = "/service.MeviusSocialService/FollowPlayer"
 	MeviusSocialService_UnfollowPlayer_FullMethodName         = "/service.MeviusSocialService/UnfollowPlayer"
+	MeviusSocialService_RemoveFollower_FullMethodName         = "/service.MeviusSocialService/RemoveFollower"
 	MeviusSocialService_PlayerSearch_FullMethodName           = "/service.MeviusSocialService/PlayerSearch"
 	MeviusSocialService_FetchPlayerSocialInfo_FullMethodName  = "/service.MeviusSocialService/FetchPlayerSocialInfo"
 	MeviusSocialService_GetPlayerIdentity_FullMethodName      = "/service.MeviusSocialService/GetPlayerIdentity"
@@ -35,6 +36,7 @@ const (
 type MeviusSocialServiceClient interface {
 	FollowPlayer(ctx context.Context, in *protosocial.FollowPlayerRequest, opts ...grpc.CallOption) (*protosocial.FollowPlayerResponse, error)
 	UnfollowPlayer(ctx context.Context, in *protosocial.UnfollowPlayerRequest, opts ...grpc.CallOption) (*protosocial.UnfollowPlayerResponse, error)
+	RemoveFollower(ctx context.Context, in *protosocial.RemoveFollowerRequest, opts ...grpc.CallOption) (*protosocial.RemoveFollowerResponse, error)
 	PlayerSearch(ctx context.Context, in *protosocial.PlayerSearchRequest, opts ...grpc.CallOption) (*protosocial.PlayerSearchResponse, error)
 	FetchPlayerSocialInfo(ctx context.Context, in *protosocial.FetchPlayerSocialInfoRequest, opts ...grpc.CallOption) (*protosocial.FetchPlayerSocialInfoResponse, error)
 	GetPlayerIdentity(ctx context.Context, in *protosocial.GetPlayerIdentityRequest, opts ...grpc.CallOption) (*protosocial.GetPlayerIdentityResponse, error)
@@ -62,6 +64,15 @@ func (c *meviusSocialServiceClient) FollowPlayer(ctx context.Context, in *protos
 func (c *meviusSocialServiceClient) UnfollowPlayer(ctx context.Context, in *protosocial.UnfollowPlayerRequest, opts ...grpc.CallOption) (*protosocial.UnfollowPlayerResponse, error) {
 	out := new(protosocial.UnfollowPlayerResponse)
 	err := c.cc.Invoke(ctx, MeviusSocialService_UnfollowPlayer_FullMethodName, in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *meviusSocialServiceClient) RemoveFollower(ctx context.Context, in *protosocial.RemoveFollowerRequest, opts ...grpc.CallOption) (*protosocial.RemoveFollowerResponse, error) {
+	out := new(protosocial.RemoveFollowerResponse)
+	err := c.cc.Invoke(ctx, MeviusSocialService_RemoveFollower_FullMethodName, in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -119,6 +130,7 @@ func (c *meviusSocialServiceClient) GetDeckRecommendations(ctx context.Context, 
 type MeviusSocialServiceServer interface {
 	FollowPlayer(context.Context, *protosocial.FollowPlayerRequest) (*protosocial.FollowPlayerResponse, error)
 	UnfollowPlayer(context.Context, *protosocial.UnfollowPlayerRequest) (*protosocial.UnfollowPlayerResponse, error)
+	RemoveFollower(context.Context, *protosocial.RemoveFollowerRequest) (*protosocial.RemoveFollowerResponse, error)
 	PlayerSearch(context.Context, *protosocial.PlayerSearchRequest) (*protosocial.PlayerSearchResponse, error)
 	FetchPlayerSocialInfo(context.Context, *protosocial.FetchPlayerSocialInfoRequest) (*protosocial.FetchPlayerSocialInfoResponse, error)
 	GetPlayerIdentity(context.Context, *protosocial.GetPlayerIdentityRequest) (*protosocial.GetPlayerIdentityResponse, error)
@@ -135,6 +147,9 @@ func (UnimplementedMeviusSocialServiceServer) FollowPlayer(context.Context, *pro
 }
 func (UnimplementedMeviusSocialServiceServer) UnfollowPlayer(context.Context, *protosocial.UnfollowPlayerRequest) (*protosocial.UnfollowPlayerResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method UnfollowPlayer not implemented")
+}
+func (UnimplementedMeviusSocialServiceServer) RemoveFollower(context.Context, *protosocial.RemoveFollowerRequest) (*protosocial.RemoveFollowerResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method RemoveFollower not implemented")
 }
 func (UnimplementedMeviusSocialServiceServer) PlayerSearch(context.Context, *protosocial.PlayerSearchRequest) (*protosocial.PlayerSearchResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method PlayerSearch not implemented")
@@ -195,6 +210,24 @@ func _MeviusSocialService_UnfollowPlayer_Handler(srv interface{}, ctx context.Co
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
 		return srv.(MeviusSocialServiceServer).UnfollowPlayer(ctx, req.(*protosocial.UnfollowPlayerRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _MeviusSocialService_RemoveFollower_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(protosocial.RemoveFollowerRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(MeviusSocialServiceServer).RemoveFollower(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: MeviusSocialService_RemoveFollower_FullMethodName,
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(MeviusSocialServiceServer).RemoveFollower(ctx, req.(*protosocial.RemoveFollowerRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
@@ -303,6 +336,10 @@ var MeviusSocialService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "UnfollowPlayer",
 			Handler:    _MeviusSocialService_UnfollowPlayer_Handler,
+		},
+		{
+			MethodName: "RemoveFollower",
+			Handler:    _MeviusSocialService_RemoveFollower_Handler,
 		},
 		{
 			MethodName: "PlayerSearch",

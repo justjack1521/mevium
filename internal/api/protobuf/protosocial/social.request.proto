@@ -9,6 +9,7 @@ enum SocialRequestType {
   NONE = 0;
   FOLLOW_PLAYER = 1400;
   UNFOLLOW_PLAYER = 1500;
+  REMOVE_FOLLOWER = 1600;
   GET_SOCIAL_DATA = 2900;
   RENTAL_SEARCH = 3000;
   GET_DECK_RECOMMENDATIONS = 4000;
@@ -31,6 +32,10 @@ message RentalSearchRequest {
 
 message UnfollowPlayerRequest {
   string target_id = 2;
+}
+
+message RemoveFollowerRequest {
+  string target_id = 1;
 }
 
 message GetPlayerIdentityRequest {

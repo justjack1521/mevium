@@ -265,6 +265,50 @@ func (x *UnfollowPlayerResponse) GetPlayerId() string {
 	return ""
 }
 
+type RemoveFollowerResponse struct {
+	state         protoimpl.MessageState `protogen:"open.v1"`
+	PlayerId      string                 `protobuf:"bytes,1,opt,name=player_id,json=playerId,proto3" json:"player_id,omitempty"`
+	unknownFields protoimpl.UnknownFields
+	sizeCache     protoimpl.SizeCache
+}
+
+func (x *RemoveFollowerResponse) Reset() {
+	*x = RemoveFollowerResponse{}
+	mi := &file_protosocial_social_response_proto_msgTypes[5]
+	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+	ms.StoreMessageInfo(mi)
+}
+
+func (x *RemoveFollowerResponse) String() string {
+	return protoimpl.X.MessageStringOf(x)
+}
+
+func (*RemoveFollowerResponse) ProtoMessage() {}
+
+func (x *RemoveFollowerResponse) ProtoReflect() protoreflect.Message {
+	mi := &file_protosocial_social_response_proto_msgTypes[5]
+	if x != nil {
+		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+		if ms.LoadMessageInfo() == nil {
+			ms.StoreMessageInfo(mi)
+		}
+		return ms
+	}
+	return mi.MessageOf(x)
+}
+
+// Deprecated: Use RemoveFollowerResponse.ProtoReflect.Descriptor instead.
+func (*RemoveFollowerResponse) Descriptor() ([]byte, []int) {
+	return file_protosocial_social_response_proto_rawDescGZIP(), []int{5}
+}
+
+func (x *RemoveFollowerResponse) GetPlayerId() string {
+	if x != nil {
+		return x.PlayerId
+	}
+	return ""
+}
+
 type GetPlayerIdentityResponse struct {
 	state          protoimpl.MessageState `protogen:"open.v1"`
 	PlayerIdentity *ProtoPlayerIdentity   `protobuf:"bytes,1,opt,name=player_identity,json=playerIdentity,proto3" json:"player_identity,omitempty"`
@@ -274,7 +318,7 @@ type GetPlayerIdentityResponse struct {
 
 func (x *GetPlayerIdentityResponse) Reset() {
 	*x = GetPlayerIdentityResponse{}
-	mi := &file_protosocial_social_response_proto_msgTypes[5]
+	mi := &file_protosocial_social_response_proto_msgTypes[6]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -286,7 +330,7 @@ func (x *GetPlayerIdentityResponse) String() string {
 func (*GetPlayerIdentityResponse) ProtoMessage() {}
 
 func (x *GetPlayerIdentityResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_protosocial_social_response_proto_msgTypes[5]
+	mi := &file_protosocial_social_response_proto_msgTypes[6]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -299,7 +343,7 @@ func (x *GetPlayerIdentityResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use GetPlayerIdentityResponse.ProtoReflect.Descriptor instead.
 func (*GetPlayerIdentityResponse) Descriptor() ([]byte, []int) {
-	return file_protosocial_social_response_proto_rawDescGZIP(), []int{5}
+	return file_protosocial_social_response_proto_rawDescGZIP(), []int{6}
 }
 
 func (x *GetPlayerIdentityResponse) GetPlayerIdentity() *ProtoPlayerIdentity {
@@ -318,7 +362,7 @@ type GetDeckRecommendationResponse struct {
 
 func (x *GetDeckRecommendationResponse) Reset() {
 	*x = GetDeckRecommendationResponse{}
-	mi := &file_protosocial_social_response_proto_msgTypes[6]
+	mi := &file_protosocial_social_response_proto_msgTypes[7]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -330,7 +374,7 @@ func (x *GetDeckRecommendationResponse) String() string {
 func (*GetDeckRecommendationResponse) ProtoMessage() {}
 
 func (x *GetDeckRecommendationResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_protosocial_social_response_proto_msgTypes[6]
+	mi := &file_protosocial_social_response_proto_msgTypes[7]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -343,7 +387,7 @@ func (x *GetDeckRecommendationResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use GetDeckRecommendationResponse.ProtoReflect.Descriptor instead.
 func (*GetDeckRecommendationResponse) Descriptor() ([]byte, []int) {
-	return file_protosocial_social_response_proto_rawDescGZIP(), []int{6}
+	return file_protosocial_social_response_proto_rawDescGZIP(), []int{7}
 }
 
 func (x *GetDeckRecommendationResponse) GetResults() []*ProtoDeckRecommendation {
@@ -375,6 +419,8 @@ const file_protosocial_social_response_proto_rawDesc = "" +
 	"\x14RentalSearchResponse\x129\n" +
 	"\aplayers\x18\x01 \x03(\v2\x1f.presence.ProtoPlayerSocialInfoR\aplayers\"5\n" +
 	"\x16UnfollowPlayerResponse\x12\x1b\n" +
+	"\tplayer_id\x18\x01 \x01(\tR\bplayerId\"5\n" +
+	"\x16RemoveFollowerResponse\x12\x1b\n" +
 	"\tplayer_id\x18\x01 \x01(\tR\bplayerId\"c\n" +
 	"\x19GetPlayerIdentityResponse\x12F\n" +
 	"\x0fplayer_identity\x18\x01 \x01(\v2\x1d.presence.ProtoPlayerIdentityR\x0eplayerIdentity\"\\\n" +
@@ -393,30 +439,31 @@ func file_protosocial_social_response_proto_rawDescGZIP() []byte {
 	return file_protosocial_social_response_proto_rawDescData
 }
 
-var file_protosocial_social_response_proto_msgTypes = make([]protoimpl.MessageInfo, 8)
+var file_protosocial_social_response_proto_msgTypes = make([]protoimpl.MessageInfo, 9)
 var file_protosocial_social_response_proto_goTypes = []any{
 	(*FetchPlayerSocialInfoResponse)(nil), // 0: presence.FetchPlayerSocialInfoResponse
 	(*FollowPlayerResponse)(nil),          // 1: presence.FollowPlayerResponse
 	(*PlayerSearchResponse)(nil),          // 2: presence.PlayerSearchResponse
 	(*RentalSearchResponse)(nil),          // 3: presence.RentalSearchResponse
 	(*UnfollowPlayerResponse)(nil),        // 4: presence.UnfollowPlayerResponse
-	(*GetPlayerIdentityResponse)(nil),     // 5: presence.GetPlayerIdentityResponse
-	(*GetDeckRecommendationResponse)(nil), // 6: presence.GetDeckRecommendationResponse
-	nil,                                   // 7: presence.FetchPlayerSocialInfoResponse.RentalPopularityEntry
-	(*ProtoPlayerSocialInfo)(nil),         // 8: presence.ProtoPlayerSocialInfo
-	(*ProtoPlayerIdentity)(nil),           // 9: presence.ProtoPlayerIdentity
-	(*ProtoDeckRecommendation)(nil),       // 10: presence.ProtoDeckRecommendation
+	(*RemoveFollowerResponse)(nil),        // 5: presence.RemoveFollowerResponse
+	(*GetPlayerIdentityResponse)(nil),     // 6: presence.GetPlayerIdentityResponse
+	(*GetDeckRecommendationResponse)(nil), // 7: presence.GetDeckRecommendationResponse
+	nil,                                   // 8: presence.FetchPlayerSocialInfoResponse.RentalPopularityEntry
+	(*ProtoPlayerSocialInfo)(nil),         // 9: presence.ProtoPlayerSocialInfo
+	(*ProtoPlayerIdentity)(nil),           // 10: presence.ProtoPlayerIdentity
+	(*ProtoDeckRecommendation)(nil),       // 11: presence.ProtoDeckRecommendation
 }
 var file_protosocial_social_response_proto_depIdxs = []int32{
-	8,  // 0: presence.FetchPlayerSocialInfoResponse.following_list:type_name -> presence.ProtoPlayerSocialInfo
-	8,  // 1: presence.FetchPlayerSocialInfoResponse.follower_list:type_name -> presence.ProtoPlayerSocialInfo
-	8,  // 2: presence.FetchPlayerSocialInfoResponse.rental_players:type_name -> presence.ProtoPlayerSocialInfo
-	7,  // 3: presence.FetchPlayerSocialInfoResponse.rental_popularity:type_name -> presence.FetchPlayerSocialInfoResponse.RentalPopularityEntry
-	8,  // 4: presence.FollowPlayerResponse.player_info:type_name -> presence.ProtoPlayerSocialInfo
-	8,  // 5: presence.PlayerSearchResponse.player_info:type_name -> presence.ProtoPlayerSocialInfo
-	8,  // 6: presence.RentalSearchResponse.players:type_name -> presence.ProtoPlayerSocialInfo
-	9,  // 7: presence.GetPlayerIdentityResponse.player_identity:type_name -> presence.ProtoPlayerIdentity
-	10, // 8: presence.GetDeckRecommendationResponse.results:type_name -> presence.ProtoDeckRecommendation
+	9,  // 0: presence.FetchPlayerSocialInfoResponse.following_list:type_name -> presence.ProtoPlayerSocialInfo
+	9,  // 1: presence.FetchPlayerSocialInfoResponse.follower_list:type_name -> presence.ProtoPlayerSocialInfo
+	9,  // 2: presence.FetchPlayerSocialInfoResponse.rental_players:type_name -> presence.ProtoPlayerSocialInfo
+	8,  // 3: presence.FetchPlayerSocialInfoResponse.rental_popularity:type_name -> presence.FetchPlayerSocialInfoResponse.RentalPopularityEntry
+	9,  // 4: presence.FollowPlayerResponse.player_info:type_name -> presence.ProtoPlayerSocialInfo
+	9,  // 5: presence.PlayerSearchResponse.player_info:type_name -> presence.ProtoPlayerSocialInfo
+	9,  // 6: presence.RentalSearchResponse.players:type_name -> presence.ProtoPlayerSocialInfo
+	10, // 7: presence.GetPlayerIdentityResponse.player_identity:type_name -> presence.ProtoPlayerIdentity
+	11, // 8: presence.GetDeckRecommendationResponse.results:type_name -> presence.ProtoDeckRecommendation
 	9,  // [9:9] is the sub-list for method output_type
 	9,  // [9:9] is the sub-list for method input_type
 	9,  // [9:9] is the sub-list for extension type_name
@@ -436,7 +483,7 @@ func file_protosocial_social_response_proto_init() {
 			GoPackagePath: reflect.TypeOf(x{}).PkgPath(),
 			RawDescriptor: unsafe.Slice(unsafe.StringData(file_protosocial_social_response_proto_rawDesc), len(file_protosocial_social_response_proto_rawDesc)),
 			NumEnums:      0,
-			NumMessages:   8,
+			NumMessages:   9,
 			NumExtensions: 0,
 			NumServices:   0,
 		},

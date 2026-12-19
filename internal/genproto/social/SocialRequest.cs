@@ -29,15 +29,16 @@ namespace Mobius.Proto.Social {
             "ZXJSZXF1ZXN0EhEKCXRhcmdldF9pZBgCIAEoCSIoChNQbGF5ZXJTZWFyY2hS",
             "ZXF1ZXN0EhEKCXBsYXllcl9pZBgBIAEoCSImChNSZW50YWxTZWFyY2hSZXF1",
             "ZXN0Eg8KB2NhcmRfaWQYASABKAkiKgoVVW5mb2xsb3dQbGF5ZXJSZXF1ZXN0",
-            "EhEKCXRhcmdldF9pZBgCIAEoCSJAChhHZXRQbGF5ZXJJZGVudGl0eVJlcXVl",
-            "c3QSEQoJcGxheWVyX2lkGAEgASgJEhEKCXRhcmdldF9pZBgCIAEoCSIzChxH",
-            "ZXREZWNrUmVjb21tZW5kYXRpb25SZXF1ZXN0EhMKC2pvYl9jYXJkX2lkGAEg",
-            "ASgJKpABChFTb2NpYWxSZXF1ZXN0VHlwZRIICgROT05FEAASEgoNRk9MTE9X",
-            "X1BMQVlFUhD4ChIUCg9VTkZPTExPV19QTEFZRVIQ3AsSFAoPR0VUX1NPQ0lB",
-            "TF9EQVRBENQWEhIKDVJFTlRBTF9TRUFSQ0gQuBcSHQoYR0VUX0RFQ0tfUkVD",
-            "T01NRU5EQVRJT05TEKAfQk9aN2dpdGh1Yi5jb20vanVzdGphY2sxNTIxL21l",
-            "dml1bS9wa2cvZ2VucHJvdG8vcHJvdG9zb2NpYWyqAhNNb2JpdXMuUHJvdG8u",
-            "U29jaWFsYgZwcm90bzM="));
+            "EhEKCXRhcmdldF9pZBgCIAEoCSIqChVSZW1vdmVGb2xsb3dlclJlcXVlc3QS",
+            "EQoJdGFyZ2V0X2lkGAEgASgJIkAKGEdldFBsYXllcklkZW50aXR5UmVxdWVz",
+            "dBIRCglwbGF5ZXJfaWQYASABKAkSEQoJdGFyZ2V0X2lkGAIgASgJIjMKHEdl",
+            "dERlY2tSZWNvbW1lbmRhdGlvblJlcXVlc3QSEwoLam9iX2NhcmRfaWQYASAB",
+            "KAkqpgEKEVNvY2lhbFJlcXVlc3RUeXBlEggKBE5PTkUQABISCg1GT0xMT1df",
+            "UExBWUVSEPgKEhQKD1VORk9MTE9XX1BMQVlFUhDcCxIUCg9SRU1PVkVfRk9M",
+            "TE9XRVIQwAwSFAoPR0VUX1NPQ0lBTF9EQVRBENQWEhIKDVJFTlRBTF9TRUFS",
+            "Q0gQuBcSHQoYR0VUX0RFQ0tfUkVDT01NRU5EQVRJT05TEKAfQk9aN2dpdGh1",
+            "Yi5jb20vanVzdGphY2sxNTIxL21ldml1bS9wa2cvZ2VucHJvdG8vcHJvdG9z",
+            "b2NpYWyqAhNNb2JpdXMuUHJvdG8uU29jaWFsYgZwcm90bzM="));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { },
           new pbr::GeneratedClrTypeInfo(new[] {typeof(global::Mobius.Proto.Social.SocialRequestType), }, null, new pbr::GeneratedClrTypeInfo[] {
@@ -46,6 +47,7 @@ namespace Mobius.Proto.Social {
             new pbr::GeneratedClrTypeInfo(typeof(global::Mobius.Proto.Social.PlayerSearchRequest), global::Mobius.Proto.Social.PlayerSearchRequest.Parser, new[]{ "PlayerId" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Mobius.Proto.Social.RentalSearchRequest), global::Mobius.Proto.Social.RentalSearchRequest.Parser, new[]{ "CardId" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Mobius.Proto.Social.UnfollowPlayerRequest), global::Mobius.Proto.Social.UnfollowPlayerRequest.Parser, new[]{ "TargetId" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Mobius.Proto.Social.RemoveFollowerRequest), global::Mobius.Proto.Social.RemoveFollowerRequest.Parser, new[]{ "TargetId" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Mobius.Proto.Social.GetPlayerIdentityRequest), global::Mobius.Proto.Social.GetPlayerIdentityRequest.Parser, new[]{ "PlayerId", "TargetId" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Mobius.Proto.Social.GetDeckRecommendationRequest), global::Mobius.Proto.Social.GetDeckRecommendationRequest.Parser, new[]{ "JobCardId" }, null, null, null, null)
           }));
@@ -58,6 +60,7 @@ namespace Mobius.Proto.Social {
     [pbr::OriginalName("NONE")] None = 0,
     [pbr::OriginalName("FOLLOW_PLAYER")] FollowPlayer = 1400,
     [pbr::OriginalName("UNFOLLOW_PLAYER")] UnfollowPlayer = 1500,
+    [pbr::OriginalName("REMOVE_FOLLOWER")] RemoveFollower = 1600,
     [pbr::OriginalName("GET_SOCIAL_DATA")] GetSocialData = 2900,
     [pbr::OriginalName("RENTAL_SEARCH")] RentalSearch = 3000,
     [pbr::OriginalName("GET_DECK_RECOMMENDATIONS")] GetDeckRecommendations = 4000,
@@ -890,6 +893,178 @@ namespace Mobius.Proto.Social {
 
   }
 
+  public sealed partial class RemoveFollowerRequest : pb::IMessage<RemoveFollowerRequest>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<RemoveFollowerRequest> _parser = new pb::MessageParser<RemoveFollowerRequest>(() => new RemoveFollowerRequest());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public static pb::MessageParser<RemoveFollowerRequest> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Mobius.Proto.Social.SocialRequestReflection.Descriptor.MessageTypes[5]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public RemoveFollowerRequest() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public RemoveFollowerRequest(RemoveFollowerRequest other) : this() {
+      targetId_ = other.targetId_;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public RemoveFollowerRequest Clone() {
+      return new RemoveFollowerRequest(this);
+    }
+
+    /// <summary>Field number for the "target_id" field.</summary>
+    public const int TargetIdFieldNumber = 1;
+    private string targetId_ = "";
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public string TargetId {
+      get { return targetId_; }
+      set {
+        targetId_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public override bool Equals(object other) {
+      return Equals(other as RemoveFollowerRequest);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public bool Equals(RemoveFollowerRequest other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (TargetId != other.TargetId) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (TargetId.Length != 0) hash ^= TargetId.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (TargetId.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(TargetId);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (TargetId.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(TargetId);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public int CalculateSize() {
+      int size = 0;
+      if (TargetId.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(TargetId);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public void MergeFrom(RemoveFollowerRequest other) {
+      if (other == null) {
+        return;
+      }
+      if (other.TargetId.Length != 0) {
+        TargetId = other.TargetId;
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+        switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            TargetId = input.ReadString();
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+        switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            TargetId = input.ReadString();
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
   public sealed partial class GetPlayerIdentityRequest : pb::IMessage<GetPlayerIdentityRequest>
   #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
       , pb::IBufferMessage
@@ -902,7 +1077,7 @@ namespace Mobius.Proto.Social {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Mobius.Proto.Social.SocialRequestReflection.Descriptor.MessageTypes[5]; }
+      get { return global::Mobius.Proto.Social.SocialRequestReflection.Descriptor.MessageTypes[6]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -1110,7 +1285,7 @@ namespace Mobius.Proto.Social {
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Mobius.Proto.Social.SocialRequestReflection.Descriptor.MessageTypes[6]; }
+      get { return global::Mobius.Proto.Social.SocialRequestReflection.Descriptor.MessageTypes[7]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
